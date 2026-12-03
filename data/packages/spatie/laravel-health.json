@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/spatie/laravel-health-go",
             "url": "https://github.com/spatie/laravel-health-go",
-            "notes": "Spatie's official Go port.",
+            "notes": "Spatie's own port, with the checks, dashboard and notifications.",
             "alternatives": [
                 {
                     "name": "github.com/alexliesenfeld/health",
