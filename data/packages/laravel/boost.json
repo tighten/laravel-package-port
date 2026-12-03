@@ -9,7 +9,13 @@
             "status": "built-in",
             "name": "laravel-go",
             "url": "https://github.com/laravel/go-framework",
-            "notes": "New apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version. There are no MCP tools yet."
+            "notes": "New apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version. Boost's MCP tools come from a community package, listed under alternatives.",
+            "alternatives": [
+                {
+                    "name": "github.com/itsmirik/laravel-go-boost",
+                    "url": "https://github.com/itsmirik/laravel-go-boost"
+                }
+            ]
         },
         "rust": {
             "status": "built-in",
