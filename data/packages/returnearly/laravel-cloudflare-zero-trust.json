@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "returnearly/laravel-cloudflare-zero-trust",
+    "description": "Security-first Cloudflare Access (Zero Trust) authentication for Laravel",
+    "repository": "https://github.com/returnearly/laravel-cloudflare-zero-trust",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cloudflare-zero-trust",
+            "url": "https://github.com/returnearly/laravel-rust-cloudflare-zero-trust",
+            "official": true,
+            "notes": "Official Rust port. Verifies Cloudflare Access JWTs and exposes Laravel for Rust middleware, principals, and identity enrichment."
+        }
+    }
+}
