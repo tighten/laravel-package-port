@@ -6,12 +6,18 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No admin panel for Laravel for Go yet."
+            "status": "in-progress",
+            "name": "Filament for Go",
+            "url": "https://filamentphp.com/go",
+            "official": true,
+            "notes": "Filament's official Go port is in progress, confirmed by the Filament team."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins.",
+            "status": "in-progress",
+            "name": "filament-rust",
+            "url": "https://filamentphp.com/rust",
+            "official": true,
+            "notes": "Filament's official Rust port. The filament-rust crate is under development and not ready for use.",
             "alternatives": [
                 {
                     "name": "laravel-rust-admin",
