@@ -6,11 +6,11 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "github.com/spatie/laravel-medialibrary-go",
             "url": "https://github.com/spatie/laravel-medialibrary-go",
             "official": true,
-            "notes": "Spatie's official Go port. Only the package skeleton so far."
+            "notes": "Spatie's official Go port."
         },
         "rust": {
             "status": "ported",
