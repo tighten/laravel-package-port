@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/laravel-resource-modifier",
+    "description": "A Laravel package that intercepts and help you customize, remove or modify the meta data on your eloquent api resource response.",
+    "repository": "https://github.com/toneflix/laravel-resource-modifier",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-resource-modifier-go",
+            "url": "https://github.com/toneflix/laravel-resource-modifier-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-resource-modifier",
+            "url": "https://github.com/toneflix/laravel-resource-modifier-rs",
+            "official": true
+        }
+    }
+}

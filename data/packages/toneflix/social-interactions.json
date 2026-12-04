@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/social-interactions",
+    "description": "A Laravel package to add social interactions like likes, reactions, votes, saving/bookmarks e.t.c to your models.",
+    "repository": "https://github.com/toneflix/laravel-social-interactions",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-social-interactions-go",
+            "url": "https://github.com/toneflix/laravel-social-interactions-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-social-interactions",
+            "url": "https://github.com/toneflix/laravel-social-interactions-rs",
+            "official": true
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/kudisms-notification",
+    "description": "KUDI SMS Notifications Driver for Laravel.",
+    "repository": "https://github.com/toneflix/kudisms-notification",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/kudisms-notification-go",
+            "url": "https://github.com/toneflix/kudisms-notification-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "kudisms-notification",
+            "url": "https://github.com/toneflix/kudisms-notification-rs",
+            "official": true
+        }
+    }
+}

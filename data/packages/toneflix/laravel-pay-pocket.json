@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/laravel-pay-pocket",
+    "description": "A multi-wallet Laravel package with comprehensive logging and payments capabilities.",
+    "repository": "https://github.com/toneflix/laravel-pay-pocket",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-pay-pocket-go",
+            "url": "https://github.com/toneflix/laravel-pay-pocket-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-pay-pocket",
+            "url": "https://github.com/toneflix/laravel-pay-pocket-rs",
+            "official": true
+        }
+    }
+}

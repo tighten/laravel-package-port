@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/cuttly-laravel",
+    "description": "A Laravel API wrapper for Cutt.ly API.",
+    "repository": "https://github.com/toneflix/cuttly-laravel",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/cuttly-laravel-go",
+            "url": "https://github.com/toneflix/cuttly-laravel-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "cuttly-laravel",
+            "url": "https://github.com/toneflix/cuttly-laravel-rs",
+            "official": true
+        }
+    }
+}

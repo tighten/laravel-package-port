@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/laravel-dbconfig",
+    "description": "A Laravel package that allows you to configure your app using database entries with support for Arrays and files.",
+    "repository": "https://github.com/toneflix/laravel-dbconfig",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-dbconfig-go",
+            "url": "https://github.com/toneflix/laravel-dbconfig-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-dbconfig",
+            "url": "https://github.com/toneflix/laravel-dbconfig-rs",
+            "official": true
+        }
+    }
+}

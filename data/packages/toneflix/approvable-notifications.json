@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/approvable-notifications",
+    "description": "A Laravel package to handle database notifications that require user interactions",
+    "repository": "https://github.com/toneflix/laravel-approvable-notifications",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-approvable-notifications-go",
+            "url": "https://github.com/toneflix/laravel-approvable-notifications-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-approvable-notifications",
+            "url": "https://github.com/toneflix/laravel-approvable-notifications-rs",
+            "official": true
+        }
+    }
+}

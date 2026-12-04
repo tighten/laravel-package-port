@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "toneflix/laravel-fileable",
+    "description": "Laravel Fileable exposes methods that make handling file upload with Laravel filesystem even easier, it also exposes a trait that automatically handles file uploads for you.",
+    "repository": "https://github.com/toneflix/laravel-fileable",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/toneflix/laravel-fileable-go",
+            "url": "https://github.com/toneflix/laravel-fileable-go",
+            "official": true
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-fileable",
+            "url": "https://github.com/toneflix/laravel-fileable-rs",
+            "official": true
+        }
+    }
+}
