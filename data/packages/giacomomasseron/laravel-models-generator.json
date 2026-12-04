@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "giacomomasseron/laravel-models-generator",
+    "description": "Generate Laravel models from an existing database",
+    "repository": "https://github.com/giacomomasseron/laravel-models-generator",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-models-generator",
+            "url": "https://github.com/giacomomasseron/laravel-rust-models-generator",
+            "official": true,
+            "notes": "Port of `laravel-models-generator:generate` for MariaDB, MySQL, PostgreSQL and SQLite. Writes `#[model]` structs with relationships (including polymorphic ones) and optional factories. No SQL Server, and PHP-only options (base classes, traits, observers, scopes, fillable) aren't ported."
+        }
+    }
+}
