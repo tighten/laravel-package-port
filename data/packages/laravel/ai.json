@@ -7,8 +7,12 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/firebase/genkit/go` is a general-purpose library, not a Laravel package. Google's Genkit talks to Gemini, OpenAI-compatible APIs, Anthropic and Ollama with tools, structured output and streaming.",
+            "notes": "No complete Laravel port yet. `github.com/itsmirik/laravel-go-ai` is a Laravel for Go package that ports agents, tools, structured output, streaming, failover, embeddings and fakes for Anthropic, OpenAI, Gemini and OpenAI-compatible providers, but not yet stored conversations, queueing, images, audio, transcription, reranking or vector stores. The others are general-purpose libraries, not Laravel packages.",
             "alternatives": [
+                {
+                    "name": "github.com/itsmirik/laravel-go-ai",
+                    "url": "https://github.com/itsmirik/laravel-go-ai"
+                },
                 {
                     "name": "github.com/firebase/genkit/go",
                     "url": "https://github.com/genkit-ai/genkit"
