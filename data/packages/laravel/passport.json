@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/reusserdesign/laravel-go-passport",
             "url": "https://github.com/reusserdesign/laravel-go-passport",
-            "notes": "Authorization codes with PKCE, refresh tokens, client credentials, scopes, a consent screen and Passport's key files and commands. No personal access tokens. `ory/fosite` is a general-purpose Go OAuth2 library.",
+            "notes": "Authorization codes with PKCE, refresh tokens, client credentials, the device authorization grant, personal access tokens, scopes, a consent screen, the `laravel_token` cookie, events, test helpers and Passport's key files and commands, plus dynamic client registration, discovery and RFC 8707 resource tokens. No password or implicit grants. `ory/fosite` is a general-purpose Go OAuth2 library.",
             "alternatives": [
                 {
                     "name": "github.com/ory/fosite",
