@@ -6,14 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No full port yet. New Laravel for Go apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version, but the framework has no MCP server, which is Boost's core. laravel-go-boost is a community port of Boost's MCP tools (beta).",
-            "alternatives": [
-                {
-                    "name": "laravel-go-boost",
-                    "url": "https://github.com/itsmirik/laravel-go-boost"
-                }
-            ]
+            "status": "ported",
+            "name": "laravel-go-boost",
+            "url": "https://github.com/itsmirik/laravel-go-boost",
+            "notes": "Community port, v0.x. The framework ships AGENTS.md, CLAUDE.md, seven agent skills and version-matched docs; laravel-go-boost adds Boost's MCP server (9 of Boost's 10 tools plus routes, config and app info; no tinker, since Go has no REPL), boost:install for the same 12 agents, boost:update, and .ai/rules shared with PHP Boost."
         },
         "rust": {
             "status": "needs-port",
