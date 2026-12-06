@@ -8,12 +8,12 @@
         "go": {
             "status": "ported",
             "name": "laravel-go-mcp",
-            "url": "https://github.com/reusserdesign/laravel-go-mcp",
-            "notes": "Community port, v0.x. Covers progress notifications, completions and OAuth protected resource metadata (with laravel-go-passport); no make:mcp-* generators yet.",
+            "url": "https://github.com/itsmirik/laravel-go-mcp",
+            "notes": "Community port, v0.x, built on the official MCP Go SDK. Covers tools, resources, prompts, progress notifications, completions, OAuth protected resource metadata and the make:mcp-* generators; no built-in OAuth authorization server.",
             "alternatives": [
                 {
                     "name": "laravel-go-mcp",
-                    "url": "https://github.com/itsmirik/laravel-go-mcp"
+                    "url": "https://github.com/reusserdesign/laravel-go-mcp"
                 },
                 {
                     "name": "github.com/modelcontextprotocol/go-sdk",
