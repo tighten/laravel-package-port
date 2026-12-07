@@ -4,7 +4,7 @@
     "url": "https://github.com/neotales/rs-vaelx-laravel-dbapi",
     "name": "vaelx-laravel-dbapi",
     "description": "neotales-dbapi database pools, migrations, models and zero-sqlx session, cache and queue drivers for Laravel for Rust.",
-    "status": "ported",
+    "status": "in-progress",
     "capabilities": [
         "database-drivers"
     ]

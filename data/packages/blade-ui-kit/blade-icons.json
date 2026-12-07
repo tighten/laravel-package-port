@@ -13,7 +13,7 @@
             "notes": "Laravel for Go has no Blade. Inertia + React apps use icon packages from npm, and `html/template` views can inline SVGs."
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "oxblade-icons",
             "url": "https://github.com/bowerbird-si/oxblade-icons",
             "notes": "Port of blade-icons 1.11 for oxblade, a Blade engine for Laravel for Rust, maintained by Bowerbird SI, released as 0.1.0 (alpha). `svg()`, `@svg`, `<x-icon>` and per-set prefix tags such as `<x-heroicon-o-home/>`, registered from a service provider. Output is checked against fixtures generated from the PHP package. Icon sets ship as separate crates (oxblade-heroicons, oxblade-lucide, oxblade-fa, …). Release: https://crates.io/crates/oxblade-icons/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icons/"

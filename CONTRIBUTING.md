@@ -68,7 +68,7 @@ Set `"official": true` when the package's original author made the port: the sam
 | `not-applicable` | The package only makes sense in PHP (e.g. a PHP static analyzer).            | No, but add `notes` |
 | `needs-port`     | Nothing exists yet. This is the default, so you rarely need to write it.     | No              |
 
-An early release that works, such as a v0.x or beta version, counts as `ported`.
+An early release that works, such as a v0.x or beta version, counts as `ported`. An alpha release, one whose version or README says alpha (such as `0.1.0-alpha.1` or "Status: alpha"), counts as `in-progress`.
 
 ### More than one port
 

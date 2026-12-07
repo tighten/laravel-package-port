@@ -13,7 +13,7 @@
             "notes": "Laravel for Go has no Blade. Inertia + React apps use `lucide-react`, and `html/template` views can inline Lucide's SVGs."
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "oxblade-lucide",
             "url": "https://github.com/bowerbird-si/oxblade-icon-sets",
             "notes": "Lucide icons for oxblade (a Blade engine for Laravel for Rust) and oxblade-icons, maintained by Bowerbird SI, released as 0.1.0 (alpha). All 2,283 SVGs from blade-lucide-icons 2.0.38, byte for byte, with the same `lucide-` names. The Lucide Lab set is a separate crate, `oxblade-lucide-lab` (393 icons). Release: https://crates.io/crates/oxblade-lucide/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icon-sets/"

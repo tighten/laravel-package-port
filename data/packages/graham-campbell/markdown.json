@@ -9,7 +9,7 @@
     ],
     "ports": {
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "laravel-rust-markdown",
             "url": "https://github.com/bowerbird-si/laravel-rust-markdown",
             "notes": "Direct port of graham-campbell/markdown 16.1.0, maintained by Bowerbird SI, released as 0.1.0 (alpha). CommonMark rendering with the Blade `markdown()` helper and `@markdown` block on oxblade; 26 abilities in its parity.toml (15 covered, 11 listed as deliberate differences), checked against 70 fixtures generated from the PHP package. No `.md.php` view engine, config publishing or Lumen support."

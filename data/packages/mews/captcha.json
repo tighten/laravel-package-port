@@ -9,7 +9,7 @@
     ],
     "ports": {
         "go": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "github.com/bowerbird-si/laravel-go-captcha",
             "url": "https://github.com/bowerbird-si/laravel-go-captcha",
             "notes": "Direct port of mews/captcha 3.5.1 to Laravel for Go, maintained by Bowerbird SI, released as v0.1.0 (alpha). All 87 abilities in its parity.toml are covered by tests (52) or listed as deliberate differences with a reason (35), checked against the same 44 fixtures generated from the PHP package. Session and keyed captchas, the five profiles and custom ones, math captchas, the drawing options, validation rules and template helpers. Release: https://github.com/bowerbird-si/laravel-go-captcha/releases/tag/v0.1.0 · Parity: https://github.com/bowerbird-si/laravel-go-captcha/blob/v0.1.0/parity.toml · Docs: https://oss.bowerbird.si/go-captcha/. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package.",
@@ -27,7 +27,7 @@
             ]
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "laravel-rust-captcha",
             "url": "https://github.com/bowerbird-si/laravel-rust-captcha",
             "notes": "Direct port of mews/captcha 3.5.1, maintained by Bowerbird SI, released as 0.1.0 (alpha). All 87 abilities in its parity.toml are covered by tests (54) or listed as deliberate differences with a reason (33), checked against 44 fixtures generated from the PHP package. Session and keyed captchas, the five profiles and custom ones, math captchas, the drawing options, validation rules and MiniJinja helpers. Release: https://crates.io/crates/laravel-rust-captcha/0.1.0 (tag https://github.com/bowerbird-si/laravel-rust-captcha/tree/v0.1.0) · Parity: https://github.com/bowerbird-si/laravel-rust-captcha/blob/v0.1.0/parity.toml · Docs: https://oss.bowerbird.si/captcha/. `captcha` is a general-purpose library, not a Laravel package.",

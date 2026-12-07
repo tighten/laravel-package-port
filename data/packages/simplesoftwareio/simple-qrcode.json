@@ -9,7 +9,7 @@
     ],
     "ports": {
         "go": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "github.com/bowerbird-si/laravel-go-qrcode",
             "url": "https://github.com/bowerbird-si/laravel-go-qrcode",
             "notes": "Bowerbird community port v0.1.0 (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers. The tagged parity matrix records 23 covered and 27 diverged abilities across 74 PHP fixtures.",
@@ -31,7 +31,7 @@
             ]
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "laravel-rust-qrcode",
             "url": "https://github.com/bowerbird-si/laravel-rust-qrcode",
             "notes": "Bowerbird community port v0.1.1 (alpha) on Laravel for Rust 0.2, checked against 83 PHP fixtures. Its parity matrix lists SVG, PNG and EPS output, sizes, colors, error correction, the data helpers and email embedding as covered or diverged; module styles, eye styles, gradients and logo merges are planned.",

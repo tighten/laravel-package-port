@@ -13,7 +13,7 @@
             "notes": "Laravel for Go has no Blade. Inertia + React apps use `@fortawesome/react-fontawesome`, and `html/template` views can inline Font Awesome's SVGs."
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "oxblade-fa",
             "url": "https://github.com/bowerbird-si/oxblade-icon-sets",
             "notes": "Font Awesome Free icons for oxblade (a Blade engine for Laravel for Rust) and oxblade-icons, maintained by Bowerbird SI, released as 0.1.0 (alpha). The 2,888 free SVGs from blade-fontawesome 3.3.1 with the same `fas`/`far`/`fab` prefixes and Font Awesome's CC BY 4.0 attribution; no Pro icons or fonts. Release: https://crates.io/crates/oxblade-fa/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icon-sets/"

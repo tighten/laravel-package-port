@@ -29,7 +29,7 @@
             ]
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "laravel-rust-purifier",
             "url": "https://github.com/bowerbird-si/laravel-rust-purifier",
             "notes": "Port of the package, checked against mews/purifier 3.4.4 with PHP-generated fixtures (46 of 57 abilities covered, the rest intentionally stricter). Registered as a service provider; no config publishing. Early release (v0.1, alpha).",
