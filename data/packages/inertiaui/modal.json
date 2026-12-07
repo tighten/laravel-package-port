@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "inertiaui/modal",
+    "description": "Modals and slideovers for Laravel + Inertia.js",
+    "repository": "https://github.com/inertiaui/modal",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/inertiaui/modal/go",
+            "url": "https://github.com/inertiaui/modal/tree/4.x/go",
+            "official": true,
+            "notes": "Beta. Lives in the same repository as the PHP package and ships with the same Vue and React components."
+        },
+        "rust": {
+            "status": "ported",
+            "name": "inertiaui-modal",
+            "url": "https://github.com/inertiaui/modal/tree/4.x/rust",
+            "official": true,
+            "notes": "Beta. Lives in the same repository as the PHP package and ships with the same Vue and React components."
+        }
+    }
+}
