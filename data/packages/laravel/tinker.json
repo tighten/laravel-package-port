@@ -13,12 +13,15 @@
             "notes": "Go is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
         },
         "rust": {
-            "status": "not-applicable",
-            "notes": "Rust is compiled, so there is no runtime REPL for application code. Use console commands or tests instead.",
+            "status": "in-progress",
+            "name": "laravel-tinker",
+            "url": "https://github.com/tpharaoh/laravel-rust-tinker",
+            "notes": "An Evcxr-powered REPL that boots a Laravel for Rust application and evaluates Rust against its models and services.",
             "alternatives": [
                 {
                     "name": "prybox",
-                    "url": "https://github.com/tevkert/prybox"
+                    "url": "https://github.com/tevkert/prybox",
+                    "relation": "similar"
                 }
             ]
         }
