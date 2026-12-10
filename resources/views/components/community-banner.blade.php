@@ -12,7 +12,7 @@ $tools = [
 
 $gradient = 'linear-gradient(90deg, '.implode(', ', array_column($tools, 'color')).')';
 @endphp
-<div class="relative z-50 w-full bg-zinc-950 font-sans text-[13px] leading-none text-zinc-300 antialiased" id="community-banner">
+<div class="relative z-50 w-full bg-[#09090b] font-sans text-[13px] leading-none text-[#d4d4d8] antialiased" id="community-banner">
     <div class="mx-auto flex h-11 max-w-[1440px] items-center justify-between gap-4 px-4">
         <a href="https://tighten.com" class="group flex items-center gap-2.5 whitespace-nowrap">
             <span class="grid shrink-0 grid-cols-3 gap-0.5" aria-hidden="true">
@@ -20,7 +20,7 @@ $gradient = 'linear-gradient(90deg, '.implode(', ', array_column($tools, 'color'
                     <span class="size-1 rounded-full bg-[var(--tool)] opacity-80 transition-opacity group-hover:opacity-100" style="--tool: {{ $tool['color'] }}"></span>
                 @endforeach
             </span>
-            <span><span class="font-semibold text-white">Laravel Community Tools</span> <span class="text-zinc-500 transition-colors max-[359px]:hidden group-hover:text-zinc-300">by Tighten</span></span>
+            <span><span class="font-semibold text-white">Laravel Community Tools</span> <span class="text-[#71717a] transition-colors max-[359px]:hidden group-hover:text-[#d4d4d8]">by Tighten</span></span>
         </a>
 
         <button type="button" class="flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 font-medium text-white ring-1 ring-white/15 ring-inset hover:bg-white/10 lg:hidden" aria-expanded="false" aria-controls="community-banner-tools">
@@ -28,7 +28,7 @@ $gradient = 'linear-gradient(90deg, '.implode(', ', array_column($tools, 'color'
             <svg class="size-3 transition-transform" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg>
         </button>
 
-        <nav id="community-banner-tools" class="absolute inset-x-0 top-full hidden grid-cols-2 gap-1 bg-zinc-950 px-4 pt-1 pb-4 shadow-2xl sm:grid-cols-3 lg:static lg:flex lg:items-center lg:gap-1 lg:bg-transparent lg:p-0 lg:shadow-none" aria-label="Laravel community tools">
+        <nav id="community-banner-tools" class="absolute inset-x-0 top-full hidden grid-cols-2 gap-1 bg-[#09090b] px-4 pt-1 pb-4 shadow-2xl sm:grid-cols-3 lg:static lg:flex lg:items-center lg:gap-1 lg:bg-transparent lg:p-0 lg:shadow-none" aria-label="Laravel community tools">
             @foreach ($tools as $key => $tool)
                 <a
                     href="{{ $tool['url'] }}"
