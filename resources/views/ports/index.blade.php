@@ -13,6 +13,8 @@
     <body class="min-h-screen bg-white font-sans text-black antialiased dark:bg-zinc-950 dark:text-white">
         @php($coverageStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress, App\Enums\PortStatus::NeedsPort])
 
+        <x-community-banner />
+
         <div class="mx-auto flex max-w-7xl flex-col px-5 pb-16 lg:px-12 lg:pb-30">
             <x-site-nav />
 
