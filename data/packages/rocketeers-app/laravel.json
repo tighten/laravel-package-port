@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rocketeers-app/laravel",
+    "description": "Rocketeers integration for Laravel",
+    "repository": "https://github.com/rocketeers-app/laravel",
+    "first_party": false,
+    "capabilities": [
+        "error-tracking",
+        "application-monitoring"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "rocketeers-laravel-rust",
+            "url": "https://github.com/rocketeers-app/laravel-rust",
+            "official": true,
+            "notes": "Reports errors and outgoing HTTP requests to Rocketeers with the same API and payloads as the PHP package, through a background agent, and adds rocketeers:test."
+        }
+    }
+}

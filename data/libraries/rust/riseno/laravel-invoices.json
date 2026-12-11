@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-invoices",
+    "name": "laravel-invoices",
+    "description": "Invoices for Laravel for Rust with gap-free numbering, line items, discounts and taxes, credit notes, and HTML and PDF output.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-currency"
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-scim",
+    "name": "laravel-scim",
+    "description": "A SCIM 2.0 provisioning server for Laravel for Rust that syncs users and groups from Okta, Entra ID and other identity providers into organizations.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "multi-tenancy"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-organization"
+        }
+    ]
+}

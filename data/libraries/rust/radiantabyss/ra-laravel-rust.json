@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/radiantabyss/laravel-rust",
+    "name": "ra-laravel-rust",
+    "description": "RadiantAbyss's shared backend stack for Laravel for Rust: JSON response envelopes, JWT auth with teams and roles, MySQL row helpers, Mailgun mail and uploads.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis",
+        "authentication"
+    ]
+}
