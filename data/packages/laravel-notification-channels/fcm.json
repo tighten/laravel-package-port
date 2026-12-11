@@ -18,6 +18,11 @@
                     "name": "github.com/sanlilab/laravel-go-channels/fcm",
                     "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/fcm",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-fcm",
+                    "url": "https://github.com/bowerbird-si/laravel-go-fcm",
+                    "relation": "port"
                 }
             ]
         },
