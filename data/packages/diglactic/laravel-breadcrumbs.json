@@ -19,7 +19,7 @@
             "status": "in-progress",
             "name": "oxblade-breadcrumbs",
             "url": "https://github.com/bowerbird-si/oxblade-breadcrumbs",
-            "notes": "Direct port of diglactic/laravel-breadcrumbs 10.1.0, tested against PHP-generated fixtures; not released yet.",
+            "notes": "Direct port of diglactic/laravel-breadcrumbs 10.1.0 for oxblade (a Blade engine for Laravel for Rust), maintained by Bowerbird SI, released as 0.1.0 (alpha). 40 of its abilities are covered and 19 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures. Release: https://crates.io/crates/oxblade-breadcrumbs/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-breadcrumbs/",
             "alternatives": [
                 {
                     "name": "laravel-breadcrumbs",

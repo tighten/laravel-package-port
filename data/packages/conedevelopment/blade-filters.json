@@ -1,0 +1,22 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "conedevelopment/blade-filters",
+    "description": "Use filters easily in your blade templates.",
+    "repository": "https://github.com/conedevelopment/blade-filters",
+    "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. `html/template` pipelines already pass values through functions, such as {{ .Name | upper }}."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-filters",
+            "url": "https://github.com/bowerbird-si/oxblade-filters",
+            "notes": "Pipe filters in echoes, such as {{ $name | upper }}, for oxblade (a Blade engine for Laravel for Rust), maintained by Bowerbird SI, released as 0.1.0 (alpha). Follows blade-filters 1.2.0: 55 of its abilities are covered, 25 differ on purpose and 1 is planned, each listed in the repository's parity.toml; tested against PHP-generated fixtures. Release: https://crates.io/crates/oxblade-filters/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-filters/"
+        }
+    }
+}
