@@ -49,6 +49,11 @@
                 {
                     "name": "laravel-rust-telegram-notifications",
                     "url": "https://github.com/frostleee/laravel-rust-telegram-notifications"
+                },
+                {
+                    "name": "laravel-rust-telegram",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-telegram",
+                    "relation": "port"
                 }
             ]
         }
