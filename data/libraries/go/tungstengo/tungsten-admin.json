@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/admin",
+    "name": "github.com/tungstengo/tungsten/admin",
+    "description": "Admin panel for Laravel for Go: describe a model in Go and get lists, forms, filters, bulk actions and exports at /admin.",
+    "status": "in-progress",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

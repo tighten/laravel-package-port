@@ -30,6 +30,11 @@
                 {
                     "name": "laravel-fcm-channel",
                     "url": "https://github.com/sanlilab/laravel-rust-channels/tree/main/crates/laravel-fcm-channel"
+                },
+                {
+                    "name": "laravel-rust-fcm",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-fcm",
+                    "relation": "port"
                 }
             ]
         }
