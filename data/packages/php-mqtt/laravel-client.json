@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "php-mqtt/laravel-client",
+    "description": "A wrapper for the php-mqtt/client library for Laravel.",
+    "repository": "https://github.com/php-mqtt/laravel-client",
+    "first_party": false,
+    "capabilities": [
+        "message-queues"
+    ],
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. y0f/laravel-mqtt is inspired by this package and covers publishing with QoS and retain, subscribing, several connections, auth and TLS, but not last will, client certificates or message persistence.",
+            "alternatives": [
+                {
+                    "name": "laravel-mqtt",
+                    "url": "https://github.com/y0f/laravel-mqtt",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
+}

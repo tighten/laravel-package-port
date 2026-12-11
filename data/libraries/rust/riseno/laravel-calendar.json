@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-calendar",
+    "name": "laravel-calendar",
+    "description": "iCalendar feeds, private per-user feed links, email invites and add-to-calendar links for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/calendar-links"
+        }
+    ]
+}

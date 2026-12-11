@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-workos",
+    "name": "laravel-workos",
+    "description": "WorkOS AuthKit sign-in, SSO, Directory Sync, verified webhooks and the Admin Portal for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "webhooks"
+    ]
+}
