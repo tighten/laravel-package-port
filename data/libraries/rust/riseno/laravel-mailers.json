@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-mailers",
+    "name": "laravel-mailers",
+    "description": "Mandrill, Mailjet, MailerSend and Mailtrap mail transports for Laravel for Rust, with each service's webhooks verified and dispatched as events.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "webhooks"
+    ]
+}
