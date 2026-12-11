@@ -20,6 +20,12 @@
                     "relation": "similar",
                     "wire_compatible": "Same settings table, one row per property with a JSON-encoded payload, and encrypted properties readable with the same APP_KEY",
                     "notes": "Inspired by spatie/laravel-settings: typed settings structs with defaults in a Defaults() method, locked and encrypted properties, without settings migrations, repositories or casts."
+                },
+                {
+                    "name": "github.com/abdulsalamalkhatib96/laravel-go-settings",
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-settings",
+                    "relation": "similar",
+                    "notes": "Typed, runtime-editable settings groups in SQL or Redis with global, brand, tenant and user scopes, encrypted and locked fields, and a separate Laravel for Go integration module. Public beta, and not a port of the PHP package."
                 }
             ]
         },
