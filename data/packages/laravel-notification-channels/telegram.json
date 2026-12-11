@@ -28,6 +28,11 @@
                     "name": "github.com/sanlilab/laravel-go-channels/telegram",
                     "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/telegram",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-telegram",
+                    "url": "https://github.com/bowerbird-si/laravel-go-telegram",
+                    "relation": "port"
                 }
             ]
         },
