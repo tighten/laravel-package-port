@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "wildside/userstamps",
+    "description": "Laravel Userstamps provides an Eloquent trait which automatically maintains `created_by` and `updated_by` columns on your model, populated by the currently authenticated user in your application.",
+    "repository": "https://github.com/mattiverse/Laravel-Userstamps",
+    "first_party": false,
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Model hooks are built in, so created_by and updated_by columns can be filled by hand."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-userstamps",
+            "url": "https://github.com/bowerbird-si/laravel-rust-userstamps",
+            "notes": "Not published on crates.io yet. Community port of userstamps 4.0.0: created_by, updated_by and deleted_by columns, soft deletes and restore, custom columns and resolvers, and creator, editor and destroyer relationships."
+        }
+    }
+}

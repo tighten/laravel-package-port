@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/pisangambon-laravel-rust",
+    "name": "pisangambon-laravel",
+    "description": "Versioned recipes, recipe lines and ingredient requirement explosion for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "trees-and-hierarchies"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmadu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/sawomatang-laravel-rust"
+        }
+    ]
+}

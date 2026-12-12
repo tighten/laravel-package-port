@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/scalpels-app/graft-go",
+    "name": "github.com/scalpels-app/graft-go",
+    "description": "Runs a Laravel PHP app inside a Laravel for Go app through FrankenPHP and shares its sessions, remember-me cookies, cache and queues, so routes can move to Go one at a time.",
+    "status": "ported",
+    "capabilities": [
+        "application-architecture"
+    ]
+}

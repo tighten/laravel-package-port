@@ -1,0 +1,54 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/lecibangkok-laravel-rust",
+    "name": "lecibangkok-laravel",
+    "description": "Orders, order lines, payments, refunds and discounts for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "invoicing"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmadu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/pisangambon-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/manggagedong-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/dukupalembang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/sawomatang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/salakbali-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/markisaungu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/jeruknipis-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/jambubiji-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmuda-laravel-rust"
+        }
+    ]
+}

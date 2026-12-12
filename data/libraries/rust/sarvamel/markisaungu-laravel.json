@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/markisaungu-laravel-rust",
+    "name": "markisaungu-laravel",
+    "description": "Members, membership tiers and loyalty points for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/salakbali-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/dukupalembang-laravel-rust"
+        }
+    ]
+}

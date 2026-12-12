@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/salakbali-laravel-rust",
+    "name": "salakbali-laravel",
+    "description": "Contacts and contact kinds for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ]
+}

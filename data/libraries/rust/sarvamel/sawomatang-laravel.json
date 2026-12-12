@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/sawomatang-laravel-rust",
+    "name": "sawomatang-laravel",
+    "description": "Units, dimensions and conversion factors for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "data-objects"
+    ]
+}

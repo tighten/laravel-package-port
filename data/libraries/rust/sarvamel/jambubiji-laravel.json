@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/jambubiji-laravel-rust",
+    "name": "jambubiji-laravel",
+    "description": "A low-level quantity ledger for Laravel for Rust, with balances per item and location, an append-only movement log and time-interval capacity claims.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}

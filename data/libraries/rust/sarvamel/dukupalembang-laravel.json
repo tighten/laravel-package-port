@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/dukupalembang-laravel-rust",
+    "name": "dukupalembang-laravel",
+    "description": "Money, tax and rounding primitives for Laravel for Rust, with currency exponents and exact integer arithmetic.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ]
+}

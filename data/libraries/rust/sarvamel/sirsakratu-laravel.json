@@ -1,0 +1,34 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/sirsakratu-laravel-rust",
+    "name": "sirsakratu-laravel",
+    "description": "Purchase orders, receipts, bills and supplier payments for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/salakbali-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmadu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/sawomatang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/dukupalembang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/jambubiji-laravel-rust"
+        }
+    ]
+}

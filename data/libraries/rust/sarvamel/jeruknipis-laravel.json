@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/jeruknipis-laravel-rust",
+    "name": "jeruknipis-laravel",
+    "description": "Outlets, registers, shifts and cash counts for point-of-sale apps on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/dukupalembang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/salakbali-laravel-rust"
+        }
+    ]
+}

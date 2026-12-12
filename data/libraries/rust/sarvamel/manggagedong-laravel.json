@@ -1,0 +1,29 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/manggagedong-laravel-rust",
+    "name": "manggagedong-laravel",
+    "description": "Kitchen prep batches, fulfillments and waste tracking for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/pisangambon-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/sawomatang-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmadu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/jambubiji-laravel-rust"
+        }
+    ]
+}
