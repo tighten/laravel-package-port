@@ -23,6 +23,11 @@
                     "name": "laravel-rust-notification-channels",
                     "url": "https://github.com/theanupambista/laravel-rust-notification-channels",
                     "relation": "similar"
+                },
+                {
+                    "name": "laravel-rust-notify",
+                    "url": "https://github.com/invokable/laravel-rust-notify",
+                    "relation": "similar"
                 }
             ]
         },

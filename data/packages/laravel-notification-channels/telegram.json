@@ -59,6 +59,11 @@
                     "name": "laravel-rust-telegram",
                     "url": "https://github.com/bowerbird-si/laravel-rust-telegram",
                     "relation": "port"
+                },
+                {
+                    "name": "laravel-rust-notify",
+                    "url": "https://github.com/invokable/laravel-rust-notify",
+                    "relation": "similar"
                 }
             ]
         }

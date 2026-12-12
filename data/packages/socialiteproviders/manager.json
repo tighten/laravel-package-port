@@ -20,7 +20,7 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No direct port with the full provider catalog yet. laravel-socialite-providers adds 13 common providers (Facebook, LinkedIn, Discord, GitLab, Slack, Azure and more) to Laravel for Rust's social login, and laravel-rust-socialite-providers ports the manager's extend and config loading, OAuth 1.0a and 10 drivers (Google, GitHub, Slack, Facebook, Azure, Okta, GitLab, Twitch, Discord, Twitter), but neither has the other ~270 providers or Sign in with Apple. laravel-socialite-apple and laravel-socialite-bitbucket add Sign in with Apple and Bitbucket Cloud as drivers for the framework's social login. laravel-openid-connect adds any OpenID Connect issuer as a provider. laravel-rust-oidc ports kovah/laravel-socialite-oidc, a single OpenID Connect provider.",
+            "notes": "No direct port with the full provider catalog yet. laravel-socialite-providers adds 13 common providers (Facebook, LinkedIn, Discord, GitLab, Slack, Azure and more) to Laravel for Rust's social login, and laravel-rust-socialite-providers ports the manager's extend and config loading, OAuth 1.0a and 10 drivers (Google, GitHub, Slack, Facebook, Azure, Okta, GitLab, Twitch, Discord, Twitter), but neither has the other ~270 providers or Sign in with Apple. laravel-socialite-apple and laravel-socialite-bitbucket add Sign in with Apple and Bitbucket Cloud as drivers for the framework's social login. laravel-openid-connect adds any OpenID Connect issuer as a provider. laravel-rust-oidc ports kovah/laravel-socialite-oidc, a single OpenID Connect provider. laravel-rust-social adds GitLab, Discord and LINE drivers.",
             "alternatives": [
                 {
                     "name": "laravel-socialite-providers",
@@ -56,6 +56,11 @@
                 {
                     "name": "laravel-socialite-bitbucket",
                     "url": "https://github.com/riseno/laravel-socialite-bitbucket",
+                    "relation": "similar"
+                },
+                {
+                    "name": "laravel-rust-social",
+                    "url": "https://github.com/invokable/laravel-rust-social",
                     "relation": "similar"
                 }
             ]
