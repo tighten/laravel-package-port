@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-belgian-postcodes",
+    "name": "laravel-rust-belgian-postcodes",
+    "description": "Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities, provinces and regions with lookups both ways, for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ]
+}

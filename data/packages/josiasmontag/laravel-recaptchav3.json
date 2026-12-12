@@ -8,6 +8,12 @@
         "bot-protection"
     ],
     "ports": {
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-recaptcha",
+            "url": "https://github.com/bowerbird-si/laravel-go-recaptcha",
+            "notes": "Alpha release (v0.1.0 on the Go module proxy). Ports reCAPTCHA v3 verification, the V3Rule validation rule, template helpers and a testing fake, checked against PHP fixtures; also covers anhskohbo/no-captcha."
+        },
         "rust": {
             "status": "in-progress",
             "name": "laravel-rust-recaptcha",

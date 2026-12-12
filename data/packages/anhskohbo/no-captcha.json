@@ -22,6 +22,11 @@
                 {
                     "name": "github.com/bowerbird-si/laravel-go-turnstile",
                     "url": "https://github.com/bowerbird-si/laravel-go-turnstile"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-recaptcha",
+                    "url": "https://github.com/bowerbird-si/laravel-go-recaptcha",
+                    "relation": "port"
                 }
             ]
         },

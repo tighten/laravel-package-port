@@ -21,8 +21,11 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Laravel for Rust supports PostgreSQL, MySQL/MariaDB and SQLite. Oracle's `oracledb` crate exists, but nothing plugs it into `laravel::db`."
+            "status": "ported",
+            "name": "laravel-oracle-rust",
+            "url": "https://github.com/yajra/laravel-oracle-rust",
+            "official": true,
+            "notes": "Port of laravel-oci8 13.14.1 (0.1.0 on crates.io): Oracle connections, queries, schema changes, stored routines, model persistence, auth and validation through an injected `Oracle` service. The framework's built-in `laravel::db`, cache, queue and migrations can't switch to Oracle."
         }
     }
 }
