@@ -10,8 +10,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. Model hooks are built in, so created_by and updated_by columns can be filled by hand."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-userstamps",
+            "url": "https://github.com/bowerbird-si/laravel-go-userstamps",
+            "notes": "Alpha (v0.1.0). Community port of userstamps 4.0.0: created_by, updated_by and deleted_by columns, soft deletes and restore, custom columns and resolvers, and creator, editor and destroyer relationships."
         },
         "rust": {
             "status": "in-progress",
