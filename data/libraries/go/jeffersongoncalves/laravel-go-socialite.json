@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-socialite",
+    "name": "github.com/jeffersongoncalves/laravel-go-socialite",
+    "description": "Account linking and ready-made login routes on top of Laravel for Go's social login, with encrypted provider tokens and user registration.",
+    "status": "ported",
+    "capabilities": [
+        "social-login"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/socialite"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-whatsapp",
+    "name": "github.com/jeffersongoncalves/laravel-go-whatsapp",
+    "description": "WhatsApp messages through the Evolution API for Laravel for Go, plus rate-limited one-time sign-in codes kept hashed in the session.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "one-time-passwords"
+    ]
+}

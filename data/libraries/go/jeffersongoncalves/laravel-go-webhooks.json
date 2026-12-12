@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-webhooks",
+    "name": "github.com/jeffersongoncalves/laravel-go-webhooks",
+    "description": "Outgoing webhooks for Laravel for Go: endpoints per model and event, HMAC-signed queued calls with retries, and a delivery log.",
+    "status": "ported",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-server"
+        }
+    ]
+}

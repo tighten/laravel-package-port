@@ -1,0 +1,18 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "givebutter/laravel-keyable",
+    "description": "Add API keys to your Laravel models",
+    "repository": "https://github.com/givebutter/laravel-keyable",
+    "first_party": false,
+    "capabilities": [
+        "api-tokens"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/jeffersongoncalves/laravel-go-keyable",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-keyable",
+            "notes": "Community port with hashed keys on any model, header or bearer middleware, last-used tracking and revocation."
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "codebyray/laravel-review-rateable",
+    "description": "Review & Rating system for Laravel 10, 11, 12 & 13",
+    "repository": "https://github.com/codebyray/laravel-review-rateable",
+    "first_party": false,
+    "capabilities": [
+        "tags"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/jeffersongoncalves/laravel-go-review-rateable",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-review-rateable",
+            "notes": "Community port with reviews on any model, per-department criteria, approval, recommendations and averages."
+        }
+    }
+}

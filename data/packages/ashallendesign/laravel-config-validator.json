@@ -1,0 +1,24 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "ashallendesign/laravel-config-validator",
+    "description": "A package for validating your Laravel app's config.",
+    "repository": "https://github.com/ash-jc-allen/laravel-config-validator",
+    "first_party": false,
+    "capabilities": [
+        "validation"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-config-validator",
+            "url": "https://github.com/bowerbird-si/laravel-rust-config-validator",
+            "notes": "Community port of 3.0.0 with rulesets, boot-time checks and config:validate; published on crates.io but marked alpha."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-config-validator",
+            "url": "https://github.com/bowerbird-si/laravel-go-config-validator",
+            "notes": "Community port of 3.0.0 with rulesets, boot-time checks and config:validate; v0.1.0 is marked alpha."
+        }
+    }
+}
