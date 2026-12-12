@@ -9,8 +9,11 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No maintained Go wrapper. `u2takey/ffmpeg-go` hasn't changed since 2024; the `process` package can run ffmpeg yourself."
+            "status": "ported",
+            "name": "github.com/protonemedia/laravel-go-ffmpeg",
+            "url": "https://github.com/protonemedia/laravel-go-ffmpeg",
+            "official": true,
+            "notes": "Beta."
         },
         "rust": {
             "status": "ported",

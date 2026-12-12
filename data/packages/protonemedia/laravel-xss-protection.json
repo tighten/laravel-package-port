@@ -17,9 +17,18 @@
         },
         "go": {
             "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/xssprotection",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/xssprotection",
-            "notes": "Community port in OzSuite for Go: input-cleaning middleware with the PHP package's null, terminate and event modes. Cleans with bluemonday instead of voku/anti-xss."
+            "name": "github.com/protonemedia/laravel-go-xss-protection",
+            "url": "https://github.com/protonemedia/laravel-go-xss-protection",
+            "official": true,
+            "notes": "Official Go module (beta): XSS-cleaning input middleware using voku/anti-xss rules.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/xssprotection",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/xssprotection",
+                    "relation": "port",
+                    "notes": "Community port in OzSuite for Go: input-cleaning middleware with the PHP package's null, terminate and event modes. Cleans with bluemonday instead of voku/anti-xss."
+                }
+            ]
         }
     }
 }

@@ -1,0 +1,33 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "protonemedia/laravel-cross-eloquent-search",
+    "description": "Laravel package to search through multiple Eloquent models. Supports pagination, eager loading relations, single/multiple columns, sorting and scoped queries.",
+    "repository": "https://github.com/protonemedia/laravel-cross-eloquent-search",
+    "first_party": false,
+    "capabilities": [
+        "full-text-search"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cross-model-search",
+            "url": "https://github.com/protonemedia/laravel-rust-cross-model-search",
+            "official": true,
+            "notes": "Official Rust crate (beta)."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/protonemedia/laravel-go-cross-model-search",
+            "url": "https://github.com/protonemedia/laravel-go-cross-model-search",
+            "official": true,
+            "notes": "Official Go module (beta).",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/crosssearch",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/crosssearch",
+                    "relation": "port"
+                }
+            ]
+        }
+    }
+}
