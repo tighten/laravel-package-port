@@ -20,6 +20,12 @@
                     "relation": "port"
                 }
             ]
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-graphiql",
+            "url": "https://github.com/bowerbird-si/laravel-go-graphiql",
+            "notes": "Alpha, per its README. GraphiQL 4 on configurable routes with SRI-pinned CDN assets, CSP nonces, view overrides and a graphiql:download-assets command for local assets."
         }
     }
 }

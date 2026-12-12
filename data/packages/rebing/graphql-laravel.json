@@ -10,7 +10,7 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/99designs/gqlgen` is a general-purpose library, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you.",
+            "notes": "No Laravel port yet. `github.com/99designs/gqlgen` is a general-purpose library, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you. `github.com/paulmanoni/laravel-go-graph` is a code-first GraphQL package for Laravel for Go with typed queries and mutations, per-field auth, gate and guard checks, error codes and a graph:schema command, but no multiple schemas, pagination types, unions, interfaces, uploads or eager-loading select fields.",
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
@@ -23,6 +23,11 @@
                     "url": "https://github.com/graph-gophers/graphql-go",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/paulmanoni/laravel-go-graph",
+                    "url": "https://github.com/paulmanoni/laravel-go-graph",
+                    "relation": "similar"
                 }
             ]
         },
