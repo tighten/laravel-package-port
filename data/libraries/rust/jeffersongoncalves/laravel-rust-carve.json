@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-carve",
+    "name": "jeffersongoncalves-laravel-rust-carve",
+    "description": "Carve markup for Laravel for Rust: render profiles, a validation rule, linting and plain-text excerpts.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ]
+}

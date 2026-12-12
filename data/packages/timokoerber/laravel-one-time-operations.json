@@ -9,8 +9,10 @@
     ],
     "ports": {
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-operations runs one-time operations tracked like migrations (`operations:make`, `operations:process`, `operations:status`, manual operations, tenants), but it ports a fork of this package and does not dispatch operations to the queue or support tags.",
+            "status": "in-progress",
+            "name": "jeffersongoncalves-laravel-rust-one-time-operations",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-one-time-operations",
+            "notes": "Not published on crates.io yet. Direct port that runs operations inline or on the queue, with tags, --test and operations:show; operations are listed in code, so there is no operations:make. laravel-operations-rs ports a fork of this package.",
             "alternatives": [
                 {
                     "name": "laravel-operations-rs",

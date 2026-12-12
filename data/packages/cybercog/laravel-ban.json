@@ -15,8 +15,10 @@
             "notes": "Bans table, banned_at column, banned scopes, events, forbid and log-out middleware, and ban:delete-expired."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. Laravel for Rust has no bans; its authentication docs suggest checking account status in a middleware or at login. No general-purpose library covers banning models."
+            "status": "in-progress",
+            "name": "jeffersongoncalves-laravel-rust-ban",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-ban",
+            "notes": "Not published on crates.io yet. Community port with a bans table, banned_at column, middleware and scheduled expiry (GitHub release 0.1.0)."
         }
     }
 }

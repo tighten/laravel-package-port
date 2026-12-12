@@ -13,6 +13,12 @@
             "name": "github.com/jeffersongoncalves/laravel-go-review-rateable",
             "url": "https://github.com/jeffersongoncalves/laravel-go-review-rateable",
             "notes": "Community port with reviews on any model, per-department criteria, approval, recommendations and averages."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "jeffersongoncalves-laravel-rust-review-rateable",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-review-rateable",
+            "notes": "Not published on crates.io yet. Community port with reviews on any model, per-department criteria, approval and averages."
         }
     }
 }

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-socialite",
+    "name": "jeffersongoncalves-laravel-rust-socialite",
+    "description": "Account linking and ready-made social login routes on top of Laravel for Rust's social login, with encrypted provider tokens.",
+    "status": "in-progress",
+    "capabilities": [
+        "social-login"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/socialite"
+        }
+    ]
+}

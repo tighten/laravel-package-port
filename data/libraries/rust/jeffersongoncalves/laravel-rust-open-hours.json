@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-open-hours",
+    "name": "jeffersongoncalves-laravel-rust-open-hours",
+    "description": "Business opening hours for Laravel for Rust: weekly schedule, holidays and special dates, timezone and open or closed status, stored as settings.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/opening-hours"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-settings"
+        }
+    ]
+}

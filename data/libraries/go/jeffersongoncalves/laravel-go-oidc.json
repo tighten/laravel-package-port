@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-oidc",
+    "name": "github.com/jeffersongoncalves/laravel-go-oidc",
+    "description": "OpenID Connect sign-in for Laravel for Go: provider discovery and registration on the framework's social login, linked identities and user provisioning.",
+    "status": "ported",
+    "capabilities": [
+        "social-login",
+        "authentication"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-whatsapp",
+    "name": "jeffersongoncalves-laravel-rust-whatsapp",
+    "description": "WhatsApp messages through the Evolution API for Laravel for Rust, plus hashed, expiring one-time sign-in codes.",
+    "status": "in-progress",
+    "capabilities": [
+        "chat-notifications",
+        "one-time-passwords"
+    ]
+}

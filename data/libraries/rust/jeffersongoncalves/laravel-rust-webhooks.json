@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-webhooks",
+    "name": "jeffersongoncalves-laravel-rust-webhooks",
+    "description": "Outgoing webhooks for Laravel for Rust: endpoints per model and event, HMAC-signed queued calls with retries, and a delivery log.",
+    "status": "in-progress",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-server"
+        }
+    ]
+}

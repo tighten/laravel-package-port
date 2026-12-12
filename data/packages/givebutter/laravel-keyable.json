@@ -13,6 +13,12 @@
             "name": "github.com/jeffersongoncalves/laravel-go-keyable",
             "url": "https://github.com/jeffersongoncalves/laravel-go-keyable",
             "notes": "Community port with hashed keys on any model, header or bearer middleware, last-used tracking and revocation."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "jeffersongoncalves-laravel-rust-keyable",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-keyable",
+            "notes": "Not published on crates.io yet. Community port with hashed keys on any model, header or bearer middleware, last-used tracking and revocation."
         }
     }
 }

@@ -10,11 +10,16 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No port of Spatie's package yet. laravel-go-passkeys ports the first-party laravel/passkeys.",
+            "notes": "No complete port of Spatie's package yet. jeffersongoncalves/laravel-go-passkeys ports its passkeys table and the registration and login ceremonies, but has no routes or UI components. WendellAdriel/laravel-go-passkeys ports the first-party laravel/passkeys.",
             "alternatives": [
                 {
                     "name": "github.com/WendellAdriel/laravel-go-passkeys",
                     "url": "https://github.com/WendellAdriel/laravel-go-passkeys"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-passkeys",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-passkeys",
+                    "relation": "port"
                 }
             ]
         },
