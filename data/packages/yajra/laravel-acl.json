@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "yajra/laravel-acl",
+    "description": "Laravel ACL is a simple role, permission ACL for Laravel Framework.",
+    "repository": "https://github.com/yajra/laravel-acl",
+    "first_party": false,
+    "capabilities": [
+        "roles-and-permissions"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-acl",
+            "url": "https://github.com/yajra/laravel-acl-rust",
+            "official": true,
+            "notes": "Not published on crates.io yet. Port of laravel-acl 13.1.0: roles, permissions and resources, with an optional Laravel for Rust service provider, migrations and authorization middleware."
+        }
+    }
+}

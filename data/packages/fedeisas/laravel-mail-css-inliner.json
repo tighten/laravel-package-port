@@ -29,6 +29,11 @@
             "notes": "Inlines the CSS of every HTML email through a service provider, with extra stylesheets from MAIL_CSS_INLINER_FILES.",
             "alternatives": [
                 {
+                    "name": "laravel-rust-mail-css-inliner",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-mail-css-inliner",
+                    "relation": "port"
+                },
+                {
                     "name": "css-inline",
                     "url": "https://github.com/Stranger6667/css-inline",
                     "relation": "similar",
