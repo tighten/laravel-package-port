@@ -1,0 +1,30 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-notification-channels/discord",
+    "description": "Laravel notification driver for Discord.",
+    "repository": "https://github.com/laravel-notification-channels/discord",
+    "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-discord",
+            "url": "https://github.com/bowerbird-si/laravel-rust-discord",
+            "notes": "Alpha (0.1.0 on crates.io). Port of the channel: message builder, embeds and components, DM channel resolution and the gateway setup command, checked against PHP fixtures.",
+            "alternatives": [
+                {
+                    "name": "laravel-discord-channel",
+                    "url": "https://github.com/sanlilab/laravel-rust-channels/tree/main/crates/laravel-discord-channel",
+                    "relation": "similar"
+                },
+                {
+                    "name": "laravel-rust-notification-channels",
+                    "url": "https://github.com/theanupambista/laravel-rust-notification-channels",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
+}
