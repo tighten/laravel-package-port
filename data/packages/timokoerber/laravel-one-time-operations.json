@@ -19,10 +19,11 @@
             ]
         },
         "go": {
-            "status": "in-progress",
-            "name": "laravel-one-time-operations-go",
+            "status": "ported",
+            "name": "github.com/francofgp/laravel-one-time-operations-go",
             "url": "https://github.com/francofgp/laravel-one-time-operations-go",
-            "notes": "Not published on the Go module proxy yet. Same commands, flags and operations table as the PHP package."
+            "notes": "Direct port of 1.4.6 with every command and flag, including `--isolated`, the `make:operation` alias and a custom stub. Operations are compiled into an `All` list that `operations:make` maintains instead of being discovered from files. `parity.toml` lists every ability and its test.",
+            "wire_compatible": "Same `operations` table, columns and migration name (`2023_02_28_000000_create_one_time_operations_table`)"
         }
     }
 }
