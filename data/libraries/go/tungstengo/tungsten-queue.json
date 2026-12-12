@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/plugins/queue",
+    "name": "github.com/tungstengo/tungsten/plugins/queue",
+    "description": "Queue and scheduler monitor for the Tungsten admin panel: pending and failed jobs with retry, throughput, and scheduled task runs.",
+    "status": "in-progress",
+    "capabilities": [
+        "message-queues",
+        "application-monitoring"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/tungstengo/tungsten/admin"
+        },
+        {
+            "type": "similar-to",
+            "target": "laravel/horizon"
+        }
+    ]
+}

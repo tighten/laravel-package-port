@@ -14,6 +14,13 @@
             "url": "https://github.com/InnoGE/laravel-msgraph-mail-rust",
             "official": true,
             "notes": "Official Rust port: sends mail through the Microsoft Graph API."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/InnoGE/laravel-msgraph-mail-go",
+            "url": "https://github.com/InnoGE/laravel-msgraph-mail-go",
+            "official": true,
+            "notes": "Official Go port: a microsoft-graph mail transport with client secret or certificate auth and large attachments."
         }
     }
 }
