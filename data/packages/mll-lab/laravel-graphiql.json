@@ -12,7 +12,14 @@
             "status": "ported",
             "name": "laravel-graphiql",
             "url": "https://github.com/COCOUVI/laravel-rust-graphiql",
-            "notes": "GraphiQL 4 with the Explorer plugin on one configurable route, outside the web and api groups, so there is no session and no CSRF token. Sets the path, the GraphQL endpoint, the subscription endpoint and the enabled flag from the environment; assets come from the jsDelivr CDN. Several routes, local assets and a configurable route group are planned."
+            "notes": "GraphiQL 4 with the Explorer plugin on one configurable route, outside the web and api groups, so there is no session and no CSRF token. Sets the path, the GraphQL endpoint, the subscription endpoint and the enabled flag from the environment; assets come from the jsDelivr CDN. Several routes, local assets and a configurable route group are planned.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-graphiql",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-graphiql",
+                    "relation": "port"
+                }
+            ]
         }
     }
 }

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-coda",
+    "name": "laravel-rust-coda",
+    "description": "Rust port of codelicious/php-coda-parser: parses Belgian CODA bank statement files into typed statements, accounts, transactions and messages for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "payments"
+    ]
+}

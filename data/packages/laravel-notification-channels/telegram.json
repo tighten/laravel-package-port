@@ -33,6 +33,11 @@
                     "name": "github.com/bowerbird-si/laravel-go-telegram",
                     "url": "https://github.com/bowerbird-si/laravel-go-telegram",
                     "relation": "port"
+                },
+                {
+                    "name": "github.com/invokable/laravel-go-notifications",
+                    "url": "https://github.com/invokable/laravel-go-notifications",
+                    "relation": "similar"
                 }
             ]
         },

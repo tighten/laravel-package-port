@@ -41,6 +41,11 @@
                     "name": "github.com/sanlilab/laravel-go-channels/discord",
                     "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/discord",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/invokable/laravel-go-notifications",
+                    "url": "https://github.com/invokable/laravel-go-notifications",
+                    "relation": "similar"
                 }
             ]
         }
