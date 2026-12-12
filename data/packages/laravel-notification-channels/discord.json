@@ -25,6 +25,12 @@
                     "relation": "similar"
                 }
             ]
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "laravel-go-discord",
+            "url": "https://github.com/bowerbird-si/laravel-go-discord",
+            "notes": "Alpha (v0.1.0 on the Go module proxy). Port of the channel: message builder, embeds and components, DM channel resolution and the discord:setup command, checked against PHP fixtures."
         }
     }
 }

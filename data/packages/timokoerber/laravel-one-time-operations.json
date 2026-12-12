@@ -17,6 +17,12 @@
                     "url": "https://github.com/jfatr/laravel-operations-rs"
                 }
             ]
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "laravel-one-time-operations-go",
+            "url": "https://github.com/francofgp/laravel-one-time-operations-go",
+            "notes": "Not published on the Go module proxy yet. Same commands, flags and operations table as the PHP package."
         }
     }
 }

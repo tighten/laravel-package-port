@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. Laravel for Go has no bans; its authentication docs show how to keep suspended users out with a custom user query. No general-purpose library covers banning models."
+            "status": "ported",
+            "name": "laravel-go-ban",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-ban",
+            "notes": "Bans table, banned_at column, banned scopes, events, forbid and log-out middleware, and ban:delete-expired."
         },
         "rust": {
             "status": "needs-port",

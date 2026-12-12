@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-carve",
+    "name": "github.com/jeffersongoncalves/laravel-go-carve",
+    "description": "Carve markup for Laravel for Go: named render profiles, a validation rule, plain-text excerpts and template functions.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}
