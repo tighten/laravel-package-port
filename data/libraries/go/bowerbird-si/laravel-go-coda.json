@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-coda",
+    "name": "github.com/bowerbird-si/laravel-go-coda",
+    "description": "Go port of codelicious/php-coda-parser: parses Belgian CODA bank statement files into typed records for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "payments"
+    ]
+}
