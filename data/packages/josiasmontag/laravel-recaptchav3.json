@@ -1,0 +1,18 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "josiasmontag/laravel-recaptchav3",
+    "description": "Recaptcha V3 for Laravel package",
+    "repository": "https://github.com/josiasmontag/laravel-recaptchav3",
+    "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-recaptcha",
+            "url": "https://github.com/bowerbird-si/laravel-rust-recaptcha",
+            "notes": "Alpha release (0.1.0 on crates.io). Ports reCAPTCHA v3 verification with action and score checks, the RecaptchaV3 validation rule, template helpers and a testing fake; also covers anhskohbo/no-captcha."
+        }
+    }
+}

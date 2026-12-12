@@ -39,6 +39,11 @@
                 {
                     "name": "laravel-turnstile",
                     "url": "https://github.com/coderflexx/laravel-turnstile-rs"
+                },
+                {
+                    "name": "laravel-rust-recaptcha",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-recaptcha",
+                    "relation": "port"
                 }
             ]
         }
