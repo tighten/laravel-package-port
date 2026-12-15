@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/hclabsco/laravel-model-sync/tree/main/go",
+    "name": "github.com/hclabsco/laravel-model-sync/go",
+    "description": "Checks Laravel for Go model structs against the migrated PostgreSQL schema and fails CI on drift; writes models for tables that have none.",
+    "status": "ported",
+    "capabilities": [
+        "database-reverse-engineering"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "reliese/laravel"
+        }
+    ]
+}
