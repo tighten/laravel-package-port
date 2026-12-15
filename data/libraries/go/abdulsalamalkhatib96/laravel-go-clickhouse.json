@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-clickhouse",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-clickhouse",
+    "description": "Named ClickHouse analytics connections, batch ingest and migrations over the official driver, with an experimental Laravel for Go adapter and commands.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Linkxtr/laravel-links-go",
+    "name": "github.com/Linkxtr/laravel-links-go",
+    "description": "Short links with password, expiry and click limits, retargeting pixels and privacy-first click analytics for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "ashallendesign/short-url"
+        }
+    ]
+}

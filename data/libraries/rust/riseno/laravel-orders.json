@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-orders",
+    "name": "laravel-orders",
+    "description": "Orders, order lines, payments, fulfilment and refunds through one state machine, with optional cart, inventory and shipping integration, for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

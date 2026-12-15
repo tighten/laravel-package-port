@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/liveforge/liveui",
+    "name": "github.com/liveforge/liveui",
+    "description": "Live UI components (buttons, fields, dialogs, tabs, tables and more) with templates and Tailwind styles for laravel-go-liveview.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/paulmanoni/laravel-go-liveview"
+        },
+        {
+            "type": "similar-to",
+            "target": "livewire/flux"
+        }
+    ]
+}

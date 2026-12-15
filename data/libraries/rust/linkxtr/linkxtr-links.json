@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Linkxtr/linkxtr-links",
+    "name": "linkxtr-links",
+    "description": "Short links with password, expiry and click limits, retargeting pixels and privacy-first click analytics for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "ashallendesign/short-url"
+        }
+    ]
+}
