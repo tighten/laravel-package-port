@@ -10,7 +10,14 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No generator yet for model structs from an existing database. Nice-to-have."
+            "notes": "No direct port yet. laravel-model-sync writes model structs for the tables of an existing PostgreSQL database (no relations) and fails CI when a model drifts from its table.",
+            "alternatives": [
+                {
+                    "name": "github.com/hclabsco/laravel-model-sync/go",
+                    "url": "https://github.com/hclabsco/laravel-model-sync/tree/main/go",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
