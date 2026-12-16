@@ -1,0 +1,24 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Linkxtr/linkxtr-biopage",
+    "name": "linkxtr-biopage",
+    "description": "Branded link-in-bio pages with tracked short links, QR codes, retargeting pixels and funnel analytics for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "qr-codes-and-barcodes",
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/Linkxtr/linkxtr-links"
+        },
+        {
+            "type": "wire-compatible-with",
+            "target": "go:github.com/Linkxtr/laravel-biopage-go",
+            "notes": "Both follow the same laravel-biopage spec: the same four tables and LARAVEL_BIOPAGE_* config."
+        }
+    ]
+}

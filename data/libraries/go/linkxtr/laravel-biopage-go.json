@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Linkxtr/laravel-biopage-go",
+    "name": "github.com/Linkxtr/laravel-biopage-go",
+    "description": "Branded link-in-bio pages with tracked short links, QR codes, retargeting pixels and funnel analytics for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "qr-codes-and-barcodes",
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "go:github.com/Linkxtr/laravel-links-go"
+        }
+    ]
+}

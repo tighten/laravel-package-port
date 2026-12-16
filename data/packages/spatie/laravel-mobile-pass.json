@@ -21,6 +21,13 @@
                     "relation": "port"
                 }
             ]
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/spatie/laravel-mobile-pass-go",
+            "url": "https://github.com/spatie/laravel-mobile-pass-go",
+            "official": true,
+            "notes": "Apple Wallet and Google Wallet passes with pushed updates, for Laravel for Go v0.3.0 (v0.1.0)."
         }
     }
 }
