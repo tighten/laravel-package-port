@@ -15,8 +15,8 @@
             "notes": "Livewire's wire protocol, driven by the official livewire.js client: wire:model, wire:click, wire:navigate, events, lazy loading, uploads and a test helper. No islands, slots, reactive props, #[Modelable] or pagination.",
             "alternatives": [
                 {
-                    "name": "github.com/paulmanoni/laravel-go-liveview/laravel",
-                    "url": "https://github.com/paulmanoni/laravel-go-liveview",
+                    "name": "github.com/liveforge/laravel-go-liveview/laravel",
+                    "url": "https://github.com/liveforge/laravel-go-liveview",
                     "relation": "similar"
                 }
             ]

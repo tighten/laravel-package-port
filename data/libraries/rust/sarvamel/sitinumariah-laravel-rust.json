@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/sitinumariah-laravel-rust",
+    "name": "sitinumariah-laravel",
+    "description": "Spells signed integers and finite decimals as Indonesian words for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ]
+}

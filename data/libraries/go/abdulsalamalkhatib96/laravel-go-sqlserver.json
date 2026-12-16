@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-sqlserver",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-sqlserver",
+    "description": "Encrypted Microsoft SQL Server connection pools with a Laravel for Go service adapter.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ]
+}

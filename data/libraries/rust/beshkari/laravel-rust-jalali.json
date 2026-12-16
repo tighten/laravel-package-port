@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Beshkari/laravel-rust-jalali",
+    "name": "laravel-rust-jalali",
+    "description": "Typed Solar Hijri (Jalali) dates with parsing, formatting and arithmetic, plus optional Laravel for Rust integration.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

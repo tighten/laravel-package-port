@@ -38,6 +38,11 @@
                 {
                     "name": "debugbar-for-laravel-rust",
                     "url": "https://github.com/swissrust/debugbar-for-laravel-rust"
+                },
+                {
+                    "name": "laravel-rust-debug-bar",
+                    "url": "https://github.com/safal123/laravel-rust-debug-bar",
+                    "relation": "similar"
                 }
             ]
         }

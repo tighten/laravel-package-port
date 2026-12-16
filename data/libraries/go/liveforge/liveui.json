@@ -11,7 +11,7 @@
     "relations": [
         {
             "type": "plugin-of",
-            "target": "go:github.com/paulmanoni/laravel-go-liveview"
+            "target": "go:github.com/liveforge/laravel-go-liveview"
         },
         {
             "type": "similar-to",
