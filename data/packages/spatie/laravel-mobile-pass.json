@@ -10,9 +10,17 @@
     "ports": {
         "rust": {
             "status": "ported",
-            "name": "laravel-mobile-pass",
-            "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/mobile-pass",
-            "notes": "Apple Wallet and Google Wallet event tickets: build, deliver, store and push updates. No boarding passes, coupons, store cards or generic passes yet."
+            "name": "spatie-laravel-mobile-pass",
+            "url": "https://github.com/spatie/laravel-mobile-pass-rust",
+            "official": true,
+            "notes": "Apple Wallet and Google Wallet passes with pushed updates, for Laravel for Rust 0.3 (v0.1.0).",
+            "alternatives": [
+                {
+                    "name": "laravel-mobile-pass",
+                    "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/mobile-pass",
+                    "relation": "port"
+                }
+            ]
         }
     }
 }

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-billing",
+    "name": "github.com/crenspire/laravel-go-billing",
+    "description": "Subscriptions and one-off payments for Laravel for Go with Stripe and Razorpay behind one API.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/cashier"
+        }
+    ]
+}

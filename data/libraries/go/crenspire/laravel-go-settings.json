@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-settings",
+    "name": "github.com/crenspire/laravel-go-settings",
+    "description": "Typed, database-backed settings groups for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "app-settings"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-settings"
+        }
+    ]
+}

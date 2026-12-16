@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-activitylog",
+    "name": "github.com/crenspire/laravel-go-activitylog",
+    "description": "Activity log for Laravel for Go: manual activities, model events, batches and log names.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-activitylog"
+        }
+    ]
+}

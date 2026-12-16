@@ -1,0 +1,26 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "yajra/laravel-address",
+    "description": "Philippines Address Lookup API for Laravel.",
+    "repository": "https://github.com/yajra/laravel-address",
+    "first_party": false,
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-address",
+            "url": "https://github.com/yajra/laravel-address-rust",
+            "official": true,
+            "notes": "Not published on crates.io yet. PSGC regions, provinces, cities and barangays with a seeder and address columns, for Laravel for Rust 0.3."
+        },
+        "go": {
+            "status": "ported",
+            "name": "go.yajrabox.com/address",
+            "url": "https://github.com/yajra/laravel-address-go",
+            "official": true,
+            "notes": "PSGC seeding, address lookups and cascading address forms for go.laravel.com v0.3.0 (v0.1.0)."
+        }
+    }
+}

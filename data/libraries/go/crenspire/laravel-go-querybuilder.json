@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-querybuilder",
+    "name": "github.com/crenspire/laravel-go-querybuilder",
+    "description": "Build Laravel for Go model queries from a request's query string with allow-listed filters, sorts and includes.",
+    "status": "ported",
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-query-builder"
+        }
+    ]
+}

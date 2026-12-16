@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-medialibrary",
+    "name": "github.com/crenspire/laravel-go-medialibrary",
+    "description": "Attach files to any Laravel for Go model, with collections and queued image conversions.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "image-processing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-medialibrary"
+        }
+    ]
+}

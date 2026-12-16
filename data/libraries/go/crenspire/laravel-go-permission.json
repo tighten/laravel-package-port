@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-permission",
+    "name": "github.com/crenspire/laravel-go-permission",
+    "description": "Roles and permissions for Laravel for Go, with wildcards and a super admin.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}

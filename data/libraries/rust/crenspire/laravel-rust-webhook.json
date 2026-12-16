@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-webhook",
+    "name": "crenspire-webhook",
+    "description": "Receive and send signed webhooks in Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-client"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-server"
+        }
+    ]
+}

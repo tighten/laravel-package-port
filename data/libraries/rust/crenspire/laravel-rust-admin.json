@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-admin",
+    "name": "crenspire-admin",
+    "description": "A lightweight, server-rendered admin panel for Laravel for Rust applications.",
+    "status": "in-progress",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

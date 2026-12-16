@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-permission",
+    "name": "crenspire-permission",
+    "description": "Roles and permissions for Laravel for Rust, with wildcards and a super admin.",
+    "status": "in-progress",
+    "capabilities": [
+        "roles-and-permissions"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}

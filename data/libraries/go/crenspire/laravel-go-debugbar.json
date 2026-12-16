@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-debugbar",
+    "name": "github.com/crenspire/laravel-go-debugbar",
+    "description": "A debug toolbar for Laravel for Go pages: messages, timeline, queries, errors, request, session and more.",
+    "status": "ported",
+    "capabilities": [
+        "debugging"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "barryvdh/laravel-debugbar"
+        }
+    ]
+}

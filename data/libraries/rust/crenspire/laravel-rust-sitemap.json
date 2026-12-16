@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-sitemap",
+    "name": "crenspire-sitemap",
+    "description": "XML sitemaps for Laravel for Rust, built in code or from models.",
+    "status": "in-progress",
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-sitemap"
+        }
+    ]
+}

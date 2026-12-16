@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-tenancy",
+    "name": "github.com/crenspire/laravel-go-tenancy",
+    "description": "Multi-tenancy for Laravel for Go: tenant identification with single-database or database-per-tenant isolation.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "stancl/tenancy"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-multitenancy"
+        }
+    ]
+}

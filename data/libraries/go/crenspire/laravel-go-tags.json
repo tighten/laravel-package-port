@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-tags",
+    "name": "github.com/crenspire/laravel-go-tags",
+    "description": "Tags for any Laravel for Go model, with types, ordering and a polymorphic taggables table.",
+    "status": "ported",
+    "capabilities": [
+        "tags"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-tags"
+        }
+    ]
+}

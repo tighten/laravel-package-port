@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-impersonate",
+    "name": "crenspire-impersonate",
+    "description": "User impersonation for Laravel for Rust: log in as another user and back.",
+    "status": "in-progress",
+    "capabilities": [
+        "user-administration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "lab404/laravel-impersonate"
+        }
+    ]
+}

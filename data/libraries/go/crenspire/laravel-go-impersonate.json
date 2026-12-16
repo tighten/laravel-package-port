@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-impersonate",
+    "name": "github.com/crenspire/laravel-go-impersonate",
+    "description": "User impersonation for Laravel for Go: log in as another user and back.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "lab404/laravel-impersonate"
+        }
+    ]
+}

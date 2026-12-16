@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-twofactor",
+    "name": "github.com/crenspire/laravel-go-twofactor",
+    "description": "Two-factor authentication for Laravel for Go: TOTP, recovery codes, a login challenge and password confirmation.",
+    "status": "ported",
+    "capabilities": [
+        "two-factor-authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/fortify"
+        }
+    ]
+}

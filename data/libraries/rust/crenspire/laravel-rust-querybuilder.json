@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-querybuilder",
+    "name": "crenspire-querybuilder",
+    "description": "Build Laravel for Rust model queries from a request's query string with allow-listed filters, sorts and includes.",
+    "status": "in-progress",
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-query-builder"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-excel",
+    "name": "crenspire-excel",
+    "description": "Streaming XLSX, CSV and TSV exports and validated imports for Laravel for Rust applications.",
+    "status": "in-progress",
+    "capabilities": [
+        "excel-import-export"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "maatwebsite/excel"
+        }
+    ]
+}

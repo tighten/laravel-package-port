@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-backup",
+    "name": "crenspire-backup",
+    "description": "Back up a Laravel for Rust application's databases and files to storage disks.",
+    "status": "in-progress",
+    "capabilities": [
+        "backups"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-backup"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-pdf",
+    "name": "github.com/crenspire/laravel-go-pdf",
+    "description": "Generate PDFs from views in Laravel for Go with headless Chrome or Gotenberg.",
+    "status": "ported",
+    "capabilities": [
+        "pdf-generation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-pdf"
+        },
+        {
+            "type": "similar-to",
+            "target": "barryvdh/laravel-dompdf"
+        }
+    ]
+}

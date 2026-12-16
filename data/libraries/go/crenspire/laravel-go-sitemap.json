@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-sitemap",
+    "name": "github.com/crenspire/laravel-go-sitemap",
+    "description": "XML sitemaps for Laravel for Go, built in code or from models.",
+    "status": "ported",
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-sitemap"
+        }
+    ]
+}

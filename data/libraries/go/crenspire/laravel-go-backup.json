@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-backup",
+    "name": "github.com/crenspire/laravel-go-backup",
+    "description": "Back up a Laravel for Go application's databases and files to storage disks.",
+    "status": "ported",
+    "capabilities": [
+        "backups"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-backup"
+        }
+    ]
+}

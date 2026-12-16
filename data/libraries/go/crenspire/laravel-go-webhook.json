@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-webhook",
+    "name": "github.com/crenspire/laravel-go-webhook",
+    "description": "Receive and send signed webhooks in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-client"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-server"
+        }
+    ]
+}

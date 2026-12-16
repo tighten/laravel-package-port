@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-insight",
+    "name": "github.com/crenspire/laravel-go-insight",
+    "description": "A lightweight debug dashboard for Laravel for Go: requests, queries, errors, logs, jobs and mail.",
+    "status": "ported",
+    "capabilities": [
+        "debugging",
+        "application-monitoring"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/telescope"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-honeypot",
+    "name": "crenspire-honeypot",
+    "description": "Honeypot spam protection for Laravel for Rust forms.",
+    "status": "in-progress",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-honeypot"
+        }
+    ]
+}

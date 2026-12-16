@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-pdf",
+    "name": "crenspire-pdf",
+    "description": "Generate PDFs from views in Laravel for Rust with headless Chrome or Gotenberg.",
+    "status": "in-progress",
+    "capabilities": [
+        "pdf-generation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-pdf"
+        },
+        {
+            "type": "similar-to",
+            "target": "barryvdh/laravel-dompdf"
+        }
+    ]
+}

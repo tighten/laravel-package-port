@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-activitylog",
+    "name": "crenspire-activitylog",
+    "description": "Activity log for Laravel for Rust: manual activities, model events, batches and log names.",
+    "status": "in-progress",
+    "capabilities": [
+        "activity-log"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-activitylog"
+        },
+        {
+            "type": "wire-compatible-with",
+            "target": "go:github.com/crenspire/laravel-go-activitylog",
+            "notes": "Same activity_log table, columns and migration as the Go package, so both stacks can share a database"
+        }
+    ]
+}

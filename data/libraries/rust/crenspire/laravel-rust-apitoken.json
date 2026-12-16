@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-apitoken",
+    "name": "crenspire-apitoken",
+    "description": "Personal access tokens for Laravel for Rust APIs, in the spirit of Laravel Sanctum.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-tokens"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/sanctum"
+        },
+        {
+            "type": "wire-compatible-with",
+            "target": "go:github.com/crenspire/laravel-go-apitoken",
+            "notes": "Same personal_access_tokens table, columns and migration as the Go package, so both stacks can share a database"
+        }
+    ]
+}

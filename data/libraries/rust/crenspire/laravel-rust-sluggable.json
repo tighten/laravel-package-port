@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-sluggable",
+    "name": "crenspire-sluggable",
+    "description": "Unique URL slugs for Laravel for Rust models.",
+    "status": "in-progress",
+    "capabilities": [
+        "slugs"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-sluggable"
+        }
+    ]
+}

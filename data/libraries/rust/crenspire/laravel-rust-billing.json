@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-billing",
+    "name": "crenspire-billing",
+    "description": "Subscriptions and one-off payments for Laravel for Rust with Stripe and Razorpay behind one API.",
+    "status": "in-progress",
+    "capabilities": [
+        "subscription-billing",
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/cashier"
+        }
+    ]
+}

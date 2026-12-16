@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-debugbar",
+    "name": "crenspire-debugbar",
+    "description": "A debug toolbar for Laravel for Rust pages: messages, timeline, queries, errors, request, session and more.",
+    "status": "in-progress",
+    "capabilities": [
+        "debugging"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "barryvdh/laravel-debugbar"
+        }
+    ]
+}

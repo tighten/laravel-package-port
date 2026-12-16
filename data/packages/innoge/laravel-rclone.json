@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "innoge/laravel-rclone",
+    "description": "A sleek PHP wrapper around rclone with Laravel-style fluent API syntax",
+    "repository": "https://github.com/InnoGE/laravel-rclone",
+    "first_party": false,
+    "capabilities": [
+        "file-storage",
+        "backups"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "innoge-laravel-rclone",
+            "url": "https://github.com/InnoGE/laravel-rclone-rust",
+            "official": true,
+            "notes": "Sync, copy and move between Laravel for Rust disks with rclone, for Laravel for Rust 0.3."
+        }
+    }
+}

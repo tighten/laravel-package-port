@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/crenspire/laravel-go-honeypot",
+    "name": "github.com/crenspire/laravel-go-honeypot",
+    "description": "Honeypot spam protection for Laravel for Go forms.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-honeypot"
+        }
+    ]
+}
