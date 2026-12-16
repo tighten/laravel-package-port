@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-ai",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-ai",
+    "description": "LLM inference client with explicit providers, streaming, structured JSON output and typed tools, plus an experimental Laravel for Go service.",
+    "status": "in-progress",
+    "capabilities": [
+        "llm-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/ai"
+        }
+    ]
+}

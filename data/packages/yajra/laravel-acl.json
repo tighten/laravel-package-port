@@ -14,6 +14,13 @@
             "url": "https://github.com/yajra/laravel-acl-rust",
             "official": true,
             "notes": "Not published on crates.io yet. Port of laravel-acl 13.1.0: roles, permissions and resources, with an optional Laravel for Rust service provider, migrations and authorization middleware."
+        },
+        "go": {
+            "status": "ported",
+            "name": "go.yajrabox.com/acl",
+            "url": "https://github.com/yajra/laravel-acl-go",
+            "official": true,
+            "notes": "Port of laravel-acl 13.1.0 for go.laravel.com v0.3.0 (v0.1.0): roles, permissions and resources, migrations, route middleware, view helpers and policy checks."
         }
     }
 }

@@ -9,8 +9,11 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Laravel for Go supports PostgreSQL, MySQL/MariaDB and SQLite. The `godror` Oracle driver works with `database/sql`, but not with models.",
+            "status": "ported",
+            "name": "go.yajrabox.com/oracle",
+            "url": "https://github.com/yajra/laravel-oracle-go",
+            "official": true,
+            "notes": "Port of laravel-oci8 for go.laravel.com v0.3.0 (v0.1.0): Oracle as a default or named connection, queries, schema operations and PL/SQL through godror. Needs CGO and an Oracle Client library.",
             "alternatives": [
                 {
                     "name": "github.com/godror/godror",

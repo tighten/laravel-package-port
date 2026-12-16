@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-jwt",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-jwt",
+    "description": "JWT access tokens with rotating refresh-token families, JWKS verification and a native Laravel for Go request guard.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-tokens",
+        "authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "tymon/jwt-auth"
+        }
+    ]
+}
