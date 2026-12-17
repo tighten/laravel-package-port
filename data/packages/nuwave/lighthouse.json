@@ -31,6 +31,11 @@
                 {
                     "name": "laravel-rust-graphql",
                     "url": "https://crates.io/crates/laravel-rust-graphql"
+                },
+                {
+                    "name": "meridias-beacon",
+                    "url": "https://github.com/ILDaviz/meridias-beacon",
+                    "relation": "similar"
                 }
             ]
         }

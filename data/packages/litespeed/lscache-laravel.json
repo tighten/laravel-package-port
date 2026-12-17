@@ -1,0 +1,18 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "litespeed/lscache-laravel",
+    "description": "LSCache Implementation for Laravel",
+    "repository": "https://github.com/litespeedtech/lscache-laravel",
+    "first_party": false,
+    "capabilities": [
+        "response-caching"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-lscache",
+            "url": "https://github.com/i1yaz/lscache-laravel-rust",
+            "notes": "LSCache middleware, route tagger, vary helper and purge facade with the same config keys."
+        }
+    }
+}
