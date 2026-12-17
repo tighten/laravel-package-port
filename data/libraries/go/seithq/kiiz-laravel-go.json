@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/seithq/kiiz-laravel-go",
+    "name": "github.com/seithq/kiiz-laravel-go",
+    "description": "Configures Laravel for Go apps to run on Kiiz, starting with trusting Kiiz's load balancer for forwarded IP, scheme and host headers.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}
