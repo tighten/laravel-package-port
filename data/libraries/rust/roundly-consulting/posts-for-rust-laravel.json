@@ -1,0 +1,39 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/posts-for-rust-laravel",
+    "name": "posts-for-rust-laravel",
+    "description": "A multilingual, SEO-ready blog engine for Laravel for Rust: per-locale posts, scheduled publishing, categories, tags, slugs, media, likes and reports.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models",
+        "slugs",
+        "seo-meta-tags"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/approvals-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/likes-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/reports-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        }
+    ]
+}

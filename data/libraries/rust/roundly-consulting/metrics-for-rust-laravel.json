@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/metrics-for-rust-laravel",
+    "name": "metrics-for-rust-laravel",
+    "description": "Dashboard metrics for Laravel for Rust: value, trend, progress and partition metrics from any query, with date ranges, reporting timezones, caching and JSON envelopes.",
+    "status": "ported",
+    "capabilities": [
+        "trends"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "flowframe/laravel-trend"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        }
+    ]
+}

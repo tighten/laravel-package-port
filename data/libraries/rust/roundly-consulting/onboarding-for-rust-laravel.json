@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/onboarding-for-rust-laravel",
+    "name": "onboarding-for-rust-laravel",
+    "description": "Define and track multiple onboarding flows for your Laravel for Rust application: ordered steps, progress, sections, dismissals, completion events and a redirecting middleware.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ]
+}

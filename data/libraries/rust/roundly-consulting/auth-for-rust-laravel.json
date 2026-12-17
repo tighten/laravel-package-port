@@ -1,0 +1,47 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/auth-for-rust-laravel",
+    "name": "auth-for-rust-laravel",
+    "description": "Authentication for Laravel for Rust: password, magic-link, email-OTP and passkey login, two-factor challenges, JWT sessions with rotating refresh tokens, invitations and email verification.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "two-factor-authentication",
+        "passkeys"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/fortify"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/jwt-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/refresh-tokens-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/two-factor-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/passkeys-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/qr-for-rust-laravel"
+        }
+    ]
+}

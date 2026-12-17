@@ -1,0 +1,59 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/events-for-rust-laravel",
+    "name": "events-for-rust-laravel",
+    "description": "Real-world events for Laravel for Rust: venues with near-me search, ticket types priced in Money, RSVPs with a race-free waitlist, QR check-in, invitations, iCalendar feeds and JSON-LD.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "geolocation",
+        "qr-codes-and-barcodes"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/geolocation-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/lifecycle-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/money-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/qr-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/query-builder-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/tags-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/translatable-for-rust-laravel"
+        }
+    ]
+}

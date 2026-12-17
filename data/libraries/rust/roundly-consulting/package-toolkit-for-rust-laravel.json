@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/package-toolkit-for-rust-laravel",
+    "name": "package-toolkit-for-rust-laravel",
+    "description": "Building blocks for Laravel for Rust packages: translations with en/sk files, the request locale, fail-loud config values and secrets.",
+    "status": "ported",
+    "capabilities": [
+        "package-development",
+        "translations"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-package-tools"
+        }
+    ]
+}

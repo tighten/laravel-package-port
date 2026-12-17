@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/notifications-for-rust-laravel",
+    "name": "notifications-for-rust-laravel",
+    "description": "Typed notifications for Laravel for Rust: an inbox, mail de-duplication, quiet hours, digests, reminders and per-user preferences.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "push-notifications"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/options-for-rust-laravel"
+        }
+    ]
+}

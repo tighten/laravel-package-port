@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/messages-for-rust-laravel",
+    "name": "messages-for-rust-laravel",
+    "description": "Messages between your models for Laravel for Rust: direct and group threads, roles, read receipts, unread counts, attachments, broadcasting and pruning.",
+    "status": "ported",
+    "capabilities": [
+        "websockets",
+        "file-uploads"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        }
+    ]
+}

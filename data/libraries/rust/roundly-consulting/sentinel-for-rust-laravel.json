@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/sentinel-for-rust-laravel",
+    "name": "sentinel-for-rust-laravel",
+    "description": "Tamper-evident models, an append-only ledger with checkpoints, rotating key rings, RFC 9421 HTTP message signatures, idempotency keys and nonces for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "model-history",
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/addresses-for-rust-laravel",
+    "name": "addresses-for-rust-laravel",
+    "description": "Addresses for Laravel for Rust models: typed address books, one primary per type, soft deletes and country names.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ]
+}

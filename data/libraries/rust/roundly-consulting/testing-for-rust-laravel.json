@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/testing-for-rust-laravel",
+    "name": "testing-for-rust-laravel",
+    "description": "Test helpers for Laravel for Rust packages: a package test app, runtime dependency policy, golden fixtures, en/sk translation parity, no class names over the wire, and API reach checks.",
+    "status": "ported",
+    "capabilities": [
+        "testing",
+        "package-development"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "orchestra/testbench"
+        }
+    ]
+}

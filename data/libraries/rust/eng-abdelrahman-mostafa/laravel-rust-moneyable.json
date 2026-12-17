@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-moneyable",
+    "name": "laravel-rust-moneyable",
+    "description": "Exact money for Laravel for Rust: currencies, formatting, rounding, taxes, discounts, coupons, currency conversion, price breakdowns, carts and ledgers.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "akaunting/laravel-money"
+        },
+        {
+            "type": "similar-to",
+            "target": "cknow/laravel-money"
+        }
+    ]
+}

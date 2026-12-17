@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/safal123/laravel-rust-activity-log",
+    "name": "laravel-rust-activity-log",
+    "description": "Activity log for Laravel for Rust that records who created, changed or deleted which model, with old and new values.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-activitylog"
+        }
+    ]
+}

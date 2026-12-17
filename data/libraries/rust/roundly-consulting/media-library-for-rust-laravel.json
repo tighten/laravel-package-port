@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/media-library-for-rust-laravel",
+    "name": "media-library-for-rust-laravel",
+    "description": "Media library for Laravel for Rust: media buckets on any model, global media, image variants, placeholders, multi-disk storage with deduplication, drafts, direct uploads and guarded remote URLs.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "image-processing",
+        "file-storage"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-medialibrary"
+        }
+    ]
+}

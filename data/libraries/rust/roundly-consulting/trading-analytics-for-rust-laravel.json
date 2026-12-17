@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/trading-analytics-for-rust-laravel",
+    "name": "trading-analytics-for-rust-laravel",
+    "description": "Trading performance analytics for Laravel for Rust: P&L, returns, streaks, drawdown, Sharpe and Sortino, exact to the last digit.",
+    "status": "ported",
+    "capabilities": [
+        "trends",
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        }
+    ]
+}

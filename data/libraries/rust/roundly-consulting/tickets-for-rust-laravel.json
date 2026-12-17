@@ -1,0 +1,49 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/tickets-for-rust-laravel",
+    "name": "tickets-for-rust-laravel",
+    "description": "Helpdesk tickets for Laravel for Rust: references, a status lifecycle, custom fields, assignment, due dates, conversations, attachments, guests and a JSON API.",
+    "status": "ported",
+    "capabilities": [
+        "support-tickets"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "coderflex/laravel-ticket"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/lifecycle-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/comments-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/attributes-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/query-builder-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/translatable-for-rust-laravel"
+        }
+    ]
+}

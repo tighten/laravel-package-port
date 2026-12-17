@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-mcp-guard",
+    "name": "laravel-rust-mcp-guard",
+    "description": "MCP server for Laravel for Rust apps with permission-bound tokens, OAuth 2.1, in-app approval of dangerous calls, safe file transfer and an audit log.",
+    "status": "ported",
+    "capabilities": [
+        "mcp-servers",
+        "api-tokens"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/mcp"
+        }
+    ]
+}

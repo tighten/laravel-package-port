@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/attributes-for-rust-laravel",
+    "name": "attributes-for-rust-laravel",
+    "description": "Typed key/value attributes on any Laravel for Rust model: definitions, validation, uniqueness, encryption, query filters and history.",
+    "status": "ported",
+    "capabilities": [
+        "data-objects",
+        "validation"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        }
+    ]
+}

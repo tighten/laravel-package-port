@@ -1,0 +1,26 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/jwt-for-rust-laravel",
+    "name": "jwt-for-rust-laravel",
+    "description": "RS256 user tokens, HS256 service tokens, request guards, a jti denylist and a recording fake for Laravel for Rust, wire-compatible with jwt-for-laravel.",
+    "status": "ported",
+    "capabilities": [
+        "api-tokens",
+        "authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "tymon/jwt-auth"
+        },
+        {
+            "type": "similar-to",
+            "target": "php-open-source-saver/jwt-auth"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        }
+    ]
+}

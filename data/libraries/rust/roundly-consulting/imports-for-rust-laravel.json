@@ -1,0 +1,29 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/imports-for-rust-laravel",
+    "name": "imports-for-rust-laravel",
+    "description": "CSV and XLSX imports for Laravel for Rust: templates, column mapping, a validated preview, background commits and undo.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "maatwebsite/excel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/options-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        }
+    ]
+}

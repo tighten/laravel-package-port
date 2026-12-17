@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/enums-for-rust-laravel",
+    "name": "enums-for-rust-laravel",
+    "description": "Label, option, lookup and presentation helpers for Rust enums in Laravel for Rust apps, with labels translated in en and sk.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "bensampo/laravel-enum"
+        }
+    ]
+}

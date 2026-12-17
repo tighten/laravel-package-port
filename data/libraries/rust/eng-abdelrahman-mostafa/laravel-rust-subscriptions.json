@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-subscriptions",
+    "name": "laravel-rust-subscriptions",
+    "description": "Subscriptions, plans, feature quotas, trials, entitlements, content gating and renewal billing for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "feature-flags"
+    ]
+}

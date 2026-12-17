@@ -1,0 +1,33 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/appointments-for-rust-laravel",
+    "name": "appointments-for-rust-laravel",
+    "description": "Appointments for Laravel for Rust models: a booking builder, time zones, recurrence, conflict prevention, participants, ICS export, approvals and reviews.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/approvals-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/contacts-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/geolocation-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/reviews-for-rust-laravel"
+        }
+    ]
+}

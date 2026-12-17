@@ -1,0 +1,34 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/qr-for-rust-laravel",
+    "name": "qr-for-rust-laravel",
+    "description": "QR codes for Laravel for Rust: a byte-exact ISO/IEC 18004 encoder, SVG rendering, typed payloads and payment QR (EPC/SEPA, PAY by square).",
+    "status": "ported",
+    "capabilities": [
+        "qr-codes-and-barcodes",
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "simplesoftwareio/simple-qrcode"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/money-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        }
+    ]
+}

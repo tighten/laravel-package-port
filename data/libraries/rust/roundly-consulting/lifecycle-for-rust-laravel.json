@@ -1,0 +1,25 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/lifecycle-for-rust-laravel",
+    "name": "lifecycle-for-rust-laravel",
+    "description": "State machines for Laravel for Rust models: guarded transitions, history, expiry, quotas, schedules and rollback.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-model-states"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/teams-for-rust-laravel"
+        }
+    ]
+}

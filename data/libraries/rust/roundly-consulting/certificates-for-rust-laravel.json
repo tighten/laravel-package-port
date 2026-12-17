@@ -1,0 +1,25 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/certificates-for-rust-laravel",
+    "name": "certificates-for-rust-laravel",
+    "description": "Issue, track, monitor and renew TLS certificates (Kubernetes cert-manager, ACME, filesystem) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "health-checks"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/alerts-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        }
+    ]
+}

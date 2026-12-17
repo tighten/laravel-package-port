@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/passkeys-for-rust-laravel",
+    "name": "passkeys-for-rust-laravel",
+    "description": "Passkeys (WebAuthn) for Laravel for Rust: registration and sign-in ceremonies, packed and Apple attestation with a trust ladder, single-use challenges and forward-only sign counters.",
+    "status": "ported",
+    "capabilities": [
+        "passkeys"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-passkeys"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        }
+    ]
+}

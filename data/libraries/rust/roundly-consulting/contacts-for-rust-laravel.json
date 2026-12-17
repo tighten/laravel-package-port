@@ -1,0 +1,25 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/contacts-for-rust-laravel",
+    "name": "contacts-for-rust-laravel",
+    "description": "Contacts for Laravel for Rust models: emails, phones, URLs and addresses with one primary per kind, verification codes, vCard export and relationships.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/addresses-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/connections-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/crypto-for-rust-laravel"
+        }
+    ]
+}

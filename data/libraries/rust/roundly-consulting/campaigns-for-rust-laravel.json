@@ -1,0 +1,26 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/campaigns-for-rust-laravel",
+    "name": "campaigns-for-rust-laravel",
+    "description": "Bulk email and notification campaigns for Laravel for Rust: batched per-recipient delivery, live progress, lifecycle events, contact and model recipients, and in-memory or database storage.",
+    "status": "ported",
+    "capabilities": [
+        "newsletters",
+        "email"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/contacts-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/options-for-rust-laravel"
+        }
+    ]
+}

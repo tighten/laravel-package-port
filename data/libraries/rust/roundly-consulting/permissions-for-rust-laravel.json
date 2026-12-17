@@ -1,0 +1,25 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/permissions-for-rust-laravel",
+    "name": "permissions-for-rust-laravel",
+    "description": "Roles and permissions for Laravel for Rust: an additive grant registry with scoped and time-boxed assignments, tenant-owned roles, a cached catalog and policy helpers.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-permission"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/translatable-for-rust-laravel"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/comments-for-rust-laravel",
+    "name": "comments-for-rust-laravel",
+    "description": "Threaded, moderated comments for Laravel for Rust models: replies, mentions, locks, edit history, likes, reports and attachments.",
+    "status": "ported",
+    "capabilities": [
+        "trees-and-hierarchies"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/approvals-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/likes-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/reports-for-rust-laravel"
+        }
+    ]
+}

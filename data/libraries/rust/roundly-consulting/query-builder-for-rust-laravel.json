@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/query-builder-for-rust-laravel",
+    "name": "query-builder-for-rust-laravel",
+    "description": "Allow-listed filtering and sorting from the query string for Laravel for Rust: a client-chosen operator wire (not:, contains:, gte:), value shapes, nullable sentinels, relation and JSON filters, and bounded request work.",
+    "status": "ported",
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-query-builder"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/reviews-for-rust-laravel",
+    "name": "reviews-for-rust-laravel",
+    "description": "Ratings and reviews for Laravel for Rust models: moderation, owner responses, helpful votes, cached aggregates and photos.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states",
+        "file-uploads"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/enums-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/media-library-for-rust-laravel"
+        }
+    ]
+}

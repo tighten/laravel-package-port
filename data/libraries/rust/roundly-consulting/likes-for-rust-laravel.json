@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/likes-for-rust-laravel",
+    "name": "likes-for-rust-laravel",
+    "description": "Likes and reactions for Laravel for Rust models: race-safe toggles, one-reaction switching, summaries, ranking and broadcasts.",
+    "status": "ported",
+    "capabilities": [
+        "tags"
+    ]
+}
