@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/geolocation-for-rust-laravel",
+    "name": "geolocation-for-rust-laravel",
+    "description": "Geolocation for Laravel for Rust: IP, address and reverse lookups through a provider pipeline, a native MaxMind reader, distances and spherical geometry.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "stevebauman/location"
+        },
+        {
+            "type": "similar-to",
+            "target": "toin0u/geocoder-laravel"
+        }
+    ]
+}

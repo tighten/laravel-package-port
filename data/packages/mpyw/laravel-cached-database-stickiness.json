@@ -1,0 +1,26 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mpyw/laravel-cached-database-stickiness",
+    "description": "Guarantee database stickiness over the same user's consecutive requests",
+    "repository": "https://github.com/mpyw/laravel-cached-database-stickiness",
+    "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel for Go port yet. The author's `dbstick` is a general-purpose Go port that hooks the database driver instead of Laravel's connections.",
+            "alternatives": [
+                {
+                    "name": "github.com/mpyw/dbstick",
+                    "url": "https://github.com/mpyw/dbstick",
+                    "official": true,
+                    "relation": "port",
+                    "general_purpose": true,
+                    "notes": "Reads go to the primary for a few seconds after a user's write, with Redis or in-memory stores and hooks for pgx, database/sql and GORM."
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/icansemiz/laravel-go-importer",
+    "name": "github.com/icansemiz/laravel-go-importer",
+    "description": "Streams CSV files into a staging table and prepares typed import reports with field mapping, conversions and Laravel validation rules for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export",
+        "validation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "maatwebsite/excel"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/tags-for-rust-laravel",
+    "name": "tags-for-rust-laravel",
+    "description": "Typed tags for Laravel for Rust models with per-locale names and slugs, trees, scopes, merges and a JSON API.",
+    "status": "ported",
+    "capabilities": [
+        "tags"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-tags"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/translatable-for-rust-laravel"
+        }
+    ]
+}

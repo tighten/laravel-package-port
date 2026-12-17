@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/chengkangzai/laravel-rust-waha-sdk",
+    "name": "laravel-rust-waha-sdk",
+    "description": "Typed client for every WAHA (self-hosted WhatsApp HTTP API) endpoint and a WhatsApp notification channel for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "api-clients"
+    ]
+}

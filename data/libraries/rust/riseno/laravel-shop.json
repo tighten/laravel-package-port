@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-shop",
+    "name": "laravel-shop",
+    "description": "Online shop for Laravel for Rust that ties together the cart, orders, inventory, discount and shipping crates and checks out through Stripe Checkout with Stripe Tax.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-cart"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-orders"
+        }
+    ]
+}

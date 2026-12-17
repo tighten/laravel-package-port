@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/coupons-for-rust-laravel",
+    "name": "coupons-for-rust-laravel",
+    "description": "Discount coupons for Laravel for Rust: fixed, percentage and free-shipping codes with redemption limits, per-redeemer caps and minimum spends.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency",
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/money-for-rust-laravel"
+        }
+    ]
+}

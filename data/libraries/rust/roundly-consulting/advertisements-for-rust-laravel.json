@@ -1,0 +1,26 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/advertisements-for-rust-laravel",
+    "name": "advertisements-for-rust-laravel",
+    "description": "Ad listings for Laravel for Rust with placements, categories, money prices, localized slugs, geo targeting, creatives and impression and click tracking.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency",
+        "geolocation"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/money-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/geolocation-for-rust-laravel"
+        }
+    ]
+}

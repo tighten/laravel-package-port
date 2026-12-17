@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/forms-for-rust-laravel",
+    "name": "forms-for-rust-laravel",
+    "description": "Dynamic forms for Laravel for Rust with groups, fields, conditional visibility, stored validation rules, drafts, file uploads and approval reviews.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "file-uploads"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/approvals-for-rust-laravel"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/git-for-rust-laravel",
+    "name": "git-for-rust-laravel",
+    "description": "One API for GitHub, GitLab and Bitbucket in Laravel for Rust, covering repositories, pull requests, workflows, GitHub Apps, OAuth and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

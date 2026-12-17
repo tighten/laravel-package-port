@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/connections-for-rust-laravel",
+    "name": "connections-for-rust-laravel",
+    "description": "Connections between Laravel for Rust models with wildcard permissions, invitations, blocking, expiry and soft deletes.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions"
+    ]
+}

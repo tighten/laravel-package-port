@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/plausible-for-rust-laravel",
+    "name": "plausible-for-rust-laravel",
+    "description": "Plausible Analytics for Laravel for Rust: the Stats, Events and Sites APIs, server-side pageview and model tracking, the tracking script and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-analytics"
+        }
+    ]
+}

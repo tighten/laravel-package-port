@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/http-client-rate-limits-for-rust-laravel",
+    "name": "http-client-rate-limits-for-rust-laravel",
+    "description": "Rate limits for outgoing requests made with Laravel for Rust's HTTP client: sliding windows, compound limits, server backoff and shared stores.",
+    "status": "ported",
+    "capabilities": [
+        "rate-limiting",
+        "api-clients"
+    ]
+}

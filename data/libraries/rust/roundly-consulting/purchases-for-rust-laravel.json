@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/purchases-for-rust-laravel",
+    "name": "purchases-for-rust-laravel",
+    "description": "In-app purchases and subscriptions for Laravel for Rust with verified Apple, Google and Stripe notifications, an audited recording pipeline and Stripe billing.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "subscription-billing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/cashier"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/money-for-rust-laravel"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/google-places-for-rust-laravel",
+    "name": "google-places-for-rust-laravel",
+    "description": "Google Places for Laravel for Rust: place search, autocomplete sessions, details, photos, geocoding and route distances, with caching and a fake.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "geolocation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "toin0u/geocoder-laravel"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/geolocation-for-rust-laravel"
+        }
+    ]
+}

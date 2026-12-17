@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/approvals-for-rust-laravel",
+    "name": "approvals-for-rust-laravel",
+    "description": "Approvals for Laravel for Rust models with multi-approver rounds, staged pipelines, quorum and weighted rules, delegation and single-use confirmations.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states"
+    ]
+}

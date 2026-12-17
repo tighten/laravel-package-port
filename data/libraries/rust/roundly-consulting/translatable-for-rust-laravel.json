@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/translatable-for-rust-laravel",
+    "name": "translatable-for-rust-laravel",
+    "description": "Translatable model attributes for Laravel for Rust stored as locale-map JSON columns, with a fallback chain, translation status and per-locale queries.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-translatable"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/sluggable-for-rust-laravel"
+        }
+    ]
+}

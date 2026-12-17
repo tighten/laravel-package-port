@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/reports-for-rust-laravel",
+    "name": "reports-for-rust-laravel",
+    "description": "Content reports for Laravel for Rust models with a guarded status lifecycle, duplicate prevention, threshold events, pruning and multi-moderator sign-off.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/roundly-consulting/approvals-for-rust-laravel"
+        }
+    ]
+}

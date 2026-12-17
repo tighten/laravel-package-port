@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/roundly-consulting/money-for-rust-laravel",
+    "name": "money-for-rust-laravel",
+    "description": "Exact, currency-safe money for Laravel for Rust with arbitrary-precision amounts, ISO 4217 and custom currencies, formatting, discounts, tax and ECB exchange rates.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "akaunting/laravel-money"
+        },
+        {
+            "type": "similar-to",
+            "target": "cknow/laravel-money"
+        }
+    ]
+}
