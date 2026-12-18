@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/tcgunel/kobikom-laravel-rust",
+    "name": "kobikom-laravel",
+    "description": "Kobikom SMS sender and API client for Laravel for Rust, with one-time codes and a kobikom:check command.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/usenoburi/send-laravel-rust",
+    "name": "laravel-noburi-send",
+    "description": "Noburi Send mail transport for Laravel for Rust, with templates, scheduled sending and idempotent queued retries.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}
