@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-tgmtproto",
+    "name": "github.com/runforyou-ai/laravel-go-tgmtproto",
+    "description": "Telegram MTProto user-account client for Laravel for Go, with SQL state storage, Redis leases and a supervisor that keeps one connection per account across instances.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "chat-notifications"
+    ]
+}

@@ -29,6 +29,11 @@
                 {
                     "name": "github.com/pepperfm/laravel-telegraph-go",
                     "url": "https://github.com/pepperfm/laravel-telegraph-go"
+                },
+                {
+                    "name": "github.com/runforyou-ai/laravel-go-tgbot",
+                    "url": "https://github.com/runforyou-ai/laravel-go-tgbot",
+                    "relation": "similar"
                 }
             ]
         },

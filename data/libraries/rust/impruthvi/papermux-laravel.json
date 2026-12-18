@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/impruthvi/papermux-laravel",
+    "name": "papermux-laravel",
+    "description": "Extracts Markdown from Office documents, spreadsheets, EPUBs and text PDFs given as files, bytes, uploads or storage disks in Laravel for Rust, with swappable drivers and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "llm-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/pdf-to-text"
+        }
+    ]
+}

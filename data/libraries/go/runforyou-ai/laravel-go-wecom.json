@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-wecom",
+    "name": "github.com/runforyou-ai/laravel-go-wecom",
+    "description": "WeCom (WeChat Work) AI bot WebSocket client for Laravel for Go, with Redis leases and a supervisor that keeps one connection active across instances.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "api-clients"
+    ]
+}

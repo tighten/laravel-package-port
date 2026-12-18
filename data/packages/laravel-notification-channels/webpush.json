@@ -34,6 +34,11 @@
                     "name": "github.com/bowerbird-si/laravel-go-webpush",
                     "url": "https://github.com/bowerbird-si/laravel-go-webpush",
                     "relation": "port"
+                },
+                {
+                    "name": "github.com/runforyou-ai/laravel-go-webpush",
+                    "url": "https://github.com/runforyou-ai/laravel-go-webpush",
+                    "relation": "similar"
                 }
             ]
         },
