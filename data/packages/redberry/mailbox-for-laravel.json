@@ -1,0 +1,27 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "redberry/mailbox-for-laravel",
+    "description": "Capture outgoing Laravel mail in a local dashboard and assert against the fully rendered messages in your tests.",
+    "repository": "https://github.com/RedberryProducts/mailbox-for-laravel",
+    "first_party": false,
+    "capabilities": [
+        "email",
+        "local-development"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "mailbox-for-laravel-rust",
+            "url": "https://github.com/RedberryProducts/mailbox-for-laravel-rust",
+            "official": true,
+            "notes": "Not published on crates.io yet. Official experimental port: a mailbox mailer capturing mail to SQLite, with the v3 Vue dashboard at `/mailbox`."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/RedberryProducts/mailbox-for-laravel-go",
+            "url": "https://github.com/RedberryProducts/mailbox-for-laravel-go",
+            "official": true,
+            "notes": "Not published on the Go module proxy yet. Official experimental port: a mailbox mailer capturing mail to SQLite, with the v3 Vue dashboard at `/mailbox`."
+        }
+    }
+}
