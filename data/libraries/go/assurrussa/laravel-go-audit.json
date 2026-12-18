@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/assurrussa/laravel-go-audit",
+    "name": "github.com/assurrussa/laravel-go-audit",
+    "description": "Transactional audit logs and version history of database records for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "owen-it/laravel-auditing"
+        }
+    ]
+}

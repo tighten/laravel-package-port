@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kadirtikil/onyx",
+    "name": "onyx-ml",
+    "description": "Run versioned ONNX models inside a Laravel for Rust application through ONNX Runtime.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration"
+    ]
+}

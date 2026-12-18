@@ -25,6 +25,11 @@
                     "name": "github.com/bowerbird-si/laravel-go-disposable-domains",
                     "url": "https://github.com/bowerbird-si/laravel-go-disposable-domains",
                     "relation": "port"
+                },
+                {
+                    "name": "github.com/BlinkSL/laravel-go-disposable-email",
+                    "url": "https://github.com/BlinkSL/laravel-go-disposable-email",
+                    "relation": "port"
                 }
             ]
         },
