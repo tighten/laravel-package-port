@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-diff",
+    "name": "github.com/bowerbird-si/laravel-go-diff",
+    "description": "Go port of sebastian/diff: Myers line diff, unified diff output builders and unified diff parser for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "testing"
+    ]
+}

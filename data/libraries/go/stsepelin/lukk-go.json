@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/stsepelin/lukk-go",
+    "name": "github.com/stsepelin/lukk-go",
+    "description": "JWT authentication for first-party Laravel for Go apps: short-lived access tokens, rotating refresh tokens, sessions, two-factor and passkeys.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "api-tokens",
+        "two-factor-authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "tymon/jwt-auth"
+        }
+    ]
+}

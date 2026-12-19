@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/outafrica/laravel-country-utils/tree/main/go",
+    "name": "github.com/outafrica/laravel-country-utils/go",
+    "description": "Countries, phone number validation and formatting, and currency amounts for Laravel for Go, from the same data as the author's PHP and Rust packages.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses",
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "propaganistas/laravel-phone"
+        }
+    ]
+}

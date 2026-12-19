@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-sql-formatter",
+    "name": "laravel-rust-sql-formatter",
+    "description": "Rust port of doctrine/sql-formatter: SQL pretty-printer, compressor and HTML/ANSI highlighters for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "debugging"
+    ]
+}

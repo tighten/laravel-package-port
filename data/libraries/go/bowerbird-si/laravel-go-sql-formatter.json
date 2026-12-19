@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-sql-formatter",
+    "name": "github.com/bowerbird-si/laravel-go-sql-formatter",
+    "description": "Go port of doctrine/sql-formatter: SQL pretty-printer, compressor and HTML/ANSI highlighters for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "debugging"
+    ]
+}
