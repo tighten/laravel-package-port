@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-semver",
+    "name": "github.com/bowerbird-si/laravel-go-semver",
+    "description": "Go port of composer/semver: normalize, compare, sort and constrain versions, with Laravel for Go validation rules.",
+    "status": "in-progress",
+    "capabilities": [
+        "validation",
+        "package-development"
+    ]
+}

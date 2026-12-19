@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-semver",
+    "name": "laravel-rust-semver",
+    "description": "Rust port of composer/semver: parse, compare, sort and constrain versions, with Laravel for Rust validation rules.",
+    "status": "in-progress",
+    "capabilities": [
+        "validation",
+        "package-development"
+    ]
+}
