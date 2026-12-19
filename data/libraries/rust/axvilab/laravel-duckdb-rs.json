@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/axvilab/laravel-duckdb-rs",
+    "name": "laravel-duckdb",
+    "description": "DuckDB for Laravel for Rust: typed analytics queries, batched appends, migrations, retention and Parquet exports beside the app's own database.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "glushkovds/phpclickhouse-laravel"
+        }
+    ]
+}

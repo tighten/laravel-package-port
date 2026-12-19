@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/nalejandroveron/laravel-rust-organization",
+    "name": "laravel-rust-organization",
+    "description": "Organizations, teams, invitations, organization feature flags and policy-driven roles for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy",
+        "roles-and-permissions",
+        "feature-flags"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}
