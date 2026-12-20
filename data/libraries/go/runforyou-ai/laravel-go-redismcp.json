@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-redismcp",
+    "name": "github.com/runforyou-ai/laravel-go-redismcp",
+    "description": "Read-only Redis and Valkey MCP server for Laravel for Go that lets AI agents inspect keys and Laravel queue depths.",
+    "status": "ported",
+    "capabilities": [
+        "mcp-servers",
+        "ai-coding-assistants"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/boost"
+        }
+    ]
+}

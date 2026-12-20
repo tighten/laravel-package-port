@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-cron-translator",
+    "name": "github.com/bowerbird-si/laravel-go-cron-translator",
+    "description": "Go port of lorisleiva/cron-translator: turn cron expressions into human-readable sentences in 20 locales, with a Laravel for Go adapter.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}
