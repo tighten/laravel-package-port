@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-game-server",
+    "name": "laravel-game-server",
+    "description": "Dedicated match servers for Laravel for Rust: fleets defined in code, server registration and heartbeats, slot allocation, signed join tokens and match results.",
+    "status": "ported",
+    "capabilities": [
+        "health-checks"
+    ]
+}

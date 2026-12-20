@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-mmdb",
+    "name": "github.com/bowerbird-si/laravel-go-mmdb",
+    "description": "MaxMind DB (.mmdb) binary database reader with a Laravel for Go integration for configuration, shared lookups and atomic reloads (port of maxmind-db/reader).",
+    "status": "in-progress",
+    "capabilities": [
+        "geolocation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "torann/geoip",
+            "notes": "Ports maxmind-db/reader, the .mmdb reader behind torann/geoip's MaxMind database driver."
+        }
+    ]
+}

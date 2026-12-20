@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-leaderboard",
+    "name": "laravel-leaderboard",
+    "description": "Leaderboards for Laravel for Rust: boards defined in code, best, latest or summed scores, ranks, nearby players, friends-only boards and seasons that reset on a schedule.",
+    "status": "ported",
+    "capabilities": [
+        "trends"
+    ]
+}

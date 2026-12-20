@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-mmdb",
+    "name": "laravel-rust-mmdb",
+    "description": "MaxMind DB (.mmdb) binary database reader for Laravel for Rust (port of maxmind-db/reader).",
+    "status": "in-progress",
+    "capabilities": [
+        "geolocation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "torann/geoip",
+            "notes": "Ports maxmind-db/reader, the .mmdb reader behind torann/geoip's MaxMind database driver."
+        }
+    ]
+}
