@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-matchmaking",
+    "name": "laravel-matchmaking",
+    "description": "Matchmaking for Laravel for Rust: queues defined in code, players and parties matched by skill rating and region, lobbies, broadcast ticket updates and Glicko-2, Elo or Weng-Lin ratings.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ]
+}

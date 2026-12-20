@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/peakoss/tenken",
+    "name": "go.peakoss.com/tenken",
+    "description": "Security and architecture linter for Laravel for Go apps that runs as a test, with presets, built-in rules and a custom rule builder.",
+    "status": "ported",
+    "capabilities": [
+        "static-analysis",
+        "testing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "larastan/larastan"
+        }
+    ]
+}
