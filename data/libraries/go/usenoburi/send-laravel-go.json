@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/usenoburi/send-laravel-go",
+    "name": "github.com/usenoburi/send-laravel-go",
+    "description": "Noburi Send mail transport for Laravel for Go, sending mailables, notifications and queued emails through the Noburi Send API.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

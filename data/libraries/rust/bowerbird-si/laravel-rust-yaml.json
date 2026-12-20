@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-yaml",
+    "name": "laravel-rust-yaml",
+    "description": "Rust port of symfony/yaml: YAML parser, dumper and linter with bounded alias expansion, with a Laravel for Rust lint:yaml command.",
+    "status": "in-progress",
+    "capabilities": [
+        "validation"
+    ]
+}
