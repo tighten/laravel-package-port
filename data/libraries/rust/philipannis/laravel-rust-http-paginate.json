@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/philipannis/laravel-rust-http-paginate",
+    "name": "laravel-rust-http-paginate",
+    "description": "Adds paginate() to Laravel for Rust's HTTP client to stream numbered-page, cursor, next-link and Link-header APIs lazily.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

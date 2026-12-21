@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/blissjaspis/laravel-deps-go",
+    "name": "github.com/blissjaspis/laravel-deps-go",
+    "description": "Artisan-style deps:outdated and deps:update commands that list and update Go modules in a Laravel for Go app.",
+    "status": "ported",
+    "capabilities": [
+        "console-commands",
+        "code-upgrades"
+    ]
+}

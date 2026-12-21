@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-mailbox-sync",
+    "name": "laravel-mailbox-sync",
+    "description": "Fetches mail from IMAP mailboxes in Laravel for Rust and hands it to laravel-mailbox's routes.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/riseno/laravel-mailbox"
+        }
+    ]
+}

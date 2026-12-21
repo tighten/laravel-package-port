@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hatem-faysal/cargo-laravel-structure",
+    "name": "cargo-laravel-structure",
+    "description": "Cargo subcommand that moves a Laravel for Rust app into the Laravel PHP folder layout and adds make:model, make:controller and similar generators.",
+    "status": "ported",
+    "capabilities": [
+        "application-architecture",
+        "console-commands"
+    ]
+}
