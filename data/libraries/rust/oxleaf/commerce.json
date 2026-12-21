@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/oxleaf/commerce",
+    "name": "oxleaf-commerce",
+    "description": "An e-commerce extension for the Oxleaf CMS on Laravel for Rust, starting with the product catalogue and its prices.",
+    "status": "in-progress",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/oxleaf/cms"
+        }
+    ]
+}

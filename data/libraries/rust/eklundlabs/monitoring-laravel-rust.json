@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/eklundlabs/monitoring-laravel-rust",
+    "name": "monitoring-laravel-rust",
+    "description": "Sends a Laravel for Rust app's requests, jobs, commands, queries, logs and errors to Eklund Labs Monitoring through the framework's OpenTelemetry traces.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring"
+    ]
+}

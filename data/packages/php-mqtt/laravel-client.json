@@ -16,6 +16,11 @@
                     "name": "laravel-mqtt",
                     "url": "https://github.com/y0f/laravel-mqtt",
                     "relation": "similar"
+                },
+                {
+                    "name": "laravel-mqtt-rs",
+                    "url": "https://github.com/salmanzafar949/laravel-mqtt-rs",
+                    "relation": "similar"
                 }
             ]
         }

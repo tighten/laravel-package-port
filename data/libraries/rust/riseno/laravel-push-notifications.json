@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-push-notifications",
+    "name": "laravel-push-notifications",
+    "description": "An APNs notification channel for Laravel for Rust, with a device registry, per-device retries on the queue and a fake APNs for tests.",
+    "status": "ported",
+    "capabilities": [
+        "push-notifications"
+    ]
+}

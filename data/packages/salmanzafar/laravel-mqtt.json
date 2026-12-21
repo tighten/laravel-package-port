@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "salmanzafar/laravel-mqtt",
+    "description": "A simple Laravel Library to connect/publish/subscribe to MQTT broker",
+    "repository": "https://github.com/salmanzafar949/MQTT-Laravel",
+    "first_party": false,
+    "capabilities": [
+        "message-queues"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-mqtt-rs",
+            "url": "https://github.com/salmanzafar949/laravel-mqtt-rs",
+            "official": true,
+            "notes": "By the original author. MQTT 5 publish and subscribe, received messages as events, queued publishing and a notification channel."
+        }
+    }
+}

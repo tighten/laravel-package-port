@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-phone-auth",
+    "name": "laravel-phone-auth",
+    "description": "Sign in with a mobile number and a one-time SMS code for Laravel for Rust, with send limits per number, IP address and device.",
+    "status": "ported",
+    "capabilities": [
+        "one-time-passwords",
+        "sms",
+        "authentication"
+    ]
+}

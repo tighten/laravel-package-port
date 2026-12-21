@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/oxleaf/cms",
+    "name": "oxleaf",
+    "description": "An agent-first CMS for Laravel for Rust, with content types declared in code, an embedded admin and a built-in MCP server.",
+    "status": "in-progress",
+    "capabilities": [
+        "admin-panels",
+        "mcp-servers"
+    ]
+}
