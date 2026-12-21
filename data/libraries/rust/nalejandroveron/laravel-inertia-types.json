@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/nalejandroveron/laravel-inertia-types",
+    "name": "laravel-inertia-types",
+    "description": "Generates TypeScript types for Inertia props, models, enums, routes and broadcasts from a Laravel for Rust application.",
+    "status": "ported",
+    "capabilities": [
+        "javascript-integration",
+        "single-page-apps"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-typescript-transformer"
+        },
+        {
+            "type": "similar-to",
+            "target": "laravel/wayfinder"
+        }
+    ]
+}
