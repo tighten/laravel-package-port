@@ -1,1679 +1,1714 @@
 {
-    "generated_at": "2026-12-14T06:22:20+00:00",
+    "generated_at": "2026-12-21T06:16:53+00:00",
     "packages": {
         "aaronfrancis/fast-paginate": {
-            "total_downloads": 779635,
-            "monthly_downloads": 67799,
-            "stars": 1369
+            "total_downloads": 805191,
+            "monthly_downloads": 80437,
+            "stars": 1365
         },
         "akaunting/laravel-money": {
-            "total_downloads": 6888063,
-            "monthly_downloads": 281720,
+            "total_downloads": 6950610,
+            "monthly_downloads": 290914,
             "stars": 790
         },
         "alifaraun/laravel-moamalat-pay": {
-            "total_downloads": 23497,
-            "monthly_downloads": 1332,
+            "total_downloads": 23627,
+            "monthly_downloads": 1123,
             "stars": 25
         },
         "anhskohbo/no-captcha": {
-            "total_downloads": 10500517,
-            "monthly_downloads": 363887,
-            "stars": 1847
+            "total_downloads": 10595983,
+            "monthly_downloads": 371683,
+            "stars": 1845
         },
         "artesaos/seotools": {
-            "total_downloads": 6343320,
-            "monthly_downloads": 205445,
+            "total_downloads": 6401345,
+            "monthly_downloads": 211869,
             "stars": 3371
         },
         "artisansdk/ratelimiter": {
-            "total_downloads": 5036421,
-            "monthly_downloads": 292001,
+            "total_downloads": 5122523,
+            "monthly_downloads": 309687,
             "stars": 152
         },
         "asantibanez/livewire-charts": {
-            "total_downloads": 1146152,
-            "monthly_downloads": 25390,
+            "total_downloads": 1152272,
+            "monthly_downloads": 25089,
             "stars": 897
         },
         "ashallendesign/laravel-config-validator": {
-            "total_downloads": 2274142,
-            "monthly_downloads": 205499,
+            "total_downloads": 2336190,
+            "monthly_downloads": 219991,
             "stars": 219
         },
         "ashallendesign/short-url": {
-            "total_downloads": 3330809,
-            "monthly_downloads": 207132,
+            "total_downloads": 3392448,
+            "monthly_downloads": 222725,
             "stars": 1383
         },
         "astrotomic/laravel-translatable": {
-            "total_downloads": 9884460,
-            "monthly_downloads": 398938,
+            "total_downloads": 9990143,
+            "monthly_downloads": 405271,
             "stars": 1432
         },
         "awobaz/compoships": {
-            "total_downloads": 14411067,
-            "monthly_downloads": 593035,
+            "total_downloads": 14582305,
+            "monthly_downloads": 621441,
             "stars": 1226
         },
         "aws/aws-sdk-php-laravel": {
-            "total_downloads": 44209098,
-            "monthly_downloads": 1358584,
+            "total_downloads": 44547640,
+            "monthly_downloads": 1364364,
             "stars": 1712
         },
         "azure-oss/storage-blob-laravel": {
-            "total_downloads": 1715345,
-            "monthly_downloads": 251590,
+            "total_downloads": 1777558,
+            "monthly_downloads": 246643,
             "stars": 67
         },
         "barryvdh/laravel-debugbar": {
-            "total_downloads": 155499973,
-            "monthly_downloads": 5011841,
+            "total_downloads": 156830399,
+            "monthly_downloads": 5226290,
             "stars": 19293
         },
         "barryvdh/laravel-dompdf": {
-            "total_downloads": 139496891,
-            "monthly_downloads": 10013589,
+            "total_downloads": 142148102,
+            "monthly_downloads": 10366443,
             "stars": 7299
         },
         "barryvdh/laravel-ide-helper": {
-            "total_downloads": 158585629,
-            "monthly_downloads": 5918815,
+            "total_downloads": 160224221,
+            "monthly_downloads": 6081186,
             "stars": 14974
         },
         "barryvdh/laravel-snappy": {
-            "total_downloads": 30486733,
-            "monthly_downloads": 912040,
+            "total_downloads": 30734802,
+            "monthly_downloads": 944036,
             "stars": 2755
         },
         "bensampo/laravel-enum": {
-            "total_downloads": 19224004,
-            "monthly_downloads": 470576,
+            "total_downloads": 19355010,
+            "monthly_downloads": 484351,
             "stars": 2024
         },
         "bentonow/bento-laravel-sdk": {
-            "total_downloads": 148146,
-            "monthly_downloads": 19933,
+            "total_downloads": 153797,
+            "monthly_downloads": 20248,
             "stars": 31
         },
         "beyondcode/laravel-dump-server": {
-            "total_downloads": 46612402,
-            "monthly_downloads": 461550,
-            "stars": 1554
+            "total_downloads": 46730711,
+            "monthly_downloads": 471315,
+            "stars": 1551
         },
         "beyondcode/laravel-mailbox": {
-            "total_downloads": 1503854,
-            "monthly_downloads": 105239,
+            "total_downloads": 1522706,
+            "monthly_downloads": 96338,
             "stars": 1131
         },
         "beyondcode/laravel-query-detector": {
-            "total_downloads": 9240179,
-            "monthly_downloads": 431624,
+            "total_downloads": 9358488,
+            "monthly_downloads": 451521,
             "stars": 2057
         },
         "beyondcode/laravel-server-timing": {
-            "total_downloads": 2824994,
-            "monthly_downloads": 111280,
+            "total_downloads": 2849631,
+            "monthly_downloads": 108912,
             "stars": 571
         },
         "beyondcode/laravel-websockets": {
-            "total_downloads": 9967267,
-            "monthly_downloads": 119525,
+            "total_downloads": 9999151,
+            "monthly_downloads": 121407,
             "stars": 5054
         },
         "bezhansalleh/filament-shield": {
-            "total_downloads": 7223989,
-            "monthly_downloads": 772857,
-            "stars": 2834
+            "total_downloads": 7421160,
+            "monthly_downloads": 794246,
+            "stars": 2836
         },
         "binaryk/laravel-restify": {
-            "total_downloads": 571312,
-            "monthly_downloads": 18987,
+            "total_downloads": 573651,
+            "monthly_downloads": 12238,
             "stars": 682
         },
         "blade-ui-kit/blade-heroicons": {
-            "total_downloads": 65031976,
-            "monthly_downloads": 7801197,
+            "total_downloads": 67101432,
+            "monthly_downloads": 7947364,
             "stars": 640
         },
         "blade-ui-kit/blade-icons": {
-            "total_downloads": 74088349,
-            "monthly_downloads": 8231673,
+            "total_downloads": 76224981,
+            "monthly_downloads": 8495158,
             "stars": 2482
         },
         "brewless/laravel": {
-            "total_downloads": 3557,
-            "monthly_downloads": 1854,
+            "total_downloads": 3853,
+            "monthly_downloads": 1951,
             "stars": 1
         },
         "brunocfalcao/blade-feather-icons": {
-            "total_downloads": 840492,
-            "monthly_downloads": 13977,
+            "total_downloads": 843358,
+            "monthly_downloads": 14198,
             "stars": 36
         },
         "bugsnag/bugsnag-laravel": {
-            "total_downloads": 40579285,
-            "monthly_downloads": 1023290,
-            "stars": 904
+            "total_downloads": 40848577,
+            "monthly_downloads": 1045635,
+            "stars": 903
         },
         "calebporzio/sushi": {
-            "total_downloads": 12436111,
-            "monthly_downloads": 675090,
+            "total_downloads": 12634909,
+            "monthly_downloads": 721079,
             "stars": 3003
         },
         "cknow/laravel-money": {
-            "total_downloads": 6082591,
-            "monthly_downloads": 295952,
+            "total_downloads": 6177638,
+            "monthly_downloads": 315870,
             "stars": 1044
         },
         "codeat3/blade-phosphor-icons": {
-            "total_downloads": 1936202,
-            "monthly_downloads": 191172,
+            "total_downloads": 1984463,
+            "monthly_downloads": 196016,
             "stars": 46
         },
         "codebyray/laravel-review-rateable": {
-            "total_downloads": 373083,
-            "monthly_downloads": 3987,
+            "total_downloads": 373519,
+            "monthly_downloads": 3242,
             "stars": 316
         },
         "coderflex/laravel-ticket": {
-            "total_downloads": 139348,
-            "monthly_downloads": 10389,
-            "stars": 445
+            "total_downloads": 141729,
+            "monthly_downloads": 10234,
+            "stars": 444
         },
         "conedevelopment/blade-filters": {
-            "total_downloads": 164505,
-            "monthly_downloads": 2157,
+            "total_downloads": 165226,
+            "monthly_downloads": 2437,
             "stars": 491
         },
         "creativeorange/gravatar": {
-            "total_downloads": 9130300,
-            "monthly_downloads": 251256,
+            "total_downloads": 9195490,
+            "monthly_downloads": 249613,
             "stars": 545
         },
         "cviebrock/eloquent-sluggable": {
-            "total_downloads": 16216398,
-            "monthly_downloads": 380575,
+            "total_downloads": 16323413,
+            "monthly_downloads": 391588,
             "stars": 3993
         },
         "cybercog/laravel-ban": {
-            "total_downloads": 837570,
-            "monthly_downloads": 39502,
+            "total_downloads": 844471,
+            "monthly_downloads": 36001,
             "stars": 1120
         },
         "darkaonline/l5-swagger": {
-            "total_downloads": 46540828,
-            "monthly_downloads": 2060813,
+            "total_downloads": 47078730,
+            "monthly_downloads": 2080856,
             "stars": 2932
         },
         "davidhsianturi/blade-bootstrap-icons": {
-            "total_downloads": 1294685,
-            "monthly_downloads": 84644,
+            "total_downloads": 1316114,
+            "monthly_downloads": 84852,
             "stars": 70
         },
         "dbt/odbc-driver": {
-            "total_downloads": 218098,
-            "monthly_downloads": 8747,
+            "total_downloads": 220304,
+            "monthly_downloads": 9113,
             "stars": 30
         },
         "dedoc/scramble": {
-            "total_downloads": 24823542,
-            "monthly_downloads": 3669484,
+            "total_downloads": 25802164,
+            "monthly_downloads": 3718234,
             "stars": 2238
         },
         "dgtlss/warden": {
-            "total_downloads": 98817,
-            "monthly_downloads": 6979,
+            "total_downloads": 100969,
+            "monthly_downloads": 7395,
             "stars": 97
         },
         "diglactic/laravel-breadcrumbs": {
-            "total_downloads": 11714208,
-            "monthly_downloads": 614061,
+            "total_downloads": 11874733,
+            "monthly_downloads": 628521,
             "stars": 979
         },
         "directorytree/ldaprecord-laravel": {
-            "total_downloads": 3207380,
-            "monthly_downloads": 191759,
-            "stars": 574
+            "total_downloads": 3259107,
+            "monthly_downloads": 198931,
+            "stars": 571
         },
         "driftingly/rector-laravel": {
-            "total_downloads": 26644079,
-            "monthly_downloads": 2936339,
-            "stars": 1305
+            "total_downloads": 27402122,
+            "monthly_downloads": 3013825,
+            "stars": 1302
         },
         "dyrynda/laravel-cascade-soft-deletes": {
-            "total_downloads": 4648254,
-            "monthly_downloads": 276101,
+            "total_downloads": 4736638,
+            "monthly_downloads": 306233,
             "stars": 1176
         },
         "edulazaro/laratext": {
-            "total_downloads": 11828,
-            "monthly_downloads": 2566,
+            "total_downloads": 12124,
+            "monthly_downloads": 2773,
             "stars": 77
         },
         "ekmungai/eloquent-ifrs": {
-            "total_downloads": 75512,
-            "monthly_downloads": 3393,
+            "total_downloads": 75783,
+            "monthly_downloads": 2886,
             "stars": 367
         },
         "emailit/emailit-laravel": {
-            "total_downloads": 11322,
-            "monthly_downloads": 1992,
+            "total_downloads": 11735,
+            "monthly_downloads": 1966,
             "stars": 4
         },
         "erag/laravel-pwa": {
-            "total_downloads": 311148,
-            "monthly_downloads": 28966,
+            "total_downloads": 319143,
+            "monthly_downloads": 30629,
             "stars": 203
         },
         "fahlisaputra/laravel-minify": {
-            "total_downloads": 267273,
-            "monthly_downloads": 17211,
+            "total_downloads": 270290,
+            "monthly_downloads": 14268,
             "stars": 150
         },
         "fedeisas/laravel-mail-css-inliner": {
-            "total_downloads": 5450850,
-            "monthly_downloads": 151808,
+            "total_downloads": 5486165,
+            "monthly_downloads": 153676,
             "stars": 592
         },
         "filament/filament": {
-            "total_downloads": 56897237,
-            "monthly_downloads": 7263393,
+            "total_downloads": 58777680,
+            "monthly_downloads": 7505874,
             "stars": 39
         },
         "flowframe/laravel-trend": {
-            "total_downloads": 6126989,
-            "monthly_downloads": 493190,
+            "total_downloads": 6282992,
+            "monthly_downloads": 536517,
             "stars": 1120
         },
         "franzose/closure-table": {
-            "total_downloads": 1425047,
-            "monthly_downloads": 55185,
+            "total_downloads": 1443362,
+            "monthly_downloads": 58737,
             "stars": 463
         },
         "galahad/laravel-addressing": {
-            "total_downloads": 393523,
-            "monthly_downloads": 13591,
+            "total_downloads": 396044,
+            "monthly_downloads": 13024,
             "stars": 69
         },
         "genl/matice": {
-            "total_downloads": 464164,
-            "monthly_downloads": 16187,
+            "total_downloads": 468552,
+            "monthly_downloads": 16771,
             "stars": 101
         },
         "giacomomasseron/laravel-models-generator": {
-            "total_downloads": 17867,
-            "monthly_downloads": 2490,
+            "total_downloads": 18649,
+            "monthly_downloads": 2724,
             "stars": 58
         },
         "givebutter/laravel-keyable": {
-            "total_downloads": 187154,
-            "monthly_downloads": 6108,
+            "total_downloads": 188592,
+            "monthly_downloads": 6007,
             "stars": 189
         },
         "glushkovds/phpclickhouse-laravel": {
-            "total_downloads": 2314722,
-            "monthly_downloads": 115671,
+            "total_downloads": 2343698,
+            "monthly_downloads": 112825,
             "stars": 204
         },
         "graham-campbell/markdown": {
-            "total_downloads": 8378554,
-            "monthly_downloads": 174165,
-            "stars": 1346
+            "total_downloads": 8423263,
+            "monthly_downloads": 177359,
+            "stars": 1343
         },
         "harris21/laravel-fuse": {
-            "total_downloads": 234744,
-            "monthly_downloads": 41920,
-            "stars": 506
+            "total_downloads": 248678,
+            "monthly_downloads": 46955,
+            "stars": 510
         },
         "hisorange/browser-detect": {
-            "total_downloads": 12472845,
-            "monthly_downloads": 360064,
+            "total_downloads": 12572529,
+            "monthly_downloads": 373295,
             "stars": 1141
         },
         "hosmelq/laravel-audit-logs": {
-            "total_downloads": 25052,
-            "monthly_downloads": 4047,
+            "total_downloads": 26082,
+            "monthly_downloads": 3855,
             "stars": 1
         },
         "hotmeteor/spectator": {
-            "total_downloads": 2675927,
-            "monthly_downloads": 296952,
+            "total_downloads": 2741479,
+            "monthly_downloads": 289761,
             "stars": 305
         },
         "hotwired-laravel/turbo-laravel": {
-            "total_downloads": 568444,
-            "monthly_downloads": 12788,
-            "stars": 838
+            "total_downloads": 570868,
+            "monthly_downloads": 11073,
+            "stars": 837
         },
         "inertiajs/inertia-laravel": {
-            "total_downloads": 104908125,
-            "monthly_downloads": 11425293,
+            "total_downloads": 108029699,
+            "monthly_downloads": 11708307,
             "stars": 2489
         },
         "inertiaui/modal": {
-            "total_downloads": 872449,
-            "monthly_downloads": 134214,
-            "stars": 253
+            "total_downloads": 904026,
+            "monthly_downloads": 135765,
+            "stars": 254
         },
         "inertiaui/notifications": {
-            "total_downloads": 27172,
-            "monthly_downloads": 27172,
+            "total_downloads": 34323,
+            "monthly_downloads": 34323,
             "stars": 41
         },
         "innoge/laravel-msgraph-mail": {
-            "total_downloads": 956097,
-            "monthly_downloads": 135886,
+            "total_downloads": 993169,
+            "monthly_downloads": 140456,
             "stars": 92
         },
+        "innoge/laravel-rclone": {
+            "total_downloads": 18881,
+            "monthly_downloads": 2394,
+            "stars": 18
+        },
         "intervention/image-laravel": {
-            "total_downloads": 16027025,
-            "monthly_downloads": 1692134,
+            "total_downloads": 16447386,
+            "monthly_downloads": 1743497,
             "stars": 163
         },
+        "intervention/validation": {
+            "total_downloads": 8432355,
+            "monthly_downloads": 265131,
+            "stars": 675
+        },
         "irazasyed/telegram-bot-sdk": {
-            "total_downloads": 5956763,
-            "monthly_downloads": 217880,
+            "total_downloads": 6023004,
+            "monthly_downloads": 231227,
             "stars": 3299
         },
         "itsgoingd/clockwork": {
-            "total_downloads": 34883189,
-            "monthly_downloads": 1176684,
+            "total_downloads": 35201992,
+            "monthly_downloads": 1209317,
             "stars": 5947
         },
         "jeffersongoncalves/laravel-discord-logger": {
-            "total_downloads": 9039,
-            "monthly_downloads": 1866,
+            "total_downloads": 9950,
+            "monthly_downloads": 2256,
             "stars": 3
         },
         "jeffersongoncalves/laravel-mail": {
-            "total_downloads": 6389,
-            "monthly_downloads": 2149,
-            "stars": 11
+            "total_downloads": 6701,
+            "monthly_downloads": 1874,
+            "stars": 12
         },
         "jeffersongoncalves/laravel-scanner-guard": {
-            "total_downloads": 3719,
-            "monthly_downloads": 1854,
+            "total_downloads": 3797,
+            "monthly_downloads": 1756,
             "stars": 9
         },
         "jeffgreco13/filament-breezy": {
-            "total_downloads": 3367835,
-            "monthly_downloads": 274943,
-            "stars": 1047
+            "total_downloads": 3427518,
+            "monthly_downloads": 260932,
+            "stars": 1046
         },
         "jenssegers/agent": {
-            "total_downloads": 82682242,
-            "monthly_downloads": 2275172,
-            "stars": 4901
+            "total_downloads": 83312104,
+            "monthly_downloads": 2359685,
+            "stars": 4914
         },
         "jeroennoten/laravel-adminlte": {
-            "total_downloads": 5772067,
-            "monthly_downloads": 142925,
-            "stars": 3993
+            "total_downloads": 5813995,
+            "monthly_downloads": 152292,
+            "stars": 3991
         },
         "josiasmontag/laravel-recaptchav3": {
-            "total_downloads": 2560675,
-            "monthly_downloads": 123889,
-            "stars": 268
+            "total_downloads": 2594021,
+            "monthly_downloads": 131574,
+            "stars": 269
         },
         "kalnoy/nestedset": {
-            "total_downloads": 16900340,
-            "monthly_downloads": 598836,
-            "stars": 3802
+            "total_downloads": 17057368,
+            "monthly_downloads": 613337,
+            "stars": 3799
         },
         "keepsuit/laravel-opentelemetry": {
-            "total_downloads": 1585806,
-            "monthly_downloads": 294913,
-            "stars": 192
+            "total_downloads": 1658901,
+            "monthly_downloads": 297967,
+            "stars": 191
         },
         "keyring/keyring": {
-            "total_downloads": 1446,
-            "monthly_downloads": 1446,
-            "stars": 10
+            "total_downloads": 1717,
+            "monthly_downloads": 1651,
+            "stars": 11
         },
         "kirschbaum-development/eloquent-power-joins": {
-            "total_downloads": 61302799,
-            "monthly_downloads": 7443061,
+            "total_downloads": 63251678,
+            "monthly_downloads": 7692155,
             "stars": 1566
         },
         "kitloong/laravel-migrations-generator": {
-            "total_downloads": 10607741,
-            "monthly_downloads": 539780,
-            "stars": 2869
+            "total_downloads": 10758236,
+            "monthly_downloads": 563396,
+            "stars": 2865
         },
         "knuckleswtf/scribe": {
-            "total_downloads": 20347074,
-            "monthly_downloads": 1400766,
+            "total_downloads": 20750587,
+            "monthly_downloads": 1469369,
             "stars": 2341
         },
         "kreait/laravel-firebase": {
-            "total_downloads": 25269839,
-            "monthly_downloads": 1529172,
+            "total_downloads": 25681950,
+            "monthly_downloads": 1580810,
             "stars": 1303
         },
         "kyslik/column-sortable": {
-            "total_downloads": 6856301,
-            "monthly_downloads": 207120,
+            "total_downloads": 6902601,
+            "monthly_downloads": 199959,
             "stars": 643
         },
         "lab404/laravel-impersonate": {
-            "total_downloads": 24215515,
-            "monthly_downloads": 1258970,
+            "total_downloads": 24561433,
+            "monthly_downloads": 1300380,
             "stars": 2341
         },
         "lacodix/laravel-model-filter": {
-            "total_downloads": 79844,
-            "monthly_downloads": 4250,
+            "total_downloads": 81233,
+            "monthly_downloads": 4864,
             "stars": 176
         },
         "larabug/larabug": {
-            "total_downloads": 734030,
-            "monthly_downloads": 38861,
+            "total_downloads": 740029,
+            "monthly_downloads": 31557,
             "stars": 297
         },
         "laracasts/flash": {
-            "total_downloads": 18421292,
-            "monthly_downloads": 452002,
+            "total_downloads": 18544064,
+            "monthly_downloads": 465359,
             "stars": 2666
         },
         "laracasts/utilities": {
-            "total_downloads": 11321333,
-            "monthly_downloads": 174307,
-            "stars": 2197
+            "total_downloads": 11365111,
+            "monthly_downloads": 175735,
+            "stars": 2193
         },
         "laradumps/laradumps": {
-            "total_downloads": 2451861,
-            "monthly_downloads": 190265,
-            "stars": 1266
+            "total_downloads": 2504346,
+            "monthly_downloads": 196702,
+            "stars": 1265
         },
         "laragear/rut": {
-            "total_downloads": 19070,
-            "monthly_downloads": 1462,
+            "total_downloads": 19360,
+            "monthly_downloads": 998,
             "stars": 8
         },
         "laragear/turnstile": {
-            "total_downloads": 21418,
-            "monthly_downloads": 3016,
+            "total_downloads": 22185,
+            "monthly_downloads": 3054,
             "stars": 72
         },
         "laragear/two-factor": {
-            "total_downloads": 1522365,
-            "monthly_downloads": 144278,
+            "total_downloads": 1557921,
+            "monthly_downloads": 142303,
             "stars": 341
         },
         "laramint/laravel-brain": {
-            "total_downloads": 633964,
-            "monthly_downloads": 139756,
+            "total_downloads": 670975,
+            "monthly_downloads": 146304,
             "stars": 940
         },
         "larastan/larastan": {
-            "total_downloads": 108421599,
-            "monthly_downloads": 16176897,
-            "stars": 6565
+            "total_downloads": 112673168,
+            "monthly_downloads": 16692448,
+            "stars": 6563
         },
         "laravel-json-api/laravel": {
-            "total_downloads": 1905175,
-            "monthly_downloads": 85193,
+            "total_downloads": 1931226,
+            "monthly_downloads": 90554,
             "stars": 639
         },
         "laravel-lang/lang": {
-            "total_downloads": 15261073,
-            "monthly_downloads": 1155554,
-            "stars": 7765
+            "total_downloads": 15579589,
+            "monthly_downloads": 1208738,
+            "stars": 7763
         },
         "laravel-notification-channels/aws-sns": {
-            "total_downloads": 1582857,
-            "monthly_downloads": 90658,
+            "total_downloads": 1603284,
+            "monthly_downloads": 89723,
             "stars": 56
         },
         "laravel-notification-channels/discord": {
-            "total_downloads": 1607715,
-            "monthly_downloads": 43939,
+            "total_downloads": 1617435,
+            "monthly_downloads": 42018,
             "stars": 240
         },
         "laravel-notification-channels/fcm": {
-            "total_downloads": 11015051,
-            "monthly_downloads": 725124,
+            "total_downloads": 11223209,
+            "monthly_downloads": 770993,
             "stars": 611
         },
+        "laravel-notification-channels/microsoft-teams": {
+            "total_downloads": 4301140,
+            "monthly_downloads": 200351,
+            "stars": 163
+        },
         "laravel-notification-channels/pushover": {
-            "total_downloads": 295902,
-            "monthly_downloads": 29533,
+            "total_downloads": 301045,
+            "monthly_downloads": 26461,
             "stars": 61
         },
         "laravel-notification-channels/telegram": {
-            "total_downloads": 4920144,
-            "monthly_downloads": 255807,
+            "total_downloads": 4993143,
+            "monthly_downloads": 263555,
             "stars": 1121
         },
         "laravel-notification-channels/twilio": {
-            "total_downloads": 10538898,
-            "monthly_downloads": 531449,
+            "total_downloads": 10697436,
+            "monthly_downloads": 561041,
             "stars": 259
         },
         "laravel-notification-channels/webpush": {
-            "total_downloads": 9926624,
-            "monthly_downloads": 1145172,
+            "total_downloads": 10245002,
+            "monthly_downloads": 1210790,
             "stars": 921
         },
         "laravel-validation-rules/credit-card": {
-            "total_downloads": 2757405,
-            "monthly_downloads": 103277,
+            "total_downloads": 2781550,
+            "monthly_downloads": 95349,
             "stars": 247
         },
         "laravel/ai": {
-            "total_downloads": 18772606,
-            "monthly_downloads": 4403008,
-            "stars": 1306
+            "total_downloads": 19955670,
+            "monthly_downloads": 4606048,
+            "stars": 1309
         },
         "laravel/boost": {
-            "total_downloads": 63646095,
-            "monthly_downloads": 11366807,
+            "total_downloads": 66575000,
+            "monthly_downloads": 11866360,
             "stars": 3706
         },
         "laravel/breeze": {
-            "total_downloads": 49531321,
-            "monthly_downloads": 2840478,
+            "total_downloads": 50287037,
+            "monthly_downloads": 2922956,
             "stars": 3058
         },
         "laravel/browser-kit-testing": {
-            "total_downloads": 10937264,
-            "monthly_downloads": 167171,
+            "total_downloads": 11001962,
+            "monthly_downloads": 186785,
             "stars": 515
         },
         "laravel/cashier": {
-            "total_downloads": 42780027,
-            "monthly_downloads": 3119589,
-            "stars": 2551
+            "total_downloads": 43571320,
+            "monthly_downloads": 3192890,
+            "stars": 2550
         },
         "laravel/cashier-paddle": {
-            "total_downloads": 1433156,
-            "monthly_downloads": 121829,
-            "stars": 269
+            "total_downloads": 1465316,
+            "monthly_downloads": 123015,
+            "stars": 271
         },
         "laravel/dusk": {
-            "total_downloads": 46644889,
-            "monthly_downloads": 1470736,
+            "total_downloads": 47076097,
+            "monthly_downloads": 1541178,
             "stars": 1947
         },
         "laravel/envoy": {
-            "total_downloads": 6734211,
-            "monthly_downloads": 186538,
+            "total_downloads": 6780529,
+            "monthly_downloads": 188121,
             "stars": 1614
         },
         "laravel/fortify": {
-            "total_downloads": 85794438,
-            "monthly_downloads": 9059278,
+            "total_downloads": 88106613,
+            "monthly_downloads": 9471562,
             "stars": 1761
         },
         "laravel/head": {
-            "total_downloads": 356155,
-            "monthly_downloads": 110329,
+            "total_downloads": 384808,
+            "monthly_downloads": 115022,
             "stars": 131
         },
         "laravel/helpers": {
-            "total_downloads": 72401225,
-            "monthly_downloads": 1938096,
-            "stars": 810
+            "total_downloads": 72897034,
+            "monthly_downloads": 1957552,
+            "stars": 811
         },
         "laravel/horizon": {
-            "total_downloads": 132365596,
-            "monthly_downloads": 9043288,
-            "stars": 4183
+            "total_downloads": 134768740,
+            "monthly_downloads": 9174911,
+            "stars": 4182
         },
         "laravel/jetstream": {
-            "total_downloads": 27337613,
-            "monthly_downloads": 1230674,
-            "stars": 4057
+            "total_downloads": 27673286,
+            "monthly_downloads": 1276361,
+            "stars": 4053
         },
         "laravel/mcp": {
-            "total_downloads": 70410505,
-            "monthly_downloads": 13918991,
-            "stars": 890
+            "total_downloads": 74231608,
+            "monthly_downloads": 14526897,
+            "stars": 894
         },
         "laravel/nightwatch": {
-            "total_downloads": 22927427,
-            "monthly_downloads": 3127302,
-            "stars": 380
+            "total_downloads": 23769373,
+            "monthly_downloads": 3248535,
+            "stars": 383
         },
         "laravel/octane": {
-            "total_downloads": 42420903,
-            "monthly_downloads": 3766879,
+            "total_downloads": 43477706,
+            "monthly_downloads": 3948244,
             "stars": 4059
         },
         "laravel/pail": {
-            "total_downloads": 125774897,
-            "monthly_downloads": 20314281,
+            "total_downloads": 131049466,
+            "monthly_downloads": 20907976,
             "stars": 929
         },
         "laravel/passkeys": {
-            "total_downloads": 32302750,
-            "monthly_downloads": 8386074,
-            "stars": 116
+            "total_downloads": 34521543,
+            "monthly_downloads": 8751467,
+            "stars": 119
         },
         "laravel/passport": {
-            "total_downloads": 117686846,
-            "monthly_downloads": 7219770,
+            "total_downloads": 119698181,
+            "monthly_downloads": 7571726,
             "stars": 3424
         },
         "laravel/pennant": {
-            "total_downloads": 25738388,
-            "monthly_downloads": 2734250,
-            "stars": 601
+            "total_downloads": 26502897,
+            "monthly_downloads": 2842447,
+            "stars": 602
         },
         "laravel/prompts": {
-            "total_downloads": 323116166,
-            "monthly_downloads": 31808275,
+            "total_downloads": 331511196,
+            "monthly_downloads": 32767898,
             "stars": 736
         },
         "laravel/pulse": {
-            "total_downloads": 24738964,
-            "monthly_downloads": 2199797,
+            "total_downloads": 25305859,
+            "monthly_downloads": 2258555,
             "stars": 1735
         },
         "laravel/reverb": {
-            "total_downloads": 40314025,
-            "monthly_downloads": 6551071,
-            "stars": 1644
+            "total_downloads": 42042380,
+            "monthly_downloads": 6927641,
+            "stars": 1647
         },
         "laravel/sail": {
-            "total_downloads": 265472202,
-            "monthly_downloads": 16838237,
+            "total_downloads": 269863113,
+            "monthly_downloads": 17312251,
             "stars": 1923
         },
         "laravel/sanctum": {
-            "total_downloads": 258359383,
-            "monthly_downloads": 17759928,
+            "total_downloads": 263059904,
+            "monthly_downloads": 18276676,
             "stars": 2989
         },
         "laravel/scout": {
-            "total_downloads": 71660508,
-            "monthly_downloads": 3808395,
-            "stars": 1682
+            "total_downloads": 72678481,
+            "monthly_downloads": 3992865,
+            "stars": 1683
         },
         "laravel/slack-notification-channel": {
-            "total_downloads": 90022762,
-            "monthly_downloads": 3230676,
+            "total_downloads": 90917560,
+            "monthly_downloads": 3349836,
             "stars": 892
         },
         "laravel/socialite": {
-            "total_downloads": 147823970,
-            "monthly_downloads": 10136953,
-            "stars": 5750
+            "total_downloads": 150515343,
+            "monthly_downloads": 10619358,
+            "stars": 5751
         },
         "laravel/telescope": {
-            "total_downloads": 97554580,
-            "monthly_downloads": 4886226,
-            "stars": 5239
+            "total_downloads": 98836588,
+            "monthly_downloads": 5017544,
+            "stars": 5237
         },
         "laravel/tinker": {
-            "total_downloads": 559820565,
-            "monthly_downloads": 30108558,
+            "total_downloads": 567561426,
+            "monthly_downloads": 31407661,
             "stars": 7442
         },
         "laravel/ui": {
-            "total_downloads": 167196074,
-            "monthly_downloads": 5137434,
+            "total_downloads": 168582286,
+            "monthly_downloads": 5290747,
             "stars": 2721
         },
         "laravel/vonage-notification-channel": {
-            "total_downloads": 4722327,
-            "monthly_downloads": 268389,
+            "total_downloads": 4785897,
+            "monthly_downloads": 271344,
             "stars": 756
         },
         "laravel/wayfinder": {
-            "total_downloads": 25682869,
-            "monthly_downloads": 4398885,
+            "total_downloads": 26872623,
+            "monthly_downloads": 4611611,
             "stars": 1877
         },
         "laraveljutsu/zap": {
-            "total_downloads": 369572,
-            "monthly_downloads": 43035,
-            "stars": 1465
+            "total_downloads": 382108,
+            "monthly_downloads": 44261,
+            "stars": 1464
         },
         "laravolt/avatar": {
-            "total_downloads": 6824722,
-            "monthly_downloads": 234998,
+            "total_downloads": 6900880,
+            "monthly_downloads": 260931,
             "stars": 1983
         },
         "lettermint/lettermint-laravel": {
-            "total_downloads": 500779,
-            "monthly_downloads": 111731,
+            "total_downloads": 532664,
+            "monthly_downloads": 114636,
             "stars": 11
         },
+        "litespeed/lscache-laravel": {
+            "total_downloads": 93086,
+            "monthly_downloads": 6581,
+            "stars": 63
+        },
         "livewire/blaze": {
-            "total_downloads": 4916372,
-            "monthly_downloads": 993878,
+            "total_downloads": 5155199,
+            "monthly_downloads": 1032249,
             "stars": 760
         },
         "livewire/flux": {
-            "total_downloads": 16271776,
-            "monthly_downloads": 1827972,
+            "total_downloads": 16743265,
+            "monthly_downloads": 1871019,
             "stars": 983
         },
         "livewire/livewire": {
-            "total_downloads": 137634516,
-            "monthly_downloads": 13067597,
-            "stars": 23590
+            "total_downloads": 140994688,
+            "monthly_downloads": 13705736,
+            "stars": 23581
         },
         "livewire/volt": {
-            "total_downloads": 9732716,
-            "monthly_downloads": 679390,
+            "total_downloads": 9901058,
+            "monthly_downloads": 680048,
             "stars": 422
         },
         "lorisleiva/laravel-actions": {
-            "total_downloads": 12639058,
-            "monthly_downloads": 968581,
+            "total_downloads": 12885350,
+            "monthly_downloads": 1002919,
             "stars": 2873
         },
         "lucidarch/lucid": {
-            "total_downloads": 339987,
-            "monthly_downloads": 5153,
+            "total_downloads": 341151,
+            "monthly_downloads": 5218,
             "stars": 329
         },
         "maatwebsite/excel": {
-            "total_downloads": 192643664,
-            "monthly_downloads": 8210919,
-            "stars": 12709
+            "total_downloads": 194831896,
+            "monthly_downloads": 8450714,
+            "stars": 12704
         },
         "mallardduck/blade-lucide-icons": {
-            "total_downloads": 2289923,
-            "monthly_downloads": 377084,
-            "stars": 112
+            "total_downloads": 2389112,
+            "monthly_downloads": 392949,
+            "stars": 113
         },
         "malzariey/filament-daterangepicker-filter": {
-            "total_downloads": 3797814,
-            "monthly_downloads": 347051,
+            "total_downloads": 3901457,
+            "monthly_downloads": 367426,
             "stars": 177
         },
         "matanyadaev/laravel-eloquent-spatial": {
-            "total_downloads": 5087404,
-            "monthly_downloads": 379728,
+            "total_downloads": 5201213,
+            "monthly_downloads": 403183,
             "stars": 421
         },
         "mateusjunges/laravel-kafka": {
-            "total_downloads": 4625892,
-            "monthly_downloads": 198372,
+            "total_downloads": 4680186,
+            "monthly_downloads": 207146,
             "stars": 740
         },
         "mcamara/laravel-localization": {
-            "total_downloads": 11088377,
-            "monthly_downloads": 310995,
-            "stars": 3556
+            "total_downloads": 11175255,
+            "monthly_downloads": 323102,
+            "stars": 3553
         },
         "mews/captcha": {
-            "total_downloads": 6547722,
-            "monthly_downloads": 178444,
+            "total_downloads": 6600637,
+            "monthly_downloads": 187167,
             "stars": 2589
         },
         "mews/purifier": {
-            "total_downloads": 24817642,
-            "monthly_downloads": 1453836,
+            "total_downloads": 25185582,
+            "monthly_downloads": 1483972,
             "stars": 1974
         },
         "milon/barcode": {
-            "total_downloads": 17678732,
-            "monthly_downloads": 763204,
+            "total_downloads": 17877674,
+            "monthly_downloads": 785110,
             "stars": 1480
         },
         "mischasigtermans/laravel-toon": {
-            "total_downloads": 98750,
-            "monthly_downloads": 13485,
-            "stars": 149
+            "total_downloads": 101393,
+            "monthly_downloads": 13200,
+            "stars": 150
         },
         "mll-lab/laravel-graphiql": {
-            "total_downloads": 5175407,
-            "monthly_downloads": 379638,
+            "total_downloads": 5262511,
+            "monthly_downloads": 378972,
             "stars": 71
         },
         "mollie/laravel-mollie": {
-            "total_downloads": 5801689,
-            "monthly_downloads": 288722,
+            "total_downloads": 5870805,
+            "monthly_downloads": 295903,
             "stars": 363
         },
         "mongodb/laravel-mongodb": {
-            "total_downloads": 11523078,
-            "monthly_downloads": 712558,
-            "stars": 7054
+            "total_downloads": 11732594,
+            "monthly_downloads": 755642,
+            "stars": 7052
         },
         "monicahq/laravel-cloudflare": {
-            "total_downloads": 3833899,
-            "monthly_downloads": 194706,
-            "stars": 351
+            "total_downloads": 3900011,
+            "monthly_downloads": 216435,
+            "stars": 352
+        },
+        "mpyw/laravel-cached-database-stickiness": {
+            "total_downloads": 419748,
+            "monthly_downloads": 14009,
+            "stars": 82
         },
         "netipar/szamlazzhu": {
-            "total_downloads": 8858,
-            "monthly_downloads": 1217,
+            "total_downloads": 9175,
+            "monthly_downloads": 1233,
             "stars": 1
         },
         "nunomaduro/essentials": {
-            "total_downloads": 1483190,
-            "monthly_downloads": 251990,
+            "total_downloads": 1539254,
+            "monthly_downloads": 249733,
             "stars": 1243
         },
         "nuwave/lighthouse": {
-            "total_downloads": 14840954,
-            "monthly_downloads": 743566,
-            "stars": 3489
+            "total_downloads": 15038553,
+            "monthly_downloads": 766454,
+            "stars": 3488
         },
         "nwidart/laravel-modules": {
-            "total_downloads": 20851816,
-            "monthly_downloads": 1125990,
+            "total_downloads": 21144328,
+            "monthly_downloads": 1147073,
             "stars": 6245
         },
         "oddvalue/laravel-drafts": {
-            "total_downloads": 286610,
-            "monthly_downloads": 10527,
+            "total_downloads": 289674,
+            "monthly_downloads": 11276,
             "stars": 438
         },
         "omniphx/forrest": {
-            "total_downloads": 5330200,
-            "monthly_downloads": 178565,
+            "total_downloads": 5384355,
+            "monthly_downloads": 196192,
             "stars": 268
         },
         "opcodesio/log-viewer": {
-            "total_downloads": 16539817,
-            "monthly_downloads": 1332822,
-            "stars": 4445
+            "total_downloads": 16900325,
+            "monthly_downloads": 1391609,
+            "stars": 4449
         },
         "open-telemetry/opentelemetry-auto-laravel": {
-            "total_downloads": 5493129,
-            "monthly_downloads": 749006,
-            "stars": 66
+            "total_downloads": 5705184,
+            "monthly_downloads": 771361,
+            "stars": 67
         },
         "openai-php/laravel": {
-            "total_downloads": 14897151,
-            "monthly_downloads": 1196890,
+            "total_downloads": 15209627,
+            "monthly_downloads": 1190821,
             "stars": 3765
         },
         "orangehill/iseed": {
-            "total_downloads": 11943532,
-            "monthly_downloads": 407033,
+            "total_downloads": 12057563,
+            "monthly_downloads": 420536,
             "stars": 2893
         },
         "orchestra/testbench": {
-            "total_downloads": 52533147,
-            "monthly_downloads": 2364809,
-            "stars": 2240
+            "total_downloads": 53103221,
+            "monthly_downloads": 2455675,
+            "stars": 2241
         },
         "outl1ne/nova-multiselect-field": {
-            "total_downloads": 4594159,
-            "monthly_downloads": 285850,
+            "total_downloads": 4677831,
+            "monthly_downloads": 287795,
             "stars": 343
         },
         "overtrue/laravel-pinyin": {
-            "total_downloads": 649749,
-            "monthly_downloads": 14742,
+            "total_downloads": 658429,
+            "monthly_downloads": 21062,
             "stars": 531
         },
         "owen-it/laravel-auditing": {
-            "total_downloads": 47532666,
-            "monthly_downloads": 2536489,
-            "stars": 3475
+            "total_downloads": 48243622,
+            "monthly_downloads": 2633319,
+            "stars": 3474
         },
         "owenvoke/blade-fontawesome": {
-            "total_downloads": 5264000,
-            "monthly_downloads": 335903,
+            "total_downloads": 5346520,
+            "monthly_downloads": 326009,
             "stars": 217
         },
         "pbmedia/laravel-ffmpeg": {
-            "total_downloads": 6788775,
-            "monthly_downloads": 356028,
+            "total_downloads": 6888489,
+            "monthly_downloads": 374476,
             "stars": 1833
         },
         "pestphp/pest-plugin-laravel": {
-            "total_downloads": 97135191,
-            "monthly_downloads": 11961339,
+            "total_downloads": 100208657,
+            "monthly_downloads": 12534125,
             "stars": 234
         },
         "pharaonic/laravel-hijri": {
-            "total_downloads": 44455,
-            "monthly_downloads": 1971,
+            "total_downloads": 45014,
+            "monthly_downloads": 2140,
             "stars": 14
         },
         "phattarachai/thaidate": {
-            "total_downloads": 53219,
-            "monthly_downloads": 2844,
+            "total_downloads": 53804,
+            "monthly_downloads": 2759,
             "stars": 11
         },
         "php-mqtt/laravel-client": {
-            "total_downloads": 883054,
-            "monthly_downloads": 56018,
+            "total_downloads": 898747,
+            "monthly_downloads": 57872,
             "stars": 229
         },
         "php-open-source-saver/jwt-auth": {
-            "total_downloads": 14643915,
-            "monthly_downloads": 813438,
+            "total_downloads": 14844919,
+            "monthly_downloads": 820314,
             "stars": 846
         },
         "pion/laravel-chunk-upload": {
-            "total_downloads": 6061199,
-            "monthly_downloads": 308296,
+            "total_downloads": 6133873,
+            "monthly_downloads": 308272,
             "stars": 726
         },
         "pragmarx/google2fa-laravel": {
-            "total_downloads": 23434544,
-            "monthly_downloads": 1277698,
+            "total_downloads": 23795060,
+            "monthly_downloads": 1343427,
             "stars": 1053
         },
         "prettus/l5-repository": {
-            "total_downloads": 12914825,
-            "monthly_downloads": 400848,
+            "total_downloads": 13025308,
+            "monthly_downloads": 414335,
             "stars": 4193
         },
         "prism-php/prism": {
-            "total_downloads": 9421861,
-            "monthly_downloads": 949864,
-            "stars": 2430
+            "total_downloads": 9646867,
+            "monthly_downloads": 965231,
+            "stars": 2429
         },
         "prologue/alerts": {
-            "total_downloads": 7552402,
-            "monthly_downloads": 229877,
+            "total_downloads": 7606532,
+            "monthly_downloads": 214662,
             "stars": 348
         },
         "propaganistas/laravel-disposable-email": {
-            "total_downloads": 4462918,
-            "monthly_downloads": 374789,
+            "total_downloads": 4574346,
+            "monthly_downloads": 401161,
             "stars": 613
         },
         "propaganistas/laravel-phone": {
-            "total_downloads": 51449291,
-            "monthly_downloads": 2917152,
+            "total_downloads": 52229294,
+            "monthly_downloads": 3025183,
             "stars": 3041
         },
         "protonemedia/laravel-cross-eloquent-search": {
-            "total_downloads": 678579,
-            "monthly_downloads": 39175,
+            "total_downloads": 704618,
+            "monthly_downloads": 58923,
             "stars": 1130
         },
         "protonemedia/laravel-xss-protection": {
-            "total_downloads": 888944,
-            "monthly_downloads": 51923,
+            "total_downloads": 900749,
+            "monthly_downloads": 53322,
             "stars": 150
         },
         "psalm/plugin-laravel": {
-            "total_downloads": 8413381,
-            "monthly_downloads": 1904418,
+            "total_downloads": 8928340,
+            "monthly_downloads": 1929647,
             "stars": 351
         },
         "pxlrbt/filament-excel": {
-            "total_downloads": 3807883,
-            "monthly_downloads": 352192,
-            "stars": 459
+            "total_downloads": 3918021,
+            "monthly_downloads": 367927,
+            "stars": 456
         },
         "rap2hpoutre/fast-excel": {
-            "total_downloads": 31690134,
-            "monthly_downloads": 1027812,
+            "total_downloads": 31958591,
+            "monthly_downloads": 1054743,
             "stars": 2395
         },
         "rap2hpoutre/laravel-log-viewer": {
-            "total_downloads": 17094486,
-            "monthly_downloads": 339593,
+            "total_downloads": 17188010,
+            "monthly_downloads": 351856,
             "stars": 3193
         },
         "rappasoft/laravel-authentication-log": {
-            "total_downloads": 2944397,
-            "monthly_downloads": 241510,
+            "total_downloads": 3024378,
+            "monthly_downloads": 266115,
             "stars": 998
         },
         "rcrowe/twigbridge": {
-            "total_downloads": 6895551,
-            "monthly_downloads": 206475,
-            "stars": 903
+            "total_downloads": 6945278,
+            "monthly_downloads": 205801,
+            "stars": 904
         },
         "rebing/graphql-laravel": {
-            "total_downloads": 9728909,
-            "monthly_downloads": 549601,
-            "stars": 2223
+            "total_downloads": 9875646,
+            "monthly_downloads": 557868,
+            "stars": 2222
+        },
+        "redberry/mailbox-for-laravel": {
+            "total_downloads": 81125,
+            "monthly_downloads": 20678,
+            "stars": 131
         },
         "reliese/laravel": {
-            "total_downloads": 4488051,
-            "monthly_downloads": 191742,
+            "total_downloads": 4542691,
+            "monthly_downloads": 199493,
             "stars": 1704
         },
         "renatomarinho/laravel-page-speed": {
-            "total_downloads": 1819112,
-            "monthly_downloads": 31835,
+            "total_downloads": 1830006,
+            "monthly_downloads": 34840,
             "stars": 2506
         },
         "rennokki/laravel-eloquent-query-cache": {
-            "total_downloads": 5050109,
-            "monthly_downloads": 181237,
+            "total_downloads": 5100786,
+            "monthly_downloads": 185103,
             "stars": 1119
         },
         "resend/resend-laravel": {
-            "total_downloads": 7287371,
-            "monthly_downloads": 1061419,
-            "stars": 129
+            "total_downloads": 7523204,
+            "monthly_downloads": 1044549,
+            "stars": 128
         },
         "returnearly/laravel-cloudflare-zero-trust": {
-            "total_downloads": 21782,
-            "monthly_downloads": 6083,
+            "total_downloads": 22857,
+            "monthly_downloads": 6109,
             "stars": 6
         },
         "revolution/laravel-google-sheets": {
-            "total_downloads": 4203462,
-            "monthly_downloads": 173608,
+            "total_downloads": 4244054,
+            "monthly_downloads": 172970,
             "stars": 450
         },
         "robertogallea/laravel-codicefiscale": {
-            "total_downloads": 324407,
-            "monthly_downloads": 27423,
+            "total_downloads": 332264,
+            "monthly_downloads": 28742,
             "stars": 71
         },
         "rocketeers-app/laravel": {
-            "total_downloads": 9959,
-            "monthly_downloads": 1840,
+            "total_downloads": 10211,
+            "monthly_downloads": 1514,
             "stars": 1
         },
         "rollbar/rollbar-laravel": {
-            "total_downloads": 12150871,
-            "monthly_downloads": 241836,
+            "total_downloads": 12224399,
+            "monthly_downloads": 256450,
             "stars": 138
         },
         "ryangjchandler/blade-cache-directive": {
-            "total_downloads": 320798,
-            "monthly_downloads": 28862,
-            "stars": 206
+            "total_downloads": 327103,
+            "monthly_downloads": 29679,
+            "stars": 208
         },
         "ryangjchandler/laravel-cloudflare-turnstile": {
-            "total_downloads": 2066864,
-            "monthly_downloads": 190652,
+            "total_downloads": 2112344,
+            "monthly_downloads": 184502,
             "stars": 466
         },
         "s-ichikawa/laravel-sendgrid-driver": {
-            "total_downloads": 11679039,
-            "monthly_downloads": 395450,
+            "total_downloads": 11772814,
+            "monthly_downloads": 391227,
             "stars": 406
         },
         "saloonphp/laravel-plugin": {
-            "total_downloads": 11083503,
-            "monthly_downloads": 929178,
+            "total_downloads": 11354002,
+            "monthly_downloads": 981784,
             "stars": 79
         },
         "santigarcor/laratrust": {
-            "total_downloads": 6930276,
-            "monthly_downloads": 270992,
+            "total_downloads": 7006911,
+            "monthly_downloads": 283870,
             "stars": 2275
         },
         "scaler-tech/laravel-saml2": {
-            "total_downloads": 680058,
-            "monthly_downloads": 177662,
+            "total_downloads": 749396,
+            "monthly_downloads": 210866,
             "stars": 282
         },
         "secondnetwork/blade-tabler-icons": {
-            "total_downloads": 1251356,
-            "monthly_downloads": 150449,
+            "total_downloads": 1287923,
+            "monthly_downloads": 150279,
             "stars": 41
         },
         "sentry/sentry-laravel": {
-            "total_downloads": 168951010,
-            "monthly_downloads": 10668396,
-            "stars": 1347
+            "total_downloads": 171810345,
+            "monthly_downloads": 10974306,
+            "stars": 1348
         },
         "shiftonelabs/laravel-sqs-fifo-queue": {
-            "total_downloads": 8092109,
-            "monthly_downloads": 279560,
+            "total_downloads": 8159274,
+            "monthly_downloads": 271071,
             "stars": 153
         },
         "silber/bouncer": {
-            "total_downloads": 5599972,
-            "monthly_downloads": 203969,
+            "total_downloads": 5655214,
+            "monthly_downloads": 209508,
             "stars": 3572
         },
         "simplesoftwareio/simple-qrcode": {
-            "total_downloads": 38178245,
-            "monthly_downloads": 1700433,
+            "total_downloads": 38617402,
+            "monthly_downloads": 1728304,
             "stars": 2890
         },
         "simplestats-io/laravel-client": {
-            "total_downloads": 49006,
-            "monthly_downloads": 8801,
+            "total_downloads": 51478,
+            "monthly_downloads": 9202,
             "stars": 55
         },
         "socialiteproviders/manager": {
-            "total_downloads": 66344013,
-            "monthly_downloads": 4674621,
+            "total_downloads": 67623916,
+            "monthly_downloads": 4788735,
             "stars": 425
         },
         "spatie/browsershot": {
-            "total_downloads": 50292615,
-            "monthly_downloads": 3018741,
-            "stars": 5253
+            "total_downloads": 51100403,
+            "monthly_downloads": 3110465,
+            "stars": 5250
         },
         "spatie/calendar-links": {
-            "total_downloads": 9376394,
-            "monthly_downloads": 381526,
-            "stars": 1017
+            "total_downloads": 9476124,
+            "monthly_downloads": 391060,
+            "stars": 1015
         },
         "spatie/crawler": {
-            "total_downloads": 24473553,
-            "monthly_downloads": 1411694,
+            "total_downloads": 24808049,
+            "monthly_downloads": 1434456,
             "stars": 2827
         },
         "spatie/db-dumper": {
-            "total_downloads": 39452645,
-            "monthly_downloads": 2574960,
-            "stars": 1177
+            "total_downloads": 40144923,
+            "monthly_downloads": 2728088,
+            "stars": 1176
         },
         "spatie/eloquent-sortable": {
-            "total_downloads": 33536523,
-            "monthly_downloads": 1773176,
-            "stars": 1516
+            "total_downloads": 34054800,
+            "monthly_downloads": 1877175,
+            "stars": 1515
         },
         "spatie/holidays": {
-            "total_downloads": 1723627,
-            "monthly_downloads": 213973,
-            "stars": 411
+            "total_downloads": 1782299,
+            "monthly_downloads": 231448,
+            "stars": 413
         },
         "spatie/image": {
-            "total_downloads": 79739707,
-            "monthly_downloads": 4424315,
-            "stars": 1366
+            "total_downloads": 80872114,
+            "monthly_downloads": 4602096,
+            "stars": 1365
         },
         "spatie/image-optimizer": {
-            "total_downloads": 102748898,
-            "monthly_downloads": 5401829,
+            "total_downloads": 104168691,
+            "monthly_downloads": 5571050,
             "stars": 2884
         },
         "spatie/laravel-activitylog": {
-            "total_downloads": 78397337,
-            "monthly_downloads": 6318558,
-            "stars": 5917
+            "total_downloads": 80045609,
+            "monthly_downloads": 6524063,
+            "stars": 5916
         },
         "spatie/laravel-analytics": {
-            "total_downloads": 7040819,
-            "monthly_downloads": 217504,
+            "total_downloads": 7098470,
+            "monthly_downloads": 220525,
             "stars": 3251
         },
         "spatie/laravel-backup": {
-            "total_downloads": 33683672,
-            "monthly_downloads": 2370682,
-            "stars": 6032
+            "total_downloads": 34335514,
+            "monthly_downloads": 2471352,
+            "stars": 6034
         },
         "spatie/laravel-collection-macros": {
-            "total_downloads": 8116330,
-            "monthly_downloads": 379670,
-            "stars": 1913
+            "total_downloads": 8216466,
+            "monthly_downloads": 388516,
+            "stars": 1912
         },
         "spatie/laravel-csp": {
-            "total_downloads": 15113787,
-            "monthly_downloads": 886679,
-            "stars": 869
+            "total_downloads": 15343733,
+            "monthly_downloads": 897556,
+            "stars": 870
         },
         "spatie/laravel-data": {
-            "total_downloads": 54279515,
-            "monthly_downloads": 4563307,
-            "stars": 1802
+            "total_downloads": 55462449,
+            "monthly_downloads": 4599095,
+            "stars": 1804
         },
         "spatie/laravel-event-sourcing": {
-            "total_downloads": 5726446,
-            "monthly_downloads": 275267,
-            "stars": 919
+            "total_downloads": 5792871,
+            "monthly_downloads": 282607,
+            "stars": 921
         },
         "spatie/laravel-feed": {
-            "total_downloads": 4904528,
-            "monthly_downloads": 219224,
-            "stars": 985
+            "total_downloads": 4964016,
+            "monthly_downloads": 230672,
+            "stars": 979
         },
         "spatie/laravel-flare": {
-            "total_downloads": 2981006,
-            "monthly_downloads": 362608,
+            "total_downloads": 3078693,
+            "monthly_downloads": 371264,
             "stars": 14
         },
         "spatie/laravel-fractal": {
-            "total_downloads": 18012380,
-            "monthly_downloads": 429711,
-            "stars": 1900
+            "total_downloads": 18128123,
+            "monthly_downloads": 440903,
+            "stars": 1896
         },
         "spatie/laravel-google-cloud-storage": {
-            "total_downloads": 13491992,
-            "monthly_downloads": 773394,
+            "total_downloads": 13701036,
+            "monthly_downloads": 780544,
             "stars": 247
         },
         "spatie/laravel-health": {
-            "total_downloads": 17862602,
-            "monthly_downloads": 1480042,
-            "stars": 900
+            "total_downloads": 18271656,
+            "monthly_downloads": 1528179,
+            "stars": 901
         },
         "spatie/laravel-honeypot": {
-            "total_downloads": 8906055,
-            "monthly_downloads": 478611,
-            "stars": 1583
+            "total_downloads": 9040914,
+            "monthly_downloads": 505102,
+            "stars": 1588
         },
         "spatie/laravel-horizon-watcher": {
-            "total_downloads": 3554189,
-            "monthly_downloads": 326829,
+            "total_downloads": 3656326,
+            "monthly_downloads": 349853,
             "stars": 266
         },
         "spatie/laravel-html": {
-            "total_downloads": 10251339,
-            "monthly_downloads": 646497,
+            "total_downloads": 10448371,
+            "monthly_downloads": 692186,
             "stars": 830
         },
         "spatie/laravel-ignition": {
-            "total_downloads": 194260093,
-            "monthly_downloads": 8134639,
-            "stars": 588
+            "total_downloads": 196456627,
+            "monthly_downloads": 8389943,
+            "stars": 589
         },
         "spatie/laravel-image-optimizer": {
-            "total_downloads": 8915192,
-            "monthly_downloads": 372330,
-            "stars": 1307
+            "total_downloads": 9013005,
+            "monthly_downloads": 386651,
+            "stars": 1305
         },
         "spatie/laravel-login-link": {
-            "total_downloads": 2308913,
-            "monthly_downloads": 203636,
+            "total_downloads": 2369172,
+            "monthly_downloads": 217352,
             "stars": 463
         },
         "spatie/laravel-mailcoach-mailer": {
-            "total_downloads": 619433,
-            "monthly_downloads": 48020,
+            "total_downloads": 632881,
+            "monthly_downloads": 51269,
             "stars": 26
         },
         "spatie/laravel-mailcoach-sdk": {
-            "total_downloads": 581656,
-            "monthly_downloads": 45173,
+            "total_downloads": 592404,
+            "monthly_downloads": 46605,
             "stars": 42
         },
         "spatie/laravel-markdown": {
-            "total_downloads": 5644978,
-            "monthly_downloads": 310439,
-            "stars": 416
+            "total_downloads": 5727066,
+            "monthly_downloads": 316551,
+            "stars": 419
         },
         "spatie/laravel-medialibrary": {
-            "total_downloads": 60428332,
-            "monthly_downloads": 4029941,
-            "stars": 6170
+            "total_downloads": 61509118,
+            "monthly_downloads": 4109147,
+            "stars": 6168
         },
         "spatie/laravel-missing-page-redirector": {
-            "total_downloads": 1691665,
-            "monthly_downloads": 46269,
+            "total_downloads": 1705239,
+            "monthly_downloads": 49403,
             "stars": 508
         },
         "spatie/laravel-mobile-pass": {
-            "total_downloads": 300694,
-            "monthly_downloads": 67218,
-            "stars": 342
+            "total_downloads": 316005,
+            "monthly_downloads": 69965,
+            "stars": 345
         },
         "spatie/laravel-model-states": {
-            "total_downloads": 10359787,
-            "monthly_downloads": 780213,
-            "stars": 1308
+            "total_downloads": 10547323,
+            "monthly_downloads": 795668,
+            "stars": 1307
         },
         "spatie/laravel-multitenancy": {
-            "total_downloads": 5315026,
-            "monthly_downloads": 517312,
-            "stars": 1375
+            "total_downloads": 5436299,
+            "monthly_downloads": 524565,
+            "stars": 1374
         },
         "spatie/laravel-newsletter": {
-            "total_downloads": 7388225,
-            "monthly_downloads": 168766,
+            "total_downloads": 7431012,
+            "monthly_downloads": 170081,
             "stars": 1639
         },
         "spatie/laravel-notification-log": {
-            "total_downloads": 1516034,
-            "monthly_downloads": 113646,
-            "stars": 212
+            "total_downloads": 1545526,
+            "monthly_downloads": 115789,
+            "stars": 213
         },
         "spatie/laravel-og-image": {
-            "total_downloads": 146271,
-            "monthly_downloads": 15925,
+            "total_downloads": 150873,
+            "monthly_downloads": 17320,
             "stars": 38
         },
         "spatie/laravel-one-time-passwords": {
-            "total_downloads": 1193770,
-            "monthly_downloads": 186066,
+            "total_downloads": 1241714,
+            "monthly_downloads": 189463,
             "stars": 188
         },
         "spatie/laravel-package-tools": {
-            "total_downloads": 217147858,
-            "monthly_downloads": 20191445,
+            "total_downloads": 222329660,
+            "monthly_downloads": 21012468,
             "stars": 954
         },
         "spatie/laravel-passkeys": {
-            "total_downloads": 2516300,
-            "monthly_downloads": 391682,
+            "total_downloads": 2625146,
+            "monthly_downloads": 411382,
             "stars": 477
         },
         "spatie/laravel-pdf": {
-            "total_downloads": 10602456,
-            "monthly_downloads": 1450835,
+            "total_downloads": 10972157,
+            "monthly_downloads": 1479370,
             "stars": 1055
         },
         "spatie/laravel-permission": {
-            "total_downloads": 145516527,
-            "monthly_downloads": 10992900,
-            "stars": 12991
+            "total_downloads": 148410317,
+            "monthly_downloads": 11335995,
+            "stars": 12989
         },
         "spatie/laravel-prometheus": {
-            "total_downloads": 2788942,
-            "monthly_downloads": 264500,
+            "total_downloads": 2863480,
+            "monthly_downloads": 276367,
             "stars": 292
         },
         "spatie/laravel-query-builder": {
-            "total_downloads": 41437736,
-            "monthly_downloads": 2571321,
+            "total_downloads": 42120546,
+            "monthly_downloads": 2641301,
             "stars": 4469
         },
         "spatie/laravel-ray": {
-            "total_downloads": 48667892,
-            "monthly_downloads": 1643678,
-            "stars": 320
+            "total_downloads": 49112112,
+            "monthly_downloads": 1699119,
+            "stars": 322
         },
         "spatie/laravel-responsecache": {
-            "total_downloads": 11122537,
-            "monthly_downloads": 462269,
-            "stars": 2826
+            "total_downloads": 11241177,
+            "monthly_downloads": 464152,
+            "stars": 2832
         },
         "spatie/laravel-schedule-monitor": {
-            "total_downloads": 8642389,
-            "monthly_downloads": 547136,
-            "stars": 1004
+            "total_downloads": 8811584,
+            "monthly_downloads": 584660,
+            "stars": 1003
         },
         "spatie/laravel-schemaless-attributes": {
-            "total_downloads": 12555362,
-            "monthly_downloads": 560369,
-            "stars": 1085
+            "total_downloads": 12719258,
+            "monthly_downloads": 593246,
+            "stars": 1086
         },
         "spatie/laravel-searchable": {
-            "total_downloads": 1955860,
-            "monthly_downloads": 92742,
+            "total_downloads": 1981662,
+            "monthly_downloads": 99926,
             "stars": 1374
         },
         "spatie/laravel-settings": {
-            "total_downloads": 12053807,
-            "monthly_downloads": 1305822,
+            "total_downloads": 12387778,
+            "monthly_downloads": 1341252,
             "stars": 1524
         },
         "spatie/laravel-site-search": {
-            "total_downloads": 148572,
-            "monthly_downloads": 3329,
+            "total_downloads": 149693,
+            "monthly_downloads": 4008,
             "stars": 310
         },
         "spatie/laravel-sitemap": {
-            "total_downloads": 22194130,
-            "monthly_downloads": 1312681,
-            "stars": 2619
+            "total_downloads": 22521292,
+            "monthly_downloads": 1323192,
+            "stars": 2618
         },
         "spatie/laravel-slack-alerts": {
-            "total_downloads": 4364355,
-            "monthly_downloads": 280396,
+            "total_downloads": 4443078,
+            "monthly_downloads": 287881,
             "stars": 334
         },
         "spatie/laravel-slack-slash-command": {
-            "total_downloads": 941329,
-            "monthly_downloads": 52012,
+            "total_downloads": 948589,
+            "monthly_downloads": 47080,
             "stars": 254
         },
         "spatie/laravel-sluggable": {
-            "total_downloads": 16802344,
-            "monthly_downloads": 896673,
+            "total_downloads": 17041997,
+            "monthly_downloads": 930610,
             "stars": 1559
         },
         "spatie/laravel-stripe-webhooks": {
-            "total_downloads": 4476522,
-            "monthly_downloads": 221675,
+            "total_downloads": 4532279,
+            "monthly_downloads": 225428,
             "stars": 526
         },
         "spatie/laravel-tags": {
-            "total_downloads": 15918921,
-            "monthly_downloads": 958292,
-            "stars": 1746
+            "total_downloads": 16180404,
+            "monthly_downloads": 989014,
+            "stars": 1745
         },
         "spatie/laravel-translatable": {
-            "total_downloads": 36240385,
-            "monthly_downloads": 2372393,
-            "stars": 2460
+            "total_downloads": 36871403,
+            "monthly_downloads": 2486794,
+            "stars": 2459
         },
         "spatie/laravel-translation-loader": {
-            "total_downloads": 4239344,
-            "monthly_downloads": 217410,
+            "total_downloads": 4294105,
+            "monthly_downloads": 219185,
             "stars": 854
         },
         "spatie/laravel-typescript-transformer": {
-            "total_downloads": 12239177,
-            "monthly_downloads": 1311649,
-            "stars": 400
+            "total_downloads": 12567767,
+            "monthly_downloads": 1349270,
+            "stars": 399
         },
         "spatie/laravel-webhook-client": {
-            "total_downloads": 17610505,
-            "monthly_downloads": 1141826,
+            "total_downloads": 17914611,
+            "monthly_downloads": 1205476,
             "stars": 1209
         },
         "spatie/laravel-webhook-server": {
-            "total_downloads": 13739814,
-            "monthly_downloads": 831283,
-            "stars": 1082
+            "total_downloads": 13955431,
+            "monthly_downloads": 848737,
+            "stars": 1085
         },
         "spatie/opening-hours": {
-            "total_downloads": 7282693,
-            "monthly_downloads": 323721,
-            "stars": 1716
+            "total_downloads": 7363172,
+            "monthly_downloads": 333187,
+            "stars": 1715
         },
         "spatie/pdf-to-text": {
-            "total_downloads": 10046383,
-            "monthly_downloads": 567976,
-            "stars": 1036
+            "total_downloads": 10195061,
+            "monthly_downloads": 573815,
+            "stars": 1034
         },
         "spatie/period": {
-            "total_downloads": 5977353,
-            "monthly_downloads": 378614,
+            "total_downloads": 6085182,
+            "monthly_downloads": 387505,
             "stars": 1701
         },
         "spatie/robots-txt": {
-            "total_downloads": 24754115,
-            "monthly_downloads": 1454617,
-            "stars": 259
+            "total_downloads": 25101189,
+            "monthly_downloads": 1476379,
+            "stars": 261
         },
         "spatie/schema-org": {
-            "total_downloads": 14105064,
-            "monthly_downloads": 674912,
-            "stars": 1509
+            "total_downloads": 14274803,
+            "monthly_downloads": 674380,
+            "stars": 1514
         },
         "spatie/simple-excel": {
-            "total_downloads": 16484288,
-            "monthly_downloads": 1172647,
-            "stars": 1377
+            "total_downloads": 16803434,
+            "monthly_downloads": 1216677,
+            "stars": 1378
         },
         "spatie/ssl-certificate": {
-            "total_downloads": 6005899,
-            "monthly_downloads": 183950,
-            "stars": 743
+            "total_downloads": 6043377,
+            "monthly_downloads": 175063,
+            "stars": 742
         },
         "spatie/temporary-directory": {
-            "total_downloads": 141721562,
-            "monthly_downloads": 9706458,
+            "total_downloads": 144283435,
+            "monthly_downloads": 10017392,
             "stars": 971
         },
         "srmklive/paypal": {
-            "total_downloads": 5501120,
-            "monthly_downloads": 336994,
+            "total_downloads": 5595786,
+            "monthly_downloads": 340850,
             "stars": 1152
         },
         "stancl/tenancy": {
-            "total_downloads": 13640025,
-            "monthly_downloads": 1280508,
-            "stars": 4456
+            "total_downloads": 13974578,
+            "monthly_downloads": 1327498,
+            "stars": 4461
         },
         "staudenmeir/belongs-to-through": {
-            "total_downloads": 13395574,
-            "monthly_downloads": 650494,
+            "total_downloads": 13573830,
+            "monthly_downloads": 673947,
             "stars": 1267
         },
         "staudenmeir/eloquent-has-many-deep": {
-            "total_downloads": 19478329,
-            "monthly_downloads": 1039760,
-            "stars": 2868
+            "total_downloads": 19758765,
+            "monthly_downloads": 1090102,
+            "stars": 2867
         },
         "staudenmeir/eloquent-json-relations": {
-            "total_downloads": 8317096,
-            "monthly_downloads": 391182,
+            "total_downloads": 8417520,
+            "monthly_downloads": 388530,
             "stars": 1081
         },
         "staudenmeir/laravel-adjacency-list": {
-            "total_downloads": 7603518,
-            "monthly_downloads": 565818,
+            "total_downloads": 7775229,
+            "monthly_downloads": 609689,
             "stars": 1577
         },
         "staudenmeir/laravel-cte": {
-            "total_downloads": 13320688,
-            "monthly_downloads": 879539,
+            "total_downloads": 13579911,
+            "monthly_downloads": 931900,
             "stars": 669
         },
         "stechstudio/laravel-zipstream": {
-            "total_downloads": 5484621,
-            "monthly_downloads": 295308,
+            "total_downloads": 5556107,
+            "monthly_downloads": 298070,
             "stars": 464
         },
         "stevebauman/location": {
-            "total_downloads": 10932336,
-            "monthly_downloads": 570562,
+            "total_downloads": 11069921,
+            "monthly_downloads": 577580,
             "stars": 1316
         },
         "stevebauman/purify": {
-            "total_downloads": 9155141,
-            "monthly_downloads": 678304,
+            "total_downloads": 9333795,
+            "monthly_downloads": 703258,
             "stars": 537
         },
         "sunspikes/clamav-validator": {
-            "total_downloads": 2658031,
-            "monthly_downloads": 109575,
-            "stars": 377
+            "total_downloads": 2685547,
+            "monthly_downloads": 111208,
+            "stars": 376
         },
         "tightenco/parental": {
-            "total_downloads": 3363954,
-            "monthly_downloads": 230191,
+            "total_downloads": 3429412,
+            "monthly_downloads": 237347,
             "stars": 1541
         },
         "tightenco/ziggy": {
-            "total_downloads": 67206348,
-            "monthly_downloads": 4447338,
+            "total_downloads": 68314539,
+            "monthly_downloads": 4556697,
             "stars": 4319
         },
         "timacdonald/log-fake": {
-            "total_downloads": 8068604,
-            "monthly_downloads": 294839,
+            "total_downloads": 8161192,
+            "monthly_downloads": 315785,
             "stars": 422
         },
         "timokoerber/laravel-one-time-operations": {
-            "total_downloads": 3119901,
-            "monthly_downloads": 249658,
+            "total_downloads": 3188001,
+            "monthly_downloads": 258964,
             "stars": 661
         },
         "toin0u/geocoder-laravel": {
-            "total_downloads": 6161498,
-            "monthly_downloads": 158101,
+            "total_downloads": 6201369,
+            "monthly_downloads": 160035,
             "stars": 754
         },
         "tonysm/globalid-laravel": {
-            "total_downloads": 204567,
-            "monthly_downloads": 17879,
+            "total_downloads": 208857,
+            "monthly_downloads": 18086,
             "stars": 45
         },
         "tonysm/rich-text-laravel": {
-            "total_downloads": 175580,
-            "monthly_downloads": 17470,
+            "total_downloads": 179819,
+            "monthly_downloads": 17687,
             "stars": 465
         },
         "torann/geoip": {
-            "total_downloads": 18408004,
-            "monthly_downloads": 693783,
-            "stars": 2236
+            "total_downloads": 18598160,
+            "monthly_downloads": 713482,
+            "stars": 2234
         },
         "tpetry/laravel-postgresql-enhanced": {
-            "total_downloads": 3549106,
-            "monthly_downloads": 241680,
+            "total_downloads": 3611684,
+            "monthly_downloads": 242095,
             "stars": 1045
         },
         "tucker-eric/eloquentfilter": {
-            "total_downloads": 5902772,
-            "monthly_downloads": 186581,
+            "total_downloads": 5965357,
+            "monthly_downloads": 207856,
             "stars": 1760
         },
         "tymon/jwt-auth": {
-            "total_downloads": 58239713,
-            "monthly_downloads": 1465467,
-            "stars": 11472
+            "total_downloads": 58638236,
+            "monthly_downloads": 1481944,
+            "stars": 11465
         },
         "ultrono/laravel-sitemap": {
-            "total_downloads": 559441,
-            "monthly_downloads": 18934,
+            "total_downloads": 564575,
+            "monthly_downloads": 18937,
             "stars": 36
         },
         "unisharp/laravel-filemanager": {
-            "total_downloads": 3940082,
-            "monthly_downloads": 113531,
+            "total_downloads": 3970791,
+            "monthly_downloads": 119187,
             "stars": 2149
         },
         "venturecraft/revisionable": {
-            "total_downloads": 7994215,
-            "monthly_downloads": 215248,
+            "total_downloads": 8057143,
+            "monthly_downloads": 225078,
             "stars": 2614
         },
         "vinkla/hashids": {
-            "total_downloads": 16671452,
-            "monthly_downloads": 570583,
+            "total_downloads": 16839224,
+            "monthly_downloads": 595635,
             "stars": 2050
         },
         "vladimir-yuldashev/laravel-queue-rabbitmq": {
-            "total_downloads": 12532700,
-            "monthly_downloads": 426402,
+            "total_downloads": 12639120,
+            "monthly_downloads": 429217,
             "stars": 2134
         },
         "watson/rememberable": {
-            "total_downloads": 6344013,
-            "monthly_downloads": 194595,
+            "total_downloads": 6382280,
+            "monthly_downloads": 182984,
             "stars": 1127
         },
         "watson/validating": {
-            "total_downloads": 4003121,
-            "monthly_downloads": 102426,
-            "stars": 970
+            "total_downloads": 4027733,
+            "monthly_downloads": 100909,
+            "stars": 968
         },
         "webklex/laravel-imap": {
-            "total_downloads": 6929422,
-            "monthly_downloads": 489855,
+            "total_downloads": 7059369,
+            "monthly_downloads": 487745,
             "stars": 712
         },
         "webpatser/laravel-uuid": {
-            "total_downloads": 19225527,
-            "monthly_downloads": 297682,
-            "stars": 1797
+            "total_downloads": 19297984,
+            "monthly_downloads": 301892,
+            "stars": 1795
         },
         "wildside/userstamps": {
-            "total_downloads": 2481192,
-            "monthly_downloads": 151325,
+            "total_downloads": 2515252,
+            "monthly_downloads": 154672,
             "stars": 755
         },
         "wire-elements/modal": {
-            "total_downloads": 4892142,
-            "monthly_downloads": 164776,
+            "total_downloads": 4933899,
+            "monthly_downloads": 161379,
             "stars": 1210
         },
         "wnx/laravel-backup-restore": {
-            "total_downloads": 621625,
-            "monthly_downloads": 42821,
-            "stars": 216
+            "total_downloads": 638834,
+            "monthly_downloads": 48961,
+            "stars": 217
         },
         "yajra/laravel-acl": {
-            "total_downloads": 161760,
-            "monthly_downloads": 18034,
+            "total_downloads": 164159,
+            "monthly_downloads": 19309,
             "stars": 113
         },
+        "yajra/laravel-address": {
+            "total_downloads": 27354,
+            "monthly_downloads": 1445,
+            "stars": 41
+        },
         "yajra/laravel-datatables-oracle": {
-            "total_downloads": 41691456,
-            "monthly_downloads": 1302285,
+            "total_downloads": 42046988,
+            "monthly_downloads": 1356802,
             "stars": 4861
         },
         "yajra/laravel-oci8": {
-            "total_downloads": 3772365,
-            "monthly_downloads": 119488,
-            "stars": 872
+            "total_downloads": 3806558,
+            "monthly_downloads": 124841,
+            "stars": 873
         },
         "ysfkaya/filament-phone-input": {
-            "total_downloads": 2171847,
-            "monthly_downloads": 280716,
+            "total_downloads": 2232486,
+            "monthly_downloads": 283270,
             "stars": 328
         }
     }
