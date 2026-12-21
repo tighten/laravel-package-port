@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-convertkit",
     "name": "laravel-rust-convertkit",
     "description": "ConvertKit (Kit) API v3 client for Laravel for Rust: subscribers, forms, sequences, tags and broadcasts.",
+    "original": "jeffersongoncalves/laravel-convertkit",
     "status": "ported",
     "capabilities": [
         "newsletters",

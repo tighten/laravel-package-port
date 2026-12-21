@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices",
     "name": "laravel-rust-us-privacy-notices",
     "description": "US state privacy notices for Laravel for Rust: privacy notice and Your Privacy Choices links from declared personal data, English and Spanish.",
+    "original": "jeffersongoncalves/laravel-us-privacy-notices",
     "status": "ported",
     "capabilities": [
         "security-audits"

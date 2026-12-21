@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-ripd",
     "description": "LGPD data protection impact assessments (RIPD) for Laravel for Go: risks scored before and after measures, DPO opinion, approval, periodic reviews and candidates.",
+    "original": "jeffersongoncalves/laravel-lgpd-ripd",
     "status": "ported",
     "capabilities": [
         "security-audits"

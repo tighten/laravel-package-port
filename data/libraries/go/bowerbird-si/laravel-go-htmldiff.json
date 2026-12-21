@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-htmldiff",
     "name": "github.com/bowerbird-si/laravel-go-htmldiff",
     "description": "Go port of ssddanbrown/htmldiff: visual HTML diff generator for Laravel for Go.",
+    "original": "ssddanbrown/htmldiff",
     "status": "in-progress",
     "capabilities": [
         "templating"

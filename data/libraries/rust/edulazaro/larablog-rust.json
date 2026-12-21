@@ -4,6 +4,7 @@
     "url": "https://github.com/edulazaro/larablog-rust",
     "name": "larablog",
     "description": "Markdown blogs for Laravel for Rust in several languages, where every language has its own URL.",
+    "original": "edulazaro/larablog",
     "status": "ported",
     "capabilities": [
         "templating",

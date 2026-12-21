@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches",
     "name": "laravel-rust-ccpa-breaches",
     "description": "California data breach notices (Civ. Code 1798.82) for Laravel for Rust: assess, notify residents by your target, law enforcement delay, Attorney General sample, statutory notice format.",
+    "original": "jeffersongoncalves/laravel-ccpa-breaches",
     "status": "ported",
     "capabilities": [
         "security-audits"

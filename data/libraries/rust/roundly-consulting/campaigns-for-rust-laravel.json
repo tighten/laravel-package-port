@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/campaigns-for-rust-laravel",
     "name": "campaigns-for-rust-laravel",
     "description": "Bulk email and notification campaigns for Laravel for Rust: batched per-recipient delivery, live progress, lifecycle events, contact and model recipients, and in-memory or database storage.",
+    "original": "roundly-consulting/campaigns-for-laravel",
     "status": "ported",
     "capabilities": [
         "newsletters",

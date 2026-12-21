@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-oidc",
     "name": "github.com/jeffersongoncalves/laravel-go-oidc",
     "description": "OpenID Connect sign-in for Laravel for Go: provider discovery and registration on the framework's social login, linked identities and user provisioning.",
+    "original": "jeffersongoncalves/laravel-oidc",
     "status": "ported",
     "capabilities": [
         "social-login",

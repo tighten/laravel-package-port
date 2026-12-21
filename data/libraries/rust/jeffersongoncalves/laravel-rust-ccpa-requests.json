@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests",
     "name": "laravel-rust-ccpa-requests",
     "description": "CCPA/CPRA verifiable consumer requests for Laravel for Rust: know exports, deletion, correction, 10-business-day acknowledgement, 45-day deadline with one extension.",
+    "original": "jeffersongoncalves/laravel-ccpa-requests",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

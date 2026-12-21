@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests",
     "name": "laravel-rust-us-privacy-requests",
     "description": "US state privacy consumer requests for Laravel for Rust: deadlines, extensions and appeals per state law, access/portability exports, deletion.",
+    "original": "jeffersongoncalves/laravel-us-privacy-requests",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

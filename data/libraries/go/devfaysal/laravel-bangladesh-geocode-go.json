@@ -4,6 +4,7 @@
     "url": "https://github.com/devfaysal/laravel-bangladesh-geocode-go",
     "name": "github.com/devfaysal/laravel-bangladesh-geocode-go",
     "description": "Bangladesh divisions, districts, upazilas and post offices for Laravel for Go.",
+    "original": "devfaysal/laravel-bangladesh-geocode",
     "status": "ported",
     "capabilities": [
         "geolocation",

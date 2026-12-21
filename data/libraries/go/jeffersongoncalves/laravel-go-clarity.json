@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-clarity",
     "name": "github.com/jeffersongoncalves/laravel-go-clarity",
     "description": "Microsoft Clarity tracking script for Laravel for Go, with the project ID stored in the database settings table shared with the PHP laravel-clarity package.",
+    "original": "jeffersongoncalves/laravel-clarity",
     "status": "ported",
     "capabilities": [
         "web-analytics"

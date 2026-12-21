@@ -4,6 +4,7 @@
     "url": "https://github.com/PrevailExcel/laravel-go-paystack",
     "name": "github.com/PrevailExcel/laravel-go-paystack",
     "description": "Paystack payments for Laravel for Go, a port of unicodeveloper/laravel-paystack.",
+    "original": "unicodeveloper/laravel-paystack",
     "status": "ported",
     "capabilities": [
         "payments"

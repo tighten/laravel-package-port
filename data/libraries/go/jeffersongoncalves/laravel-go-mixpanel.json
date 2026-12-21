@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-mixpanel",
     "name": "github.com/jeffersongoncalves/laravel-go-mixpanel",
     "description": "Mixpanel browser snippet for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-mixpanel",
     "status": "ported",
     "capabilities": [
         "web-analytics"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-report-url",
     "name": "github.com/jeffersongoncalves/laravel-go-report-url",
     "description": "Expiring, signed download links for generated reports in Laravel for Go.",
+    "original": "jeffersongoncalves/laravel-report-url",
     "status": "ported",
     "capabilities": [
         "file-storage"

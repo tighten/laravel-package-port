@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-livestorm",
     "name": "laravel-rust-livestorm",
     "description": "Livestorm API v1 client for Laravel for Rust: events, sessions, registrations, people, chat, questions, recordings and webhooks.",
+    "original": "jeffersongoncalves/laravel-livestorm",
     "status": "ported",
     "capabilities": [
         "audio-and-video",

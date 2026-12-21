@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-rewardful",
     "name": "laravel-rust-rewardful",
     "description": "Rewardful API client for Laravel for Rust: affiliates, affiliate links, referrals and commissions.",
+    "original": "jeffersongoncalves/laravel-rewardful",
     "status": "ported",
     "capabilities": [
         "api-clients",

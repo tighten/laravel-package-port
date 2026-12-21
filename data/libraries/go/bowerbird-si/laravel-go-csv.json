@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-csv",
     "name": "github.com/bowerbird-si/laravel-go-csv",
     "description": "Go port of league/csv: streaming RFC 4180 CSV reader and writer with Statement queries, header mapping, BOM and charset handling and formula-injection escaping.",
+    "original": "league/csv",
     "status": "in-progress",
     "capabilities": [
         "excel-import-export"

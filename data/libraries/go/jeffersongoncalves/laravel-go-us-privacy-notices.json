@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices",
     "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-notices",
     "description": "US state privacy notices for Laravel for Go: disclosures, sale/ads/profiling flags, English and Spanish rendering.",
+    "original": "jeffersongoncalves/laravel-us-privacy-notices",
     "status": "ported",
     "capabilities": [
         "security-audits"

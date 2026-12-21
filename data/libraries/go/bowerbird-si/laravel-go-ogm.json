@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-ogm",
     "name": "github.com/bowerbird-si/laravel-go-ogm",
     "description": "Go port of ruudvdd/ogm: generate, validate and format Belgian structured payment references (OGM/VCS) for Go and Laravel for Go.",
+    "original": "ruudvdd/ogm",
     "status": "ported",
     "capabilities": [
         "validation",

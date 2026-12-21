@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik",
     "name": "laravel-rust-scanner-guard-traefik",
     "description": "Traefik integration for laravel-rust-scanner-guard: banned IPs as a denyip middleware, through the file or the HTTP provider.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-traefik",
     "status": "ported",
     "capabilities": [
         "bot-protection"

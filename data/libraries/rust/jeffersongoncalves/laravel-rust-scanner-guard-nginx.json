@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-nginx",
     "name": "laravel-rust-scanner-guard-nginx",
     "description": "Nginx denylist sink for laravel-rust-scanner-guard: banned IPs as nginx deny lines, reloaded on change.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-nginx",
     "status": "ported",
     "capabilities": [
         "bot-protection"

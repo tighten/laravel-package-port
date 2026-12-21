@@ -4,6 +4,7 @@
     "url": "https://github.com/reynotech/laravel-approvals-rust",
     "name": "laravel-approvals",
     "description": "Rust port of reynotech/laravel-approvals for Laravel for Rust: approval workflows for model changes.",
+    "original": "reynotech/laravel-approvals",
     "status": "ported",
     "capabilities": [
         "model-history"

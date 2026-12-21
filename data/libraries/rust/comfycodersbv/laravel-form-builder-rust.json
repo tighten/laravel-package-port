@@ -4,6 +4,7 @@
     "url": "https://github.com/comfycodersbv/laravel-form-builder-rust",
     "name": "tranquil-tools-form-builder",
     "description": "Forms for Laravel for Rust, rendered by the tranquil-tools Vue form builder.",
+    "original": "tranquil-tools/laravel-form-builder",
     "status": "ported",
     "capabilities": [
         "ui-components",

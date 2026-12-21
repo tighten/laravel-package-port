@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/purchases-for-rust-laravel",
     "name": "purchases-for-rust-laravel",
     "description": "In-app purchases and subscriptions for Laravel for Rust with verified Apple, Google and Stripe notifications, an audited recording pipeline and Stripe billing.",
+    "original": "roundly-consulting/purchases-for-laravel",
     "status": "ported",
     "capabilities": [
         "payments",

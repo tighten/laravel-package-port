@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-secure-headers",
     "name": "github.com/bowerbird-si/laravel-go-secure-headers",
     "description": "HTTP security headers, CSP, HSTS and Permissions-Policy middleware for Laravel for Go (port of bepsvpt/secure-headers).",
+    "original": "bepsvpt/secure-headers",
     "status": "in-progress",
     "capabilities": [
         "xss-protection"

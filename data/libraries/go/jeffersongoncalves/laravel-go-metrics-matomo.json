@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-metrics-matomo",
     "name": "github.com/jeffersongoncalves/laravel-go-metrics-matomo",
     "description": "Matomo Reporting API client for Laravel for Go, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-matomo",
     "status": "ported",
     "capabilities": [
         "web-analytics",

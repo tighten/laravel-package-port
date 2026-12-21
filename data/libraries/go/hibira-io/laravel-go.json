@@ -4,6 +4,7 @@
     "url": "https://github.com/hibira-io/laravel-go",
     "name": "github.com/hibira-io/laravel-go",
     "description": "Chat stored in the application's own database, with Hibira carrying only realtime hints over the reverb broadcast connection.",
+    "original": "hibira-io/laravel",
     "status": "in-progress",
     "capabilities": [
         "websockets"

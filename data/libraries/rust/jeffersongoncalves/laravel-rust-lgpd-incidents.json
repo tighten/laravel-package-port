@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents",
     "name": "laravel-rust-lgpd-incidents",
     "description": "LGPD security incidents (art. 48, Res. CD/ANPD 15/2024) for Laravel for Rust: risk assessment, ANPD and data subject notices within 3 business days, partial notice complements, overdue checks.",
+    "original": "jeffersongoncalves/laravel-lgpd-incidents",
     "status": "ported",
     "capabilities": [
         "security-audits"

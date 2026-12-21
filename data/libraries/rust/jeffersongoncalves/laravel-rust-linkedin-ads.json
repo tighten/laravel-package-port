@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads",
     "name": "laravel-rust-linkedin-ads",
     "description": "LinkedIn Marketing API client for Laravel for Rust: ad accounts, campaigns, analytics, creatives and audience counts.",
+    "original": "jeffersongoncalves/laravel-linkedin-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/cuttly-laravel-go",
     "name": "github.com/toneflix/cuttly-laravel-go",
     "description": "A Laravel GO API wrapper for Cutt.ly API.",
+    "original": "toneflix-code/cuttly-laravel",
     "status": "ported",
     "capabilities": [
         "redirects",

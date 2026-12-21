@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log",
     "name": "laravel-rust-quebec-audit-log",
     "description": "Quebec Law 25 audit trail for Laravel for Rust: who viewed, changed, deleted or anonymized personal information, column names only, append-only and hash-chained.",
+    "original": "jeffersongoncalves/laravel-quebec-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

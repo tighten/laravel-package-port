@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-governance",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-governance",
     "description": "Quebec Law 25 governance for Laravel for Go: person in charge, processing activities, gaps, privacy policy.",
+    "original": "jeffersongoncalves/laravel-quebec-governance",
     "status": "ported",
     "capabilities": [
         "security-audits"

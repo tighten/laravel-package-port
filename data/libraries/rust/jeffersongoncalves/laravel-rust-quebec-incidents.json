@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents",
     "name": "laravel-rust-quebec-incidents",
     "description": "Quebec Law 25 confidentiality incidents for Laravel for Rust: register, risk of serious injury, CAI and persons notices, public notice or deferral, overdue checks, 5-year keeping.",
+    "original": "jeffersongoncalves/laravel-quebec-incidents",
     "status": "ported",
     "capabilities": [
         "security-audits"

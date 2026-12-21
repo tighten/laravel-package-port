@@ -4,6 +4,7 @@
     "url": "https://github.com/Appforge-Solution/laravel-rust-kh-payment",
     "name": "laravel-kh-payment",
     "description": "K&H Payment Gateway client with RSA-SHA256 signed requests, verified responses and a Laravel for Rust provider.",
+    "original": "appforge-solution/laravel-kh-payment",
     "status": "ported",
     "capabilities": [
         "payments"

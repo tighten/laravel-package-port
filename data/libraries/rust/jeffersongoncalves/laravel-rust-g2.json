@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-g2",
     "name": "laravel-rust-g2",
     "description": "G2 Data API client for Laravel for Rust: reviews, products, reports, competitors, categories and tracking.",
+    "original": "jeffersongoncalves/laravel-g2",
     "status": "ported",
     "capabilities": [
         "api-clients"

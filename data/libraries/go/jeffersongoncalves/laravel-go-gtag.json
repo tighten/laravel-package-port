@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gtag",
     "name": "github.com/jeffersongoncalves/laravel-go-gtag",
     "description": "Google tag (gtag.js) for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-gtag",
     "status": "ported",
     "capabilities": [
         "web-analytics"

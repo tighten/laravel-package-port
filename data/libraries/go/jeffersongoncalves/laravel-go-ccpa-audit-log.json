@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-audit-log",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-audit-log",
     "description": "CCPA audit trail for Laravel for Go: who viewed, changed or deleted personal information, hash-chained and verifiable.",
+    "original": "jeffersongoncalves/laravel-ccpa-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

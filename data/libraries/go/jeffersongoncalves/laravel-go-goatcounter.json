@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-goatcounter",
     "name": "github.com/jeffersongoncalves/laravel-go-goatcounter",
     "description": "GoatCounter script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-goatcounter",
     "status": "ported",
     "capabilities": [
         "web-analytics"

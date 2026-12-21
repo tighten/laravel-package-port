@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-page-visits",
     "name": "github.com/jeffersongoncalves/laravel-go-page-visits",
     "description": "Privacy-aware page-view tracking for Laravel for Go: background storage, bot and datacenter flags, daily aggregation and pruning.",
+    "original": "jeffersongoncalves/laravel-page-visits",
     "status": "ported",
     "capabilities": [
         "web-analytics"

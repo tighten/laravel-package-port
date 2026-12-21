@@ -4,6 +4,7 @@
     "url": "https://github.com/ozkanozcan/laravel-turkiye-rust",
     "name": "laravel-turkiye",
     "description": "Turkish provinces, districts, neighbourhoods and postal codes (il, ilçe, mahalle, posta kodu) for Laravel for Rust.",
+    "original": "ozkanozcan/laravel-turkiye",
     "status": "ported",
     "capabilities": [
         "geolocation",

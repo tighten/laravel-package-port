@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-mail-mime",
     "name": "laravel-rust-mail-mime",
     "description": "Streaming MIME email parsing and message editing for Laravel for Rust (port of zbateson/mail-mime-parser).",
+    "original": "zbateson/mail-mime-parser",
     "status": "ported",
     "capabilities": [
         "email"

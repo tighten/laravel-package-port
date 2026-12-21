@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/comments-for-rust-laravel",
     "name": "comments-for-rust-laravel",
     "description": "Threaded, moderated comments for Laravel for Rust models: replies, mentions, locks, edit history, likes, reports and attachments.",
+    "original": "roundly-consulting/comments-for-laravel",
     "status": "ported",
     "capabilities": [
         "trees-and-hierarchies"

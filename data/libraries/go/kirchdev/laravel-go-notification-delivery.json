@@ -4,6 +4,7 @@
     "url": "https://github.com/kirchdev/laravel-go-notification-delivery",
     "name": "github.com/kirchDev/laravel-go-notification-delivery",
     "description": "Notification delivery for Laravel for Go: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before any channel runs.",
+    "original": "kirchdev/laravel-notification-delivery",
     "status": "ported",
     "capabilities": [
         "push-notifications",

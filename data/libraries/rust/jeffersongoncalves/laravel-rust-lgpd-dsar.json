@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar",
     "name": "laravel-rust-lgpd-dsar",
     "description": "LGPD data subject requests (art. 18) for Laravel for Rust: open, verify, fulfil access/portability exports and erasure, 15-day deadline, overdue checks.",
+    "original": "jeffersongoncalves/laravel-lgpd-dsar",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors",
     "name": "laravel-rust-gdpr-vendors",
     "description": "GDPR vendor register for Laravel for Rust: processors and Art. 28 contracts, transfers outside the EEA, periodic reviews and offboarding.",
+    "original": "jeffersongoncalves/laravel-gdpr-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

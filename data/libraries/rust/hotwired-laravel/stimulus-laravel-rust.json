@@ -4,6 +4,7 @@
     "url": "https://github.com/hotwired-laravel/stimulus-laravel-rust",
     "name": "stimulus-laravel",
     "description": "Use Stimulus in your Laravel app.",
+    "original": "hotwired-laravel/stimulus-laravel",
     "status": "ported",
     "capabilities": [
         "javascript-integration"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-wistia",
     "name": "laravel-rust-wistia",
     "description": "Wistia Data API v1 client for Laravel for Rust: account, projects, medias, stats, visitors, events and captions.",
+    "original": "jeffersongoncalves/laravel-wistia",
     "status": "ported",
     "capabilities": [
         "api-clients",

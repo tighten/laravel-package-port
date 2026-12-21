@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-auto-translate",
     "name": "github.com/jeffersongoncalves/laravel-go-auto-translate",
     "description": "Free machine translation for Laravel for Go via MyMemory: protected terms, chunking, caching and quota handling.",
+    "original": "jeffersongoncalves/laravel-auto-translate",
     "status": "ported",
     "capabilities": [
         "translations",

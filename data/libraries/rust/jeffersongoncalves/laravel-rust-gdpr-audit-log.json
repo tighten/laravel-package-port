@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log",
     "name": "laravel-rust-gdpr-audit-log",
     "description": "GDPR audit trail for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained.",
+    "original": "jeffersongoncalves/laravel-gdpr-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

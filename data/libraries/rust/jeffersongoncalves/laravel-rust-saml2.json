@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-saml2",
     "name": "laravel-rust-saml2",
     "description": "Multi-tenant SAML 2.0 Service Provider for Laravel for Rust: login, ACS, Single Logout and metadata on samael.",
+    "original": "jeffersongoncalves/laravel-saml2",
     "status": "ported",
     "capabilities": [
         "authentication"

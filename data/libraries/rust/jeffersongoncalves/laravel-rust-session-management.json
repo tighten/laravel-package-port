@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-session-management",
     "name": "laravel-rust-session-management",
     "description": "Manage database sessions in Laravel for Rust: list a user's devices, revoke, sign out elsewhere, prune.",
+    "original": "jeffersongoncalves/laravel-session-management",
     "status": "ported",
     "capabilities": [
         "authentication"

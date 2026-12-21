@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-domain-parser",
     "name": "github.com/bowerbird-si/laravel-go-domain-parser",
     "description": "Public Suffix List and IANA root-zone domain parsing with IDNA support for Laravel for Go (port of jeremykendall/php-domain-parser).",
+    "original": "jeremykendall/php-domain-parser",
     "status": "ported",
     "capabilities": [
         "validation"

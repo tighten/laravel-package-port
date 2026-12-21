@@ -4,6 +4,7 @@
     "url": "https://github.com/edulazaro/laraindexnow-rust",
     "name": "laraindexnow",
     "description": "IndexNow for Laravel for Rust: tell Bing, Yandex, Seznam, Naver and Yep that a URL changed, the moment a model changes it, plus scheduled content and sitemaps on a timer.",
+    "original": "edulazaro/laraindexnow",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

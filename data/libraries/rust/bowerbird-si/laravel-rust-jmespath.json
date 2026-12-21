@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-jmespath",
     "name": "laravel-rust-jmespath",
     "description": "JMESPath query parser and evaluator for JSON documents for Laravel for Rust (port of mtdowling/jmespath.php).",
+    "original": "mtdowling/jmespath.php",
     "status": "in-progress",
     "capabilities": [
         "data-objects"

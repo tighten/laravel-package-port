@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/opening-hours-for-rust-laravel",
     "name": "opening-hours-for-rust-laravel",
     "description": "Opening hours, exceptions, DST-exact open/close queries and bookable slots for Laravel for Rust.",
+    "original": "roundly-consulting/opening-hours-for-laravel",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars"

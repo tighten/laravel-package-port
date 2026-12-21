@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-approvable-notifications-go",
     "name": "github.com/toneflix/laravel-approvable-notifications-go",
     "description": "Laravel for Go port of toneflix/laravel-approvable-notifications.",
+    "original": "toneflix/approvable-notifications",
     "status": "ported",
     "capabilities": [
         "model-history"

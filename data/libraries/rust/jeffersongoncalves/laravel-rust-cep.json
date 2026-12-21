@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-cep",
     "name": "laravel-rust-cep",
     "description": "Brazilian CEP lookup for Laravel for Rust: BrasilAPI, ViaCEP and AwesomeAPI fallback with caching.",
+    "original": "jeffersongoncalves/laravel-cep",
     "status": "ported",
     "capabilities": [
         "phone-numbers-and-addresses"

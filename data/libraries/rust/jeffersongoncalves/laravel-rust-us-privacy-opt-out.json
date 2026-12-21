@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out",
     "name": "laravel-rust-us-privacy-opt-out",
     "description": "US state privacy opt-outs for Laravel for Rust: ledger for sale, targeted advertising, profiling and sensitive data consent, Global Privacy Control per state law.",
+    "original": "jeffersongoncalves/laravel-us-privacy-opt-out",
     "status": "ported",
     "capabilities": [
         "web-analytics"

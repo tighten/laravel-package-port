@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache",
     "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-apache",
     "description": "Apache denylist sink for Laravel for Go Scanner Guard: writes banned IPs as Require not ip lines and reloads Apache.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-apache",
     "status": "ported",
     "capabilities": [
         "bot-protection"

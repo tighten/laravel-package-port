@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd",
     "name": "laravel-rust-lgpd",
     "description": "LGPD core for Laravel for Rust: data categories, legal bases (art. 7 and 11) and personal data declarations on the privacy engine.",
+    "original": "jeffersongoncalves/laravel-lgpd",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible",
     "name": "jeffersongoncalves-laravel-rust-metrics-plausible",
     "description": "Plausible Stats API v2 client for Laravel for Rust, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-plausible",
     "status": "ported",
     "capabilities": [
         "web-analytics",

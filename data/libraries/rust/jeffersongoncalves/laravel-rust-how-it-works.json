@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-how-it-works",
     "name": "jeffersongoncalves-laravel-rust-how-it-works",
     "description": "\"How it works\" steps for Laravel for Rust: an icon plus a translatable title and description stored as locale JSON maps, active and ordered scopes and locale fallback.",
+    "original": "jeffersongoncalves/laravel-how-it-works",
     "status": "ported",
     "capabilities": [
         "translatable-models"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy",
     "name": "laravel-rust-us-privacy",
     "description": "US state privacy laws core for Laravel for Rust: sensitive data and opt-out flags on the privacy engine, 18 state laws, strictest combination, visitor state.",
+    "original": "jeffersongoncalves/laravel-us-privacy",
     "status": "ported",
     "capabilities": [
         "security-audits"

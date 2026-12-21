@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/translatable-for-rust-laravel",
     "name": "translatable-for-rust-laravel",
     "description": "Translatable model attributes for Laravel for Rust stored as locale-map JSON columns, with a fallback chain, translation status and per-locale queries.",
+    "original": "roundly-consulting/translatable-for-laravel",
     "status": "ported",
     "capabilities": [
         "translatable-models"

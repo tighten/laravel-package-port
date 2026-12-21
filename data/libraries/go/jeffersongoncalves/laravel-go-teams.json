@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-teams",
     "name": "github.com/jeffersongoncalves/laravel-go-teams",
     "description": "Teams for Laravel for Go: personal teams, memberships, email invitations and a current team per user, stored in the package's own tables.",
+    "original": "jeffersongoncalves/laravel-teams",
     "status": "ported",
     "capabilities": [
         "multi-tenancy",

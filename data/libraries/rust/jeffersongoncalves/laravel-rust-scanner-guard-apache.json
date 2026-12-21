@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache",
     "name": "laravel-rust-scanner-guard-apache",
     "description": "Apache denylist sink for laravel-rust-scanner-guard: banned IPs as Require not ip lines, reloaded on change.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-apache",
     "status": "ported",
     "capabilities": [
         "bot-protection"

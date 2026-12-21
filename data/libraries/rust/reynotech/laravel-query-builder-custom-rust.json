@@ -4,6 +4,7 @@
     "url": "https://github.com/reynotech/laravel-query-builder-custom-rust",
     "name": "reynotech-laravel-query-builder-custom",
     "description": "Rust port of reynotech/laravel-query-builder-custom: advanced filters, boolean expressions and select helpers on spatie-laravel-query-builder.",
+    "original": "reynotech/laravel-query-builder-custom",
     "status": "ported",
     "capabilities": [
         "filtering-and-sorting"

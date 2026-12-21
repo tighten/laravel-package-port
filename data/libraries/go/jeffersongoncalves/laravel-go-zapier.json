@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-zapier",
     "name": "github.com/jeffersongoncalves/laravel-go-zapier",
     "description": "Zapier client for Laravel for Go: send data to named Catch Hooks and manage zaps, tasks and profile.",
+    "original": "jeffersongoncalves/laravel-zapier",
     "status": "ported",
     "capabilities": [
         "api-clients",

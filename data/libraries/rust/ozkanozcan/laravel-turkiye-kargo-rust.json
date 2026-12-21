@@ -4,6 +4,7 @@
     "url": "https://github.com/ozkanozcan/laravel-turkiye-kargo-rust",
     "name": "laravel-turkiye-kargo",
     "description": "Turkish carrier registry, tracking links, tracking number detection, a unified shipment status model and a carrier driver framework for Laravel for Rust.",
+    "original": "ozkanozcan/laravel-turkiye-kargo",
     "status": "ported",
     "capabilities": [
         "api-clients"

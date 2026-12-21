@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik",
     "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik",
     "description": "Traefik integration for Laravel for Go Scanner Guard: the denylist as a denyip middleware, via the file or HTTP provider.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-traefik",
     "status": "ported",
     "capabilities": [
         "bot-protection"

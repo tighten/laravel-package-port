@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/tickets-for-rust-laravel",
     "name": "tickets-for-rust-laravel",
     "description": "Helpdesk tickets for Laravel for Rust: references, a status lifecycle, custom fields, assignment, due dates, conversations, attachments, guests and a JSON API.",
+    "original": "roundly-consulting/tickets-for-laravel",
     "status": "ported",
     "capabilities": [
         "support-tickets"

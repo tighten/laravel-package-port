@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors",
     "name": "laravel-rust-us-privacy-vendors",
     "description": "Vendor register under the US state privacy laws for Laravel for Rust: processors and third parties, controller-processor contract checklist, risk-based reviews and offboarding.",
+    "original": "jeffersongoncalves/laravel-us-privacy-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

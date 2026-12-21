@@ -4,6 +4,7 @@
     "url": "https://github.com/hypersender/hypersender-laravel-rust",
     "name": "hypersender-laravel-rust",
     "description": "Official Laravel for Rust package for the Hypersender WhatsApp API, SMS API, and OTP API.",
+    "original": "hypersender/hypersender-laravel",
     "status": "ported",
     "capabilities": [
         "chat-notifications",

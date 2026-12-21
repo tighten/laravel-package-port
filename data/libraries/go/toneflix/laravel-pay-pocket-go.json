@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-pay-pocket-go",
     "name": "github.com/toneflix/laravel-pay-pocket-go",
     "description": "Laravel for Go port of toneflix/laravel-pay-pocket.",
+    "original": "toneflix/laravel-pay-pocket",
     "status": "ported",
     "capabilities": [
         "payments",

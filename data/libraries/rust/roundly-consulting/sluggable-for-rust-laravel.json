@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/sluggable-for-rust-laravel",
     "name": "sluggable-for-rust-laravel",
     "description": "URL slugs for any Laravel for Rust model with locale maps, uniqueness and collision handling, history redirects, route binding and validation.",
+    "original": "roundly-consulting/sluggable-for-laravel",
     "status": "ported",
     "capabilities": [
         "slugs",

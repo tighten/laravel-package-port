@@ -4,6 +4,7 @@
     "url": "https://github.com/depfloy/queue-go",
     "name": "github.com/depfloy/queue-go",
     "description": "Laravel for Go queue depth and job outcomes for the Depfloy queue manager.",
+    "original": "depfloy/queue",
     "status": "ported",
     "capabilities": [
         "message-queues",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-umami",
     "name": "github.com/jeffersongoncalves/laravel-go-umami",
     "description": "Umami Analytics script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-umami",
     "status": "ported",
     "capabilities": [
         "web-analytics"

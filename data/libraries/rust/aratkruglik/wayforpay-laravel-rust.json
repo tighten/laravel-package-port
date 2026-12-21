@@ -4,6 +4,7 @@
     "url": "https://github.com/aratkruglik/wayforpay-laravel-rust",
     "name": "wayforpay-laravel",
     "description": "WayForPay payment gateway integration for Laravel for Rust.",
+    "original": "aratkruglik/wayforpay-laravel",
     "status": "ported",
     "capabilities": [
         "payments"

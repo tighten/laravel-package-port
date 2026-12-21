@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/coupons-for-rust-laravel",
     "name": "coupons-for-rust-laravel",
     "description": "Discount coupons for Laravel for Rust: fixed, percentage and free-shipping codes with redemption limits, per-redeemer caps and minimum spends.",
+    "original": "roundly-consulting/coupons-for-laravel",
     "status": "ported",
     "capabilities": [
         "money-and-currency",

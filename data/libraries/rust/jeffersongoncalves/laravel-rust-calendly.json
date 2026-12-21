@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-calendly",
     "name": "laravel-rust-calendly",
     "description": "Calendly API v2 client for Laravel for Rust: event types, scheduled events and invitees, cancellations, availability, busy times, webhooks and organization members.",
+    "original": "jeffersongoncalves/laravel-calendly",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

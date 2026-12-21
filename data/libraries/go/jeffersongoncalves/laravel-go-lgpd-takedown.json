@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-takedown",
     "description": "Notice and takedown for children and adolescents (ECA Digital) for Laravel for Go: identified notices, grave content removed at once, evidence retention, appeals and authority reports.",
+    "original": "jeffersongoncalves/laravel-lgpd-takedown",
     "status": "ported",
     "capabilities": [
         "user-administration"

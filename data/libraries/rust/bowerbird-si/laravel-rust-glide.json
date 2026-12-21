@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-glide",
     "name": "laravel-rust-glide",
     "description": "On-the-fly HTTP image manipulation server with signed URLs and caching for Laravel for Rust (port of league/glide).",
+    "original": "league/glide",
     "status": "ported",
     "capabilities": [
         "image-processing"

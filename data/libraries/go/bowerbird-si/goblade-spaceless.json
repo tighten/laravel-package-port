@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/goblade-spaceless",
     "name": "github.com/bowerbird-si/goblade-spaceless",
     "description": "Go port of hedronium/spaceless-blade: remove whitespace between HTML tags with the @spaceless directive for goblade.",
+    "original": "hedronium/spaceless-blade",
     "status": "in-progress",
     "capabilities": [
         "templating"

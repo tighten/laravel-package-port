@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-instantly",
     "name": "laravel-rust-instantly",
     "description": "Instantly.ai API v1 client for Laravel for Rust: campaigns, leads, sending accounts and warmup, campaign analytics and the blocklist.",
+    "original": "jeffersongoncalves/laravel-instantly",
     "status": "ported",
     "capabilities": [
         "email",

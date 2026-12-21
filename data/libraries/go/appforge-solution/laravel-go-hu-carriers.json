@@ -4,6 +4,7 @@
     "url": "https://github.com/Appforge-Solution/laravel-go-hu-carriers",
     "name": "github.com/Appforge-Solution/laravel-go-hu-carriers",
     "description": "One shipping API for the Hungarian parcel carriers GLS, MPL, Foxpost and Packeta, with a Laravel for Go provider.",
+    "original": "appforge-solution/laravel-hu-carriers",
     "status": "ported",
     "capabilities": [
         "api-clients"

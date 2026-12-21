@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy",
     "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy",
     "description": "Caddy (and FrankenPHP) denylist sink for Laravel for Go Scanner Guard: writes banned IPs as a client_ip matcher and reloads Caddy.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-caddy",
     "status": "ported",
     "capabilities": [
         "bot-protection"

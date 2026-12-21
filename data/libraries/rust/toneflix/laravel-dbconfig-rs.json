@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-dbconfig-rs",
     "name": "laravel-dbconfig",
     "description": "Laravel for Rust port of toneflix/laravel-dbconfig.",
+    "original": "toneflix/laravel-dbconfig",
     "status": "ported",
     "capabilities": [
         "app-settings"

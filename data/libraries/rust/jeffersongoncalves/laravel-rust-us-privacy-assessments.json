@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments",
     "name": "laravel-rust-us-privacy-assessments",
     "description": "Data protection assessments under the US state privacy laws for Laravel for Rust: scored risks, residual risk, approval, periodic review and candidates.",
+    "original": "jeffersongoncalves/laravel-us-privacy-assessments",
     "status": "ported",
     "capabilities": [
         "security-audits"

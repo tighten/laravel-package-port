@@ -4,6 +4,7 @@
     "url": "https://github.com/kirchdev/laravel-go-device-sessions",
     "name": "github.com/kirchDev/laravel-go-device-sessions",
     "description": "Device-bound login sessions for Laravel for Go: per-device remember-me tokens, a \"where am I signed in\" device list, and revoke/rename.",
+    "original": "kirchdev/laravel-device-sessions",
     "status": "ported",
     "capabilities": [
         "authentication"

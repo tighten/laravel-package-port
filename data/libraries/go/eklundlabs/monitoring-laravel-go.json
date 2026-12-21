@@ -4,6 +4,7 @@
     "url": "https://github.com/eklundlabs/monitoring-laravel-go",
     "name": "github.com/eklundlabs/monitoring-laravel-go",
     "description": "Sends a Laravel for Go app's requests, jobs, commands, queries, logs and errors to Eklund Labs Monitoring through the framework's traces.",
+    "original": "eklundlabs/monitoring-laravel",
     "status": "ported",
     "capabilities": [
         "application-monitoring"

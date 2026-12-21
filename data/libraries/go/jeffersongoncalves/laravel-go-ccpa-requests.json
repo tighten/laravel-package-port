@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-requests",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-requests",
     "description": "CCPA/CPRA consumer requests for Laravel for Go: know, delete, correct, 45-day deadline, extension, overdue list.",
+    "original": "jeffersongoncalves/laravel-ccpa-requests",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

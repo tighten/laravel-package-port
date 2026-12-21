@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-google-search-console",
     "name": "github.com/jeffersongoncalves/laravel-go-google-search-console",
     "description": "Google Search Console API client for Laravel for Go: search analytics, URL inspection and sitemaps.",
+    "original": "jeffersongoncalves/laravel-google-search-console",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

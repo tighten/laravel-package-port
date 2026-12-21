@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-oidc",
     "name": "jeffersongoncalves-laravel-rust-oidc",
     "description": "OpenID Connect sign-in for Laravel for Rust: provider discovery on the framework's social login, linked identities, and redirect, callback and logout handlers.",
+    "original": "jeffersongoncalves/laravel-oidc",
     "status": "in-progress",
     "capabilities": [
         "social-login",

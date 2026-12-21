@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/alerts-for-rust-laravel",
     "name": "alerts-for-rust-laravel",
     "description": "Health checks and alerts for Laravel for Rust, with flap gates, escalation, silences and a health endpoint.",
+    "original": "roundly-consulting/alerts-for-laravel",
     "status": "ported",
     "capabilities": [
         "health-checks",

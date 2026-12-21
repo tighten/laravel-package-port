@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent",
     "name": "laravel-rust-lgpd-consent",
     "description": "LGPD consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login.",
+    "original": "jeffersongoncalves/laravel-lgpd-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

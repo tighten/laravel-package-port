@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-user",
     "name": "laravel-rust-user",
     "description": "Ready-made User model for Laravel for Rust: users table, session login, active-only provider and cached count.",
+    "original": "jeffersongoncalves/laravel-user",
     "status": "ported",
     "capabilities": [
         "authentication"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr",
     "description": "GDPR core for Laravel for Go: data categories and lawful bases (Art. 6) on each column, on the laravel-go-privacy engine.",
+    "original": "jeffersongoncalves/laravel-gdpr",
     "status": "ported",
     "capabilities": [
         "security-audits"

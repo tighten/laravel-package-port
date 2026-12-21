@@ -4,6 +4,7 @@
     "url": "https://github.com/momotombodevs/laravel-go/tree/main/pdfmerger",
     "name": "github.com/momotombodevs/laravel-go/pdfmerger",
     "description": "Merge whole PDFs or selected pages from paths, bytes or storage disks in Laravel for Go, a port of webklex/laravel-pdfmerger.",
+    "original": "webklex/laravel-pdfmerger",
     "status": "ported",
     "capabilities": [
         "pdf-generation"

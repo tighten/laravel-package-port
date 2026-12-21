@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-yaml",
     "name": "github.com/bowerbird-si/laravel-go-yaml",
     "description": "Go port of symfony/yaml: YAML parser, dumper and linter, with a Laravel for Go adapter for the lint:yaml command.",
+    "original": "symfony/yaml",
     "status": "in-progress",
     "capabilities": [
         "validation"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-minors",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-minors",
     "description": "CCPA/CPRA minors for Laravel for Go: expiring age checks, no sale or sharing under 16 without opt-in, parent under 13.",
+    "original": "jeffersongoncalves/laravel-ccpa-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

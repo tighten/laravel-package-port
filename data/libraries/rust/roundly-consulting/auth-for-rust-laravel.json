@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/auth-for-rust-laravel",
     "name": "auth-for-rust-laravel",
     "description": "Authentication for Laravel for Rust: password, magic-link, email-OTP and passkey login, two-factor challenges, JWT sessions with rotating refresh tokens, invitations and email verification.",
+    "original": "roundly-consulting/auth-for-laravel",
     "status": "ported",
     "capabilities": [
         "authentication",

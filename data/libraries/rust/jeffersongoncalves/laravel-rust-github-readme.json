@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-github-readme",
     "name": "laravel-rust-github-readme",
     "description": "Render GitHub repository READMEs to HTML in Laravel for Rust: ETag revalidation, negative cache, relative asset and link rewriting.",
+    "original": "jeffersongoncalves/laravel-github-readme",
     "status": "ported",
     "capabilities": [
         "templating",

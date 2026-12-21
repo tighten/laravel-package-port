@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-expression-language",
     "name": "laravel-rust-expression-language",
     "description": "Parse, lint and evaluate expressions with custom functions for Laravel for Rust (port of symfony/expression-language).",
+    "original": "symfony/expression-language",
     "status": "in-progress",
     "capabilities": [
         "validation"

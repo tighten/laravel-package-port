@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-ical",
     "name": "laravel-rust-ical",
     "description": "RFC 5545 iCalendar generation with response and mail attachment helpers for Laravel for Rust (port of eluceo/ical).",
+    "original": "eluceo/ical",
     "status": "in-progress",
     "capabilities": [
         "dates-and-calendars"

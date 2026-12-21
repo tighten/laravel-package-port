@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-dsar",
     "description": "GDPR data subject requests (Arts. 15-22) for Laravel for Go: export, erasure, 1-month deadline and extension.",
+    "original": "jeffersongoncalves/laravel-gdpr-dsar",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

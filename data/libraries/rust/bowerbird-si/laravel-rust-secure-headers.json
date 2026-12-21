@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-secure-headers",
     "name": "laravel-rust-secure-headers",
     "description": "HTTP security headers, CSP, HSTS and Permissions-Policy middleware for Laravel for Rust (port of bepsvpt/secure-headers).",
+    "original": "bepsvpt/secure-headers",
     "status": "in-progress",
     "capabilities": [
         "xss-protection"

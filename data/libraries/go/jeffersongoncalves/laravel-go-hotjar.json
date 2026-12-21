@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-hotjar",
     "name": "github.com/jeffersongoncalves/laravel-go-hotjar",
     "description": "Hotjar tracking script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-hotjar",
     "status": "ported",
     "capabilities": [
         "web-analytics"

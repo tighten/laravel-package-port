@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-activecampaign",
     "name": "laravel-rust-activecampaign",
     "description": "ActiveCampaign API v3 client for Laravel for Rust: contacts, lists, tags, deals, pipelines, campaigns, automations, webhooks and users.",
+    "original": "jeffersongoncalves/laravel-activecampaign",
     "status": "ported",
     "capabilities": [
         "newsletters",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-cnpj",
     "name": "github.com/jeffersongoncalves/laravel-go-cnpj",
     "description": "Brazilian CNPJ for Laravel for Go: numeric and 2026 alphanumeric validation, formatting and Minha Receita company lookup with a cache.",
+    "original": "jeffersongoncalves/laravel-cnpj",
     "status": "ported",
     "capabilities": [
         "validation"

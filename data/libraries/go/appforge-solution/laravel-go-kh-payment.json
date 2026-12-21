@@ -4,6 +4,7 @@
     "url": "https://github.com/Appforge-Solution/laravel-go-kh-payment",
     "name": "github.com/Appforge-Solution/laravel-go-kh-payment",
     "description": "K&H Payment Gateway client with RSA-SHA256 signed requests, verified responses and a Laravel for Go provider.",
+    "original": "appforge-solution/laravel-kh-payment",
     "status": "ported",
     "capabilities": [
         "payments"

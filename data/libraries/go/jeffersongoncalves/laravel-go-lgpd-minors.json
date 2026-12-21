@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-minors",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-minors",
     "description": "Children and adolescents online (ECA Digital) for Laravel for Go: age bands from expiring assurances, guardian links, profiling only for verified adults, suspensions with appeal.",
+    "original": "jeffersongoncalves/laravel-lgpd-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

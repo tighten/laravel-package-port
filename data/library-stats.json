@@ -291,7 +291,8 @@
                 "diverged": 0,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-belgian-postcodes/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1686
         },
         "go:github.com/bowerbird-si/laravel-go-captcha": {
             "stars": 0,
@@ -410,7 +411,8 @@
                 "diverged": 23,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-countries/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 383765
         },
         "go:github.com/bowerbird-si/laravel-go-country-names": {
             "stars": 0,
@@ -434,7 +436,8 @@
                 "diverged": 6,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-country-names/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1195559
         },
         "go:github.com/bowerbird-si/laravel-go-credit-card": {
             "stars": 0,
@@ -673,7 +676,8 @@
                 "diverged": 6,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-locales/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1278755
         },
         "go:github.com/bowerbird-si/laravel-go-mail-css-inliner": {
             "stars": 0,
@@ -721,7 +725,8 @@
                 "diverged": 5,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-ogm/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1739
         },
         "go:github.com/bowerbird-si/laravel-go-page-speed": {
             "stars": 0,
@@ -840,7 +845,8 @@
                 "diverged": 7,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-go-rijksregisternummer/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 21608
         },
         "go:github.com/bowerbird-si/laravel-go-telegram": {
             "stars": 0,
@@ -947,7 +953,8 @@
                 "published_at": "2026-12-13T22:29:59Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.1"
+            "latest_tag": "v0.1.1",
+            "original_monthly_downloads": 16
         },
         "go:github.com/chengkangzai/laravel-waha-go": {
             "stars": 0,
@@ -1031,7 +1038,8 @@
             "created_at": "2026-12-06T14:12:48Z",
             "pushed_at": "2026-12-06T14:13:03Z",
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 62
         },
         "go:github.com/devfaysal/laravel-bangladesh-geocode-go": {
             "stars": 1,
@@ -1039,7 +1047,8 @@
             "created_at": "2026-12-03T01:47:39Z",
             "pushed_at": "2026-12-03T03:02:11Z",
             "framework_version": "v0.1.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 450
         },
         "go:github.com/devhammed/caddy-laravel": {
             "stars": 1,
@@ -1382,7 +1391,8 @@
             "archived": false,
             "created_at": "2026-12-07T18:48:50Z",
             "pushed_at": "2026-12-09T18:31:37Z",
-            "framework_version": "v0.3.0"
+            "framework_version": "v0.3.0",
+            "original_monthly_downloads": 124
         },
         "go:github.com/hosmelq/laravel-audit-logs-go": {
             "stars": 0,
@@ -1506,7 +1516,8 @@
                 "published_at": "2026-12-07T04:00:41Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-admin": {
             "stars": 1,
@@ -1518,7 +1529,8 @@
                 "published_at": "2026-12-07T12:00:57Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 4038
         },
         "go:github.com/jeffersongoncalves/laravel-go-adobe-analytics": {
             "stars": 1,
@@ -1530,7 +1542,8 @@
                 "published_at": "2026-12-07T04:08:17Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-ahrefs": {
             "stars": 1,
@@ -1542,7 +1555,8 @@
                 "published_at": "2026-12-07T04:17:09Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 18
         },
         "go:github.com/jeffersongoncalves/laravel-go-amplitude": {
             "stars": 1,
@@ -1554,7 +1568,8 @@
                 "published_at": "2026-12-09T02:43:12Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-apollo": {
             "stars": 1,
@@ -1566,7 +1581,8 @@
                 "published_at": "2026-12-07T04:14:10Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-autentique": {
             "stars": 1,
@@ -1578,7 +1594,8 @@
                 "published_at": "2026-12-11T23:36:29Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 21
         },
         "go:github.com/jeffersongoncalves/laravel-go-auto-translate": {
             "stars": 1,
@@ -1590,7 +1607,8 @@
                 "published_at": "2026-12-07T13:24:09Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 408
         },
         "go:github.com/jeffersongoncalves/laravel-go-ban": {
             "stars": 1,
@@ -1613,7 +1631,8 @@
                 "published_at": "2026-12-07T04:04:57Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-benefit": {
             "stars": 1,
@@ -1625,7 +1644,8 @@
                 "published_at": "2026-12-09T17:20:34Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 33
         },
         "go:github.com/jeffersongoncalves/laravel-go-brazil-holidays": {
             "stars": 1,
@@ -1660,7 +1680,8 @@
                 "published_at": "2026-12-07T04:24:03Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-calendly": {
             "stars": 1,
@@ -1672,7 +1693,8 @@
                 "published_at": "2026-12-07T04:27:45Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-carve": {
             "stars": 1,
@@ -1684,7 +1706,8 @@
                 "published_at": "2026-12-12T01:06:01Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa": {
             "stars": 1,
@@ -1696,7 +1719,8 @@
                 "published_at": "2026-12-07T15:32:43Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 428
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-audit-log": {
             "stars": 1,
@@ -1708,7 +1732,8 @@
                 "published_at": "2026-12-07T16:14:05Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 220
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-breaches": {
             "stars": 1,
@@ -1720,7 +1745,8 @@
                 "published_at": "2026-12-07T16:16:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 219
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-minors": {
             "stars": 1,
@@ -1732,7 +1758,8 @@
                 "published_at": "2026-12-07T16:22:21Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 219
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-notices": {
             "stars": 1,
@@ -1744,7 +1771,8 @@
                 "published_at": "2026-12-07T16:25:31Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 255
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-opt-out": {
             "stars": 1,
@@ -1756,7 +1784,8 @@
                 "published_at": "2026-12-07T16:04:48Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 221
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-requests": {
             "stars": 1,
@@ -1768,7 +1797,8 @@
                 "published_at": "2026-12-07T16:07:46Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 236
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-retention": {
             "stars": 1,
@@ -1780,7 +1810,8 @@
                 "published_at": "2026-12-07T16:10:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 222
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments": {
             "stars": 1,
@@ -1792,7 +1823,8 @@
                 "published_at": "2026-12-07T17:09:37Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 218
         },
         "go:github.com/jeffersongoncalves/laravel-go-ccpa-vendors": {
             "stars": 1,
@@ -1804,7 +1836,8 @@
                 "published_at": "2026-12-07T16:19:38Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 214
         },
         "go:github.com/jeffersongoncalves/laravel-go-centrifugo": {
             "stars": 1,
@@ -1816,7 +1849,8 @@
                 "published_at": "2026-12-07T01:46:56Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 503
         },
         "go:github.com/jeffersongoncalves/laravel-go-cep": {
             "stars": 1,
@@ -1828,7 +1862,8 @@
                 "published_at": "2026-12-07T02:32:17Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 542
         },
         "go:github.com/jeffersongoncalves/laravel-go-clarity": {
             "stars": 1,
@@ -1840,7 +1875,8 @@
                 "published_at": "2026-12-09T02:22:41Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-clearbit": {
             "stars": 1,
@@ -1852,7 +1888,8 @@
                 "published_at": "2026-12-07T04:30:41Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics": {
             "stars": 1,
@@ -1864,7 +1901,8 @@
                 "published_at": "2026-12-09T02:45:11Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-cms": {
             "stars": 1,
@@ -1876,7 +1914,8 @@
                 "published_at": "2026-12-09T17:37:31Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 38
         },
         "go:github.com/jeffersongoncalves/laravel-go-cnpj": {
             "stars": 1,
@@ -1888,7 +1927,8 @@
                 "published_at": "2026-12-07T02:35:33Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 20
         },
         "go:github.com/jeffersongoncalves/laravel-go-convertkit": {
             "stars": 1,
@@ -1900,7 +1940,8 @@
                 "published_at": "2026-12-07T04:33:41Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-cookie-consent": {
             "stars": 2,
@@ -1912,7 +1953,8 @@
                 "published_at": "2026-12-09T03:07:27Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 3899
         },
         "go:github.com/jeffersongoncalves/laravel-go-created-by": {
             "stars": 1,
@@ -1924,7 +1966,8 @@
                 "published_at": "2026-12-07T02:49:36Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 13
         },
         "go:github.com/jeffersongoncalves/laravel-go-crisp": {
             "stars": 2,
@@ -1936,7 +1979,8 @@
                 "published_at": "2026-12-09T03:03:31Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 22
         },
         "go:github.com/jeffersongoncalves/laravel-go-customer-io": {
             "stars": 1,
@@ -1948,7 +1992,8 @@
                 "published_at": "2026-12-04T18:46:04Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 1
         },
         "go:github.com/jeffersongoncalves/laravel-go-dataforseo": {
             "stars": 1,
@@ -1960,7 +2005,8 @@
                 "published_at": "2026-12-07T00:01:45Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-demio": {
             "stars": 1,
@@ -1972,7 +2018,8 @@
                 "published_at": "2026-12-07T04:37:11Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-discord-logger": {
             "stars": 1,
@@ -1996,7 +2043,8 @@
                 "published_at": "2026-12-07T04:40:10Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-fake-cartoons": {
             "stars": 1,
@@ -2008,7 +2056,8 @@
                 "published_at": "2026-12-07T02:53:46Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-faq": {
             "stars": 1,
@@ -2020,7 +2069,8 @@
                 "published_at": "2026-12-09T17:15:14Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 39
         },
         "go:github.com/jeffersongoncalves/laravel-go-fathom": {
             "stars": 1,
@@ -2032,7 +2082,8 @@
                 "published_at": "2026-12-09T02:24:37Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 23
         },
         "go:github.com/jeffersongoncalves/laravel-go-favicon": {
             "stars": 1,
@@ -2044,7 +2095,8 @@
                 "published_at": "2026-12-07T14:21:37Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 4094
         },
         "go:github.com/jeffersongoncalves/laravel-go-favicon-proxy": {
             "stars": 1,
@@ -2056,7 +2108,8 @@
                 "published_at": "2026-12-07T01:43:06Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 532
         },
         "go:github.com/jeffersongoncalves/laravel-go-g2": {
             "stars": 1,
@@ -2068,7 +2121,8 @@
                 "published_at": "2026-12-04T17:58:09Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-ga4": {
             "stars": 1,
@@ -2092,7 +2146,8 @@
                 "published_at": "2026-12-07T15:29:24Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 435
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-audit-log": {
             "stars": 1,
@@ -2104,7 +2159,8 @@
                 "published_at": "2026-12-07T15:50:24Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 241
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-breaches": {
             "stars": 1,
@@ -2116,7 +2172,8 @@
                 "published_at": "2026-12-07T15:53:22Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 239
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-children": {
             "stars": 1,
@@ -2128,7 +2185,8 @@
                 "published_at": "2026-12-07T15:59:13Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 237
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-consent": {
             "stars": 1,
@@ -2140,7 +2198,8 @@
                 "published_at": "2026-12-07T15:41:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 242
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-dpia": {
             "stars": 1,
@@ -2152,7 +2211,8 @@
                 "published_at": "2026-12-07T17:18:13Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.1"
+            "latest_tag": "v0.1.1",
+            "original_monthly_downloads": 243
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-dsar": {
             "stars": 1,
@@ -2164,7 +2224,8 @@
                 "published_at": "2026-12-07T15:44:45Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 258
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-records": {
             "stars": 1,
@@ -2176,7 +2237,8 @@
                 "published_at": "2026-12-07T16:02:06Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 269
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-retention": {
             "stars": 1,
@@ -2188,7 +2250,8 @@
                 "published_at": "2026-12-07T15:47:33Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 243
         },
         "go:github.com/jeffersongoncalves/laravel-go-gdpr-vendors": {
             "stars": 1,
@@ -2200,7 +2263,8 @@
                 "published_at": "2026-12-07T15:56:39Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 240
         },
         "go:github.com/jeffersongoncalves/laravel-go-github-client": {
             "stars": 1,
@@ -2212,7 +2276,8 @@
                 "published_at": "2026-12-07T01:55:21Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 533
         },
         "go:github.com/jeffersongoncalves/laravel-go-github-contributions": {
             "stars": 1,
@@ -2224,7 +2289,8 @@
                 "published_at": "2026-12-07T01:58:21Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 532
         },
         "go:github.com/jeffersongoncalves/laravel-go-github-readme": {
             "stars": 1,
@@ -2236,7 +2302,8 @@
                 "published_at": "2026-12-07T01:32:27Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 535
         },
         "go:github.com/jeffersongoncalves/laravel-go-github-stats": {
             "stars": 1,
@@ -2248,7 +2315,8 @@
                 "published_at": "2026-12-07T17:41:15Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-goatcounter": {
             "stars": 1,
@@ -2260,7 +2328,8 @@
                 "published_at": "2026-12-09T02:49:09Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-google-ads": {
             "stars": 1,
@@ -2272,7 +2341,8 @@
                 "published_at": "2026-12-07T03:10:29Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 1
         },
         "go:github.com/jeffersongoncalves/laravel-go-google-search-console": {
             "stars": 1,
@@ -2284,7 +2354,8 @@
                 "published_at": "2026-12-07T14:15:13Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 59
         },
         "go:github.com/jeffersongoncalves/laravel-go-gtag": {
             "stars": 1,
@@ -2296,7 +2367,8 @@
                 "published_at": "2026-12-09T02:31:00Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 611
         },
         "go:github.com/jeffersongoncalves/laravel-go-gtm": {
             "stars": 1,
@@ -2308,7 +2380,8 @@
                 "published_at": "2026-12-09T02:29:01Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 2956
         },
         "go:github.com/jeffersongoncalves/laravel-go-help-desk": {
             "stars": 2,
@@ -2332,7 +2405,8 @@
                 "published_at": "2026-12-09T02:27:05Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 26
         },
         "go:github.com/jeffersongoncalves/laravel-go-how-it-works": {
             "stars": 1,
@@ -2344,7 +2418,8 @@
                 "published_at": "2026-12-09T17:26:06Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 23
         },
         "go:github.com/jeffersongoncalves/laravel-go-html-sanitizer": {
             "stars": 1,
@@ -2368,7 +2443,8 @@
                 "published_at": "2026-12-07T15:26:17Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-hunter": {
             "stars": 1,
@@ -2380,7 +2456,8 @@
                 "published_at": "2026-12-07T14:28:49Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-image-cache": {
             "stars": 1,
@@ -2392,7 +2469,8 @@
                 "published_at": "2026-12-07T02:24:01Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 533
         },
         "go:github.com/jeffersongoncalves/laravel-go-instantly": {
             "stars": 1,
@@ -2404,7 +2482,8 @@
                 "published_at": "2026-12-07T14:32:12Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-intercom": {
             "stars": 1,
@@ -2416,7 +2495,8 @@
                 "published_at": "2026-12-07T14:35:01Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-ip-reputation": {
             "stars": 1,
@@ -2428,7 +2508,8 @@
                 "published_at": "2026-12-06T03:51:34Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 442
         },
         "go:github.com/jeffersongoncalves/laravel-go-keyable": {
             "stars": 1,
@@ -2452,7 +2533,8 @@
                 "published_at": "2026-12-07T14:37:49Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-klaviyo": {
             "stars": 1,
@@ -2464,7 +2546,8 @@
                 "published_at": "2026-12-07T14:40:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-knowledge-base": {
             "stars": 1,
@@ -2476,7 +2559,8 @@
                 "published_at": "2026-12-07T17:43:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 428
         },
         "go:github.com/jeffersongoncalves/laravel-go-lemlist": {
             "stars": 1,
@@ -2488,7 +2572,8 @@
                 "published_at": "2026-12-07T14:43:28Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd": {
             "stars": 1,
@@ -2500,7 +2585,8 @@
                 "published_at": "2026-12-07T12:30:21Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 442
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-audit-log": {
             "stars": 1,
@@ -2512,7 +2598,8 @@
                 "published_at": "2026-12-07T12:49:11Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-consent": {
             "stars": 1,
@@ -2524,7 +2611,8 @@
                 "published_at": "2026-12-07T12:35:06Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-dsar": {
             "stars": 1,
@@ -2536,7 +2624,8 @@
                 "published_at": "2026-12-07T12:41:36Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 258
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-incidents": {
             "stars": 1,
@@ -2548,7 +2637,8 @@
                 "published_at": "2026-12-07T12:53:59Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 233
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-minors": {
             "stars": 1,
@@ -2560,7 +2650,8 @@
                 "published_at": "2026-12-07T13:13:01Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-records": {
             "stars": 1,
@@ -2572,7 +2663,8 @@
                 "published_at": "2026-12-07T12:59:10Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 264
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-retention": {
             "stars": 1,
@@ -2584,7 +2676,8 @@
                 "published_at": "2026-12-07T12:45:31Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 238
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-ripd": {
             "stars": 1,
@@ -2596,7 +2689,8 @@
                 "published_at": "2026-12-07T13:08:18Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 238
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-takedown": {
             "stars": 1,
@@ -2608,7 +2702,8 @@
                 "published_at": "2026-12-07T13:18:28Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 232
         },
         "go:github.com/jeffersongoncalves/laravel-go-lgpd-vendors": {
             "stars": 1,
@@ -2620,7 +2715,8 @@
                 "published_at": "2026-12-07T13:03:16Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 232
         },
         "go:github.com/jeffersongoncalves/laravel-go-linkedin-ads": {
             "stars": 1,
@@ -2632,7 +2728,8 @@
                 "published_at": "2026-12-07T03:17:54Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-livestorm": {
             "stars": 1,
@@ -2644,7 +2741,8 @@
                 "published_at": "2026-12-07T14:45:55Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-locale-cookie": {
             "stars": 1,
@@ -2680,7 +2778,8 @@
                 "published_at": "2026-12-07T17:46:30Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 56
         },
         "go:github.com/jeffersongoncalves/laravel-go-mailchimp": {
             "stars": 1,
@@ -2715,7 +2814,8 @@
                 "published_at": "2026-12-07T02:10:58Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 406
         },
         "go:github.com/jeffersongoncalves/laravel-go-matomo": {
             "stars": 1,
@@ -2727,7 +2827,8 @@
                 "published_at": "2026-12-09T02:32:58Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 104
         },
         "go:github.com/jeffersongoncalves/laravel-go-mention-me": {
             "stars": 1,
@@ -2739,7 +2840,8 @@
                 "published_at": "2026-12-04T11:07:15Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-meta-ads": {
             "stars": 1,
@@ -2751,7 +2853,8 @@
                 "published_at": "2026-12-07T03:14:06Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-metrics-fathom": {
             "stars": 1,
@@ -2763,7 +2866,8 @@
                 "published_at": "2026-12-09T02:57:05Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 19
         },
         "go:github.com/jeffersongoncalves/laravel-go-metrics-ga4": {
             "stars": 1,
@@ -2775,7 +2879,8 @@
                 "published_at": "2026-12-09T02:55:08Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 100
         },
         "go:github.com/jeffersongoncalves/laravel-go-metrics-matomo": {
             "stars": 2,
@@ -2787,7 +2892,8 @@
                 "published_at": "2026-12-09T02:59:33Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-metrics-plausible": {
             "stars": 1,
@@ -2799,7 +2905,8 @@
                 "published_at": "2026-12-09T02:53:12Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 22
         },
         "go:github.com/jeffersongoncalves/laravel-go-metrics-posthog": {
             "stars": 2,
@@ -2811,7 +2918,8 @@
                 "published_at": "2026-12-09T03:01:30Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 22
         },
         "go:github.com/jeffersongoncalves/laravel-go-mixpanel": {
             "stars": 1,
@@ -2823,7 +2931,8 @@
                 "published_at": "2026-12-09T02:34:54Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 26
         },
         "go:github.com/jeffersongoncalves/laravel-go-mixpanel-api": {
             "stars": 1,
@@ -2835,7 +2944,8 @@
                 "published_at": "2026-12-07T03:27:03Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-newsletter": {
             "stars": 2,
@@ -2847,7 +2957,8 @@
                 "published_at": "2026-12-09T17:43:04Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 32
         },
         "go:github.com/jeffersongoncalves/laravel-go-npm-readme": {
             "stars": 1,
@@ -2859,7 +2970,8 @@
                 "published_at": "2026-12-07T01:35:25Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 532
         },
         "go:github.com/jeffersongoncalves/laravel-go-oidc": {
             "stars": 1,
@@ -2871,7 +2983,8 @@
                 "published_at": "2026-12-12T03:26:26Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 744
         },
         "go:github.com/jeffersongoncalves/laravel-go-one-time-operations": {
             "stars": 1,
@@ -2895,7 +3008,8 @@
                 "published_at": "2026-12-07T14:49:23Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-open-hours": {
             "stars": 1,
@@ -2907,7 +3021,8 @@
                 "published_at": "2026-12-12T03:08:13Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 79
         },
         "go:github.com/jeffersongoncalves/laravel-go-optimizely": {
             "stars": 1,
@@ -2919,7 +3034,8 @@
                 "published_at": "2026-12-07T14:51:50Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-paddle": {
             "stars": 1,
@@ -2955,7 +3071,8 @@
                 "published_at": "2026-12-07T02:29:28Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 992
         },
         "go:github.com/jeffersongoncalves/laravel-go-partnerstack": {
             "stars": 1,
@@ -2967,7 +3084,8 @@
                 "published_at": "2026-12-04T14:51:59Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-passkeys": {
             "stars": 1,
@@ -2991,7 +3109,8 @@
                 "published_at": "2026-12-09T02:51:10Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-pixel": {
             "stars": 1,
@@ -3003,7 +3122,8 @@
                 "published_at": "2026-12-09T02:36:49Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 267
         },
         "go:github.com/jeffersongoncalves/laravel-go-plausible": {
             "stars": 1,
@@ -3015,7 +3135,8 @@
                 "published_at": "2026-12-09T02:38:45Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 28
         },
         "go:github.com/jeffersongoncalves/laravel-go-posthog": {
             "stars": 1,
@@ -3027,7 +3148,8 @@
                 "published_at": "2026-12-07T03:30:21Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-postmark": {
             "stars": 1,
@@ -3039,7 +3161,8 @@
                 "published_at": "2026-12-07T03:33:52Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-privacy": {
             "stars": 1,
@@ -3051,7 +3174,8 @@
                 "published_at": "2026-12-07T02:44:32Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 2107
         },
         "go:github.com/jeffersongoncalves/laravel-go-pwa-favicon": {
             "stars": 1,
@@ -3087,7 +3211,8 @@
                 "published_at": "2026-12-07T15:35:30Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 441
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-audit-log": {
             "stars": 1,
@@ -3099,7 +3224,8 @@
                 "published_at": "2026-12-07T16:37:54Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 237
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-consent": {
             "stars": 1,
@@ -3111,7 +3237,8 @@
                 "published_at": "2026-12-07T16:28:53Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 238
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-governance": {
             "stars": 1,
@@ -3123,7 +3250,8 @@
                 "published_at": "2026-12-07T16:49:09Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 266
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-incidents": {
             "stars": 1,
@@ -3135,7 +3263,8 @@
                 "published_at": "2026-12-07T16:40:26Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 234
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-minors": {
             "stars": 1,
@@ -3147,7 +3276,8 @@
                 "published_at": "2026-12-07T16:46:11Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 234
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-pia": {
             "stars": 1,
@@ -3159,7 +3289,8 @@
                 "published_at": "2026-12-07T17:18:18Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.1"
+            "latest_tag": "v0.1.1",
+            "original_monthly_downloads": 237
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-requests": {
             "stars": 1,
@@ -3171,7 +3302,8 @@
                 "published_at": "2026-12-07T16:31:50Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 255
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-retention": {
             "stars": 1,
@@ -3183,7 +3315,8 @@
                 "published_at": "2026-12-07T16:34:45Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 237
         },
         "go:github.com/jeffersongoncalves/laravel-go-quebec-vendors": {
             "stars": 1,
@@ -3195,7 +3328,8 @@
                 "published_at": "2026-12-07T16:43:08Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 234
         },
         "go:github.com/jeffersongoncalves/laravel-go-queue-consumer": {
             "stars": 1,
@@ -3207,7 +3341,8 @@
                 "published_at": "2026-12-07T13:38:38Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 267
         },
         "go:github.com/jeffersongoncalves/laravel-go-queue-management": {
             "stars": 1,
@@ -3219,7 +3354,8 @@
                 "published_at": "2026-12-07T12:05:00Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 173
         },
         "go:github.com/jeffersongoncalves/laravel-go-queue-worker": {
             "stars": 1,
@@ -3231,7 +3367,8 @@
                 "published_at": "2026-12-07T13:44:00Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-report-url": {
             "stars": 1,
@@ -3243,7 +3380,8 @@
                 "published_at": "2026-12-07T01:27:41Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-resend": {
             "stars": 1,
@@ -3279,7 +3417,8 @@
                 "published_at": "2026-12-07T14:59:50Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-salesforce": {
             "stars": 1,
@@ -3315,7 +3454,8 @@
                 "published_at": "2026-12-07T01:22:18Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 617
         },
         "go:github.com/jeffersongoncalves/laravel-go-savvycal": {
             "stars": 1,
@@ -3327,7 +3467,8 @@
                 "published_at": "2026-12-07T03:37:02Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard": {
             "stars": 1,
@@ -3351,7 +3492,8 @@
                 "published_at": "2026-12-06T04:07:51Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 2
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf": {
             "stars": 1,
@@ -3363,7 +3505,8 @@
                 "published_at": "2026-12-06T04:25:23Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 1
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy": {
             "stars": 1,
@@ -3375,7 +3518,8 @@
                 "published_at": "2026-12-06T04:09:49Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 45
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare": {
             "stars": 1,
@@ -3387,7 +3531,8 @@
                 "published_at": "2026-12-06T04:21:17Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 473
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy": {
             "stars": 1,
@@ -3399,7 +3544,8 @@
                 "published_at": "2026-12-06T04:11:40Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 1
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx": {
             "stars": 1,
@@ -3411,7 +3557,8 @@
                 "published_at": "2026-12-06T04:05:26Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 537
         },
         "go:github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik": {
             "stars": 1,
@@ -3423,7 +3570,8 @@
                 "published_at": "2026-12-06T04:17:48Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 414
         },
         "go:github.com/jeffersongoncalves/laravel-go-security-headers": {
             "stars": 1,
@@ -3447,7 +3595,8 @@
                 "published_at": "2026-12-07T03:39:53Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-semrush": {
             "stars": 1,
@@ -3459,7 +3608,8 @@
                 "published_at": "2026-12-07T03:43:34Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-sendgrid": {
             "stars": 1,
@@ -3495,7 +3645,8 @@
                 "published_at": "2026-12-07T12:24:34Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-settings": {
             "stars": 1,
@@ -3519,7 +3670,8 @@
                 "published_at": "2026-12-09T03:09:22Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 23
         },
         "go:github.com/jeffersongoncalves/laravel-go-shopify": {
             "stars": 1,
@@ -3531,7 +3683,8 @@
                 "published_at": "2026-12-07T00:01:55Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-short-url": {
             "stars": 1,
@@ -3555,7 +3708,8 @@
                 "published_at": "2026-12-09T02:47:10Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-snov": {
             "stars": 1,
@@ -3567,7 +3721,8 @@
                 "published_at": "2026-12-07T00:07:17Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-socialite": {
             "stars": 1,
@@ -3579,7 +3734,8 @@
                 "published_at": "2026-12-12T03:22:00Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 50
         },
         "go:github.com/jeffersongoncalves/laravel-go-sso-client": {
             "stars": 1,
@@ -3591,7 +3747,8 @@
                 "published_at": "2026-12-07T03:00:53Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 94
         },
         "go:github.com/jeffersongoncalves/laravel-go-sso-server": {
             "stars": 1,
@@ -3615,7 +3772,8 @@
                 "published_at": "2026-12-07T02:19:00Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 576
         },
         "go:github.com/jeffersongoncalves/laravel-go-stripe": {
             "stars": 1,
@@ -3639,7 +3797,8 @@
                 "published_at": "2026-12-09T03:05:28Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 24
         },
         "go:github.com/jeffersongoncalves/laravel-go-teams": {
             "stars": 1,
@@ -3651,7 +3810,8 @@
                 "published_at": "2026-12-07T11:53:00Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 288
         },
         "go:github.com/jeffersongoncalves/laravel-go-telegram-logger": {
             "stars": 1,
@@ -3663,7 +3823,8 @@
                 "published_at": "2026-12-04T22:35:39Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 135
         },
         "go:github.com/jeffersongoncalves/laravel-go-testimonial": {
             "stars": 1,
@@ -3675,7 +3836,8 @@
                 "published_at": "2026-12-09T17:32:04Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 25
         },
         "go:github.com/jeffersongoncalves/laravel-go-tiktok-ads": {
             "stars": 1,
@@ -3687,7 +3849,8 @@
                 "published_at": "2026-12-07T03:20:50Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-tolt": {
             "stars": 1,
@@ -3699,7 +3862,8 @@
                 "published_at": "2026-12-04T17:05:43Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-topic-normalizer": {
             "stars": 1,
@@ -3711,7 +3875,8 @@
                 "published_at": "2026-12-07T01:38:12Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 532
         },
         "go:github.com/jeffersongoncalves/laravel-go-translation-manager": {
             "stars": 1,
@@ -3735,7 +3900,8 @@
                 "published_at": "2026-12-07T00:07:19Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-typeform": {
             "stars": 1,
@@ -3747,7 +3913,8 @@
                 "published_at": "2026-12-07T15:05:58Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-umami": {
             "stars": 1,
@@ -3759,7 +3926,8 @@
                 "published_at": "2026-12-09T02:40:42Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 692
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy": {
             "stars": 1,
@@ -3771,7 +3939,8 @@
                 "published_at": "2026-12-07T15:38:39Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 409
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-assessments": {
             "stars": 1,
@@ -3783,7 +3952,8 @@
                 "published_at": "2026-12-07T17:15:52Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-minors": {
             "stars": 1,
@@ -3795,7 +3965,8 @@
                 "published_at": "2026-12-07T16:57:23Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-notices": {
             "stars": 1,
@@ -3807,7 +3978,8 @@
                 "published_at": "2026-12-07T17:03:23Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 265
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out": {
             "stars": 1,
@@ -3819,7 +3991,8 @@
                 "published_at": "2026-12-07T16:51:53Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 235
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-requests": {
             "stars": 1,
@@ -3831,7 +4004,8 @@
                 "published_at": "2026-12-07T16:54:36Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 253
         },
         "go:github.com/jeffersongoncalves/laravel-go-us-privacy-vendors": {
             "stars": 1,
@@ -3843,7 +4017,8 @@
                 "published_at": "2026-12-07T17:00:04Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 232
         },
         "go:github.com/jeffersongoncalves/laravel-go-user": {
             "stars": 1,
@@ -3855,7 +4030,8 @@
                 "published_at": "2026-12-07T11:56:43Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 4308
         },
         "go:github.com/jeffersongoncalves/laravel-go-visitor-fingerprint": {
             "stars": 1,
@@ -3879,7 +4055,8 @@
                 "published_at": "2026-12-07T15:08:34Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-webhook-signatures": {
             "stars": 1,
@@ -3903,7 +4080,8 @@
                 "published_at": "2026-12-12T03:13:19Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 22
         },
         "go:github.com/jeffersongoncalves/laravel-go-whatsapp": {
             "stars": 1,
@@ -3927,7 +4105,8 @@
                 "published_at": "2026-12-07T15:11:22Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-woocommerce": {
             "stars": 1,
@@ -3939,7 +4118,8 @@
                 "published_at": "2026-12-07T15:14:27Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 3
         },
         "go:github.com/jeffersongoncalves/laravel-go-wordpress": {
             "stars": 1,
@@ -3951,7 +4131,8 @@
                 "published_at": "2026-12-07T15:17:16Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-zapier": {
             "stars": 1,
@@ -3963,7 +4144,8 @@
                 "published_at": "2026-12-07T15:20:09Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 0
         },
         "go:github.com/jeffersongoncalves/laravel-go-zapsign": {
             "stars": 1,
@@ -3975,7 +4157,8 @@
                 "published_at": "2026-12-11T23:36:30Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.2.0"
+            "latest_tag": "v0.2.0",
+            "original_monthly_downloads": 23
         },
         "go:github.com/jyoungblood/laravel-brain-go": {
             "stars": 0,
@@ -4022,7 +4205,8 @@
                 "published_at": "2026-12-02T23:35:07Z"
             },
             "framework_version": "v0.1.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 285
         },
         "go:github.com/kirchdev/laravel-go-lexware-office": {
             "stars": 0,
@@ -4034,7 +4218,8 @@
                 "published_at": "2026-12-05T16:27:24Z"
             },
             "framework_version": "v0.1.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 1
         },
         "go:github.com/kirchdev/laravel-go-notification-delivery": {
             "stars": 0,
@@ -4046,7 +4231,8 @@
                 "published_at": "2026-12-02T23:29:51Z"
             },
             "framework_version": "v0.1.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 193
         },
         "go:github.com/kirchdev/laravel-go-pbac": {
             "stars": 0,
@@ -4722,7 +4908,8 @@
                 "published_at": "2026-12-10T05:04:13Z"
             },
             "framework_version": "v0.3.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 285360
         },
         "go:github.com/momotombodevs/laravel-go/zipstream": {
             "stars": 0,
@@ -5798,7 +5985,8 @@
                 "published_at": "2026-12-07T13:24:52Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v0.1.0"
+            "latest_tag": "v0.1.0",
+            "original_monthly_downloads": 53947
         },
         "go:github.com/protonemedia/laravel-go-cross-model-search": {
             "stars": 0,
@@ -6874,7 +7062,8 @@
             "archived": false,
             "created_at": "2026-12-03T18:53:30Z",
             "pushed_at": "2026-12-03T19:29:03Z",
-            "framework_version": "v0.1.2"
+            "framework_version": "v0.1.2",
+            "original_monthly_downloads": 7
         },
         "go:github.com/toneflix/cuttly-laravel-go": {
             "stars": 0,
@@ -6886,7 +7075,8 @@
                 "published_at": "2026-12-04T01:14:03Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 787
         },
         "go:github.com/toneflix/kudisms-notification-go": {
             "stars": 0,
@@ -6898,7 +7088,8 @@
                 "published_at": "2026-12-04T01:21:55Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 293
         },
         "go:github.com/toneflix/laravel-approvable-notifications-go": {
             "stars": 0,
@@ -6910,7 +7101,8 @@
                 "published_at": "2026-12-04T01:20:57Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 68
         },
         "go:github.com/toneflix/laravel-dbconfig-go": {
             "stars": 0,
@@ -6922,7 +7114,8 @@
                 "published_at": "2026-12-04T01:17:15Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 221
         },
         "go:github.com/toneflix/laravel-fileable-go": {
             "stars": 0,
@@ -6934,7 +7127,8 @@
                 "published_at": "2026-12-04T01:16:35Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 290
         },
         "go:github.com/toneflix/laravel-pay-pocket-go": {
             "stars": 0,
@@ -6946,7 +7140,8 @@
                 "published_at": "2026-12-04T01:24:39Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 191
         },
         "go:github.com/toneflix/laravel-resource-modifier-go": {
             "stars": 0,
@@ -6958,7 +7153,8 @@
                 "published_at": "2026-12-04T01:18:39Z"
             },
             "framework_version": "v0.2.0",
-            "latest_tag": "v1.1.0"
+            "latest_tag": "v1.1.0",
+            "original_monthly_downloads": 289
         },
         "go:github.com/toneflix/laravel-social-interactions-go": {
             "stars": 0,
@@ -7359,7 +7555,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 604
         },
         "rust:github.com/async-email/async-imap": {
             "stars": 151,
@@ -7518,7 +7715,8 @@
             "downloads": {
                 "recent": 4,
                 "total": 4
-            }
+            },
+            "original_monthly_downloads": 588
         },
         "rust:github.com/bastianhenneberg/laravel-rust-api-tokens": {
             "stars": 0,
@@ -7700,7 +7898,8 @@
             "downloads": {
                 "recent": 8,
                 "total": 8
-            }
+            },
+            "original_monthly_downloads": 48
         },
         "rust:github.com/bkhim/laravel-turnstile-rust": {
             "stars": 0,
@@ -7712,7 +7911,8 @@
             "downloads": {
                 "recent": 4,
                 "total": 4
-            }
+            },
+            "original_monthly_downloads": 13
         },
         "rust:github.com/bnomei/towershield": {
             "stars": 1,
@@ -7792,7 +7992,8 @@
                 "diverged": 0,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-belgian-postcodes/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1686
         },
         "rust:github.com/bowerbird-si/laravel-rust-captcha": {
             "stars": 0,
@@ -7903,7 +8104,8 @@
                 "diverged": 15,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-countries/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 383765
         },
         "rust:github.com/bowerbird-si/laravel-rust-country-names": {
             "stars": 0,
@@ -7925,7 +8127,8 @@
                 "diverged": 7,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-country-names/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1195559
         },
         "rust:github.com/bowerbird-si/laravel-rust-credit-card": {
             "stars": 0,
@@ -8152,7 +8355,8 @@
                 "diverged": 3,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-html-to-markdown/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 2946005
         },
         "rust:github.com/bowerbird-si/laravel-rust-htmldiff": {
             "stars": 0,
@@ -8175,7 +8379,8 @@
                 "diverged": 6,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-htmldiff/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 45182
         },
         "rust:github.com/bowerbird-si/laravel-rust-iban": {
             "stars": 0,
@@ -8276,7 +8481,8 @@
                 "diverged": 7,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-locales/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1278755
         },
         "rust:github.com/bowerbird-si/laravel-rust-mail-css-inliner": {
             "stars": 0,
@@ -8355,7 +8561,8 @@
                 "diverged": 5,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-ogm/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 1739
         },
         "rust:github.com/bowerbird-si/laravel-rust-oidc": {
             "stars": 0,
@@ -8537,7 +8744,8 @@
                 "diverged": 7,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/laravel-rust-rijksregisternummer/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 21608
         },
         "rust:github.com/bowerbird-si/laravel-rust-saml2": {
             "stars": 0,
@@ -8760,7 +8968,8 @@
                 "diverged": 12,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/oxblade-capture/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 7569227
         },
         "rust:github.com/bowerbird-si/oxblade-directives": {
             "stars": 0,
@@ -8782,7 +8991,8 @@
                 "diverged": 12,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/oxblade-directives/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 14279
         },
         "rust:github.com/bowerbird-si/oxblade-filters": {
             "stars": 0,
@@ -8902,7 +9112,8 @@
                 "diverged": 27,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/oxblade-mobile-detect/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 37569
         },
         "rust:github.com/bowerbird-si/oxblade-spaceless": {
             "stars": 0,
@@ -8924,7 +9135,8 @@
                 "diverged": 16,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/oxblade-spaceless/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 7266
         },
         "rust:github.com/bowerbird-si/oxblade-string": {
             "stars": 0,
@@ -8946,7 +9158,8 @@
                 "diverged": 62,
                 "planned": 0,
                 "url": "https://github.com/bowerbird-si/oxblade-string/blob/main/parity.toml"
-            }
+            },
+            "original_monthly_downloads": 8008
         },
         "rust:github.com/bowerbird-si/oxwire": {
             "stars": 0,
@@ -9158,7 +9371,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 949
         },
         "rust:github.com/codewithdennis/laravel-rs-toolbar": {
             "stars": 8,
@@ -9214,7 +9428,8 @@
             "downloads": {
                 "recent": 22,
                 "total": 22
-            }
+            },
+            "original_monthly_downloads": 1011
         },
         "rust:github.com/comfycodersbv/laravel-form-builder-rust": {
             "stars": 0,
@@ -9226,7 +9441,8 @@
             "downloads": {
                 "recent": 142,
                 "total": 142
-            }
+            },
+            "original_monthly_downloads": 1381
         },
         "rust:github.com/comfycodersbv/laravel-table-builder-rust": {
             "stars": 0,
@@ -9260,7 +9476,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 275
         },
         "rust:github.com/daniel-e/captcha": {
             "stars": 118,
@@ -9311,7 +9528,8 @@
             "created_at": "2026-12-06T14:12:42Z",
             "pushed_at": "2026-12-06T14:13:02Z",
             "framework_version": "0.2.0",
-            "crate": "depfloy-queue"
+            "crate": "depfloy-queue",
+            "original_monthly_downloads": 62
         },
         "rust:github.com/dev-waheed/laravel-shopkit": {
             "stars": 0,
@@ -9330,7 +9548,8 @@
             "downloads": {
                 "recent": 8,
                 "total": 8
-            }
+            },
+            "original_monthly_downloads": 450
         },
         "rust:github.com/dgtlss/warden-rust": {
             "stars": 0,
@@ -9465,7 +9684,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 57
         },
         "rust:github.com/edulazaro/laracaptcha-rust": {
             "stars": 0,
@@ -9497,7 +9717,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 58
         },
         "rust:github.com/edulazaro/laractions-rust": {
             "stars": 0,
@@ -9529,7 +9750,8 @@
             "downloads": {
                 "recent": 8,
                 "total": 8
-            }
+            },
+            "original_monthly_downloads": 14
         },
         "rust:github.com/edulazaro/laralang-rust": {
             "stars": 0,
@@ -9577,7 +9799,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 3
         },
         "rust:github.com/edulazaro/lararand-rust": {
             "stars": 0,
@@ -9593,7 +9816,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/edulazaro/larascraper-rust": {
             "stars": 0,
@@ -9661,7 +9885,8 @@
             "created_at": "2026-12-02T20:06:24Z",
             "pushed_at": "2026-12-02T20:10:45Z",
             "framework_version": "0.1",
-            "crate": "laravel-google-ads-conversions"
+            "crate": "laravel-google-ads-conversions",
+            "original_monthly_downloads": 273
         },
         "rust:github.com/emailit/emailit-laravel-rust": {
             "stars": 0,
@@ -9744,7 +9969,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 100
         },
         "rust:github.com/eramitgupta/laravel-rust-pwa": {
             "stars": 0,
@@ -9985,7 +10211,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 124
         },
         "rust:github.com/hosmelq/laravel-audit-logs-rust": {
             "stars": 0,
@@ -10005,7 +10232,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 713
         },
         "rust:github.com/hotwired-laravel/turbo-laravel-rust": {
             "stars": 1,
@@ -10045,7 +10273,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 49
         },
         "rust:github.com/indiafirstlab/laravel-rust-firebase": {
             "stars": 1,
@@ -10190,7 +10419,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 36
         },
         "rust:github.com/jackbayliss/laravel-browser/rust": {
             "stars": 0,
@@ -10217,7 +10447,8 @@
                 "tag": "v0.5.1",
                 "published_at": "2026-12-13T00:08:10Z"
             },
-            "framework_version": "0.3"
+            "framework_version": "0.3",
+            "original_monthly_downloads": 150
         },
         "rust:github.com/jamasb-morteza/laravel-rust-authority": {
             "stars": 0,
@@ -10248,7 +10479,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-admin": {
             "stars": 1,
@@ -10264,7 +10496,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 4038
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-adobe-analytics": {
             "stars": 1,
@@ -10280,7 +10513,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ahrefs": {
             "stars": 1,
@@ -10296,7 +10530,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 18
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-amplitude": {
             "stars": 1,
@@ -10312,7 +10547,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-apollo": {
             "stars": 1,
@@ -10328,7 +10564,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-autentique": {
             "stars": 1,
@@ -10344,7 +10581,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 21
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-auto-translate": {
             "stars": 1,
@@ -10360,7 +10598,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 408
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ban": {
             "stars": 1,
@@ -10388,7 +10627,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-benefit": {
             "stars": 1,
@@ -10404,7 +10644,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 33
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-brazil-holidays": {
             "stars": 1,
@@ -10452,7 +10693,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-calendly": {
             "stars": 1,
@@ -10468,7 +10710,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-carve": {
             "stars": 1,
@@ -10480,7 +10723,8 @@
                 "published_at": "2026-12-12T03:45:28Z"
             },
             "framework_version": "0.2.0",
-            "crate": "jeffersongoncalves-laravel-rust-carve"
+            "crate": "jeffersongoncalves-laravel-rust-carve",
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa": {
             "stars": 1,
@@ -10496,7 +10740,8 @@
             "downloads": {
                 "recent": 10,
                 "total": 10
-            }
+            },
+            "original_monthly_downloads": 428
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log": {
             "stars": 1,
@@ -10512,7 +10757,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 220
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-breaches": {
             "stars": 1,
@@ -10528,7 +10774,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 219
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-minors": {
             "stars": 1,
@@ -10544,7 +10791,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 219
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-notices": {
             "stars": 1,
@@ -10560,7 +10808,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 255
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out": {
             "stars": 1,
@@ -10576,7 +10825,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 221
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-requests": {
             "stars": 1,
@@ -10592,7 +10842,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 236
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-retention": {
             "stars": 1,
@@ -10608,7 +10859,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 222
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments": {
             "stars": 1,
@@ -10624,7 +10876,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 218
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ccpa-vendors": {
             "stars": 1,
@@ -10640,7 +10893,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 214
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-centrifugo": {
             "stars": 1,
@@ -10656,7 +10910,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 503
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-cep": {
             "stars": 1,
@@ -10672,7 +10927,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 542
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-clarity": {
             "stars": 1,
@@ -10688,7 +10944,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-clearbit": {
             "stars": 1,
@@ -10704,7 +10961,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics": {
             "stars": 1,
@@ -10720,7 +10978,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-cms": {
             "stars": 1,
@@ -10736,7 +10995,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 38
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-cnpj": {
             "stars": 1,
@@ -10752,7 +11012,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 20
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-convertkit": {
             "stars": 1,
@@ -10768,7 +11029,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-cookie-consent": {
             "stars": 1,
@@ -10784,7 +11046,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 3899
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-created-by": {
             "stars": 1,
@@ -10800,7 +11063,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 13
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-crisp": {
             "stars": 1,
@@ -10816,7 +11080,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 22
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-customer-io": {
             "stars": 1,
@@ -10832,7 +11097,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-dataforseo": {
             "stars": 1,
@@ -10848,7 +11114,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-demio": {
             "stars": 1,
@@ -10864,7 +11131,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-discord-logger": {
             "stars": 1,
@@ -10896,7 +11164,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-fake-cartoons": {
             "stars": 1,
@@ -10912,7 +11181,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-faq": {
             "stars": 1,
@@ -10928,7 +11198,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 39
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-fathom": {
             "stars": 1,
@@ -10944,7 +11215,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 23
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-favicon": {
             "stars": 1,
@@ -10960,7 +11232,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 4094
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-favicon-proxy": {
             "stars": 1,
@@ -10976,7 +11249,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 532
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-g2": {
             "stars": 1,
@@ -10992,7 +11266,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ga4": {
             "stars": 1,
@@ -11024,7 +11299,8 @@
             "downloads": {
                 "recent": 10,
                 "total": 10
-            }
+            },
+            "original_monthly_downloads": 435
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log": {
             "stars": 1,
@@ -11040,7 +11316,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 241
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-breaches": {
             "stars": 1,
@@ -11056,7 +11333,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 239
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-children": {
             "stars": 1,
@@ -11072,7 +11350,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 237
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-consent": {
             "stars": 1,
@@ -11088,7 +11367,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 242
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-dpia": {
             "stars": 1,
@@ -11104,7 +11384,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 243
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-dsar": {
             "stars": 1,
@@ -11120,7 +11401,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 258
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-records": {
             "stars": 1,
@@ -11136,7 +11418,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 269
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-retention": {
             "stars": 1,
@@ -11152,7 +11435,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 243
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gdpr-vendors": {
             "stars": 1,
@@ -11168,7 +11452,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 240
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-github-client": {
             "stars": 1,
@@ -11184,7 +11469,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 533
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-github-contributions": {
             "stars": 2,
@@ -11200,7 +11486,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 532
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-github-readme": {
             "stars": 1,
@@ -11216,7 +11503,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 535
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-github-stats": {
             "stars": 1,
@@ -11232,7 +11520,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-goatcounter": {
             "stars": 1,
@@ -11248,7 +11537,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-google-ads": {
             "stars": 1,
@@ -11264,7 +11554,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-google-search-console": {
             "stars": 1,
@@ -11280,7 +11571,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 59
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gtag": {
             "stars": 1,
@@ -11296,7 +11588,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 611
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-gtm": {
             "stars": 1,
@@ -11312,7 +11605,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 2956
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-help-desk": {
             "stars": 2,
@@ -11344,7 +11638,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 26
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-how-it-works": {
             "stars": 1,
@@ -11360,7 +11655,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 23
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-html-sanitizer": {
             "stars": 1,
@@ -11392,7 +11688,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-hunter": {
             "stars": 1,
@@ -11408,7 +11705,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-image-cache": {
             "stars": 2,
@@ -11424,7 +11722,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 533
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-instantly": {
             "stars": 1,
@@ -11440,7 +11739,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-intercom": {
             "stars": 1,
@@ -11456,7 +11756,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-ip-reputation": {
             "stars": 1,
@@ -11472,7 +11773,8 @@
             "downloads": {
                 "recent": 23,
                 "total": 23
-            }
+            },
+            "original_monthly_downloads": 442
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-keyable": {
             "stars": 1,
@@ -11500,7 +11802,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-klaviyo": {
             "stars": 1,
@@ -11516,7 +11819,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-knowledge-base": {
             "stars": 1,
@@ -11532,7 +11836,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 428
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lemlist": {
             "stars": 1,
@@ -11548,7 +11853,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd": {
             "stars": 1,
@@ -11564,7 +11870,8 @@
             "downloads": {
                 "recent": 9,
                 "total": 9
-            }
+            },
+            "original_monthly_downloads": 442
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-audit-log": {
             "stars": 1,
@@ -11580,7 +11887,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-consent": {
             "stars": 1,
@@ -11596,7 +11904,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-dsar": {
             "stars": 1,
@@ -11612,7 +11921,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 258
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-incidents": {
             "stars": 1,
@@ -11628,7 +11938,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 233
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-minors": {
             "stars": 1,
@@ -11644,7 +11955,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-records": {
             "stars": 1,
@@ -11660,7 +11972,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 264
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-retention": {
             "stars": 1,
@@ -11676,7 +11989,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 238
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-ripd": {
             "stars": 1,
@@ -11692,7 +12006,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 238
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-takedown": {
             "stars": 1,
@@ -11708,7 +12023,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 232
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-lgpd-vendors": {
             "stars": 1,
@@ -11724,7 +12040,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 232
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-linkedin-ads": {
             "stars": 1,
@@ -11740,7 +12057,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-livestorm": {
             "stars": 1,
@@ -11756,7 +12074,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-locale-cookie": {
             "stars": 1,
@@ -11804,7 +12123,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 56
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-mailchimp": {
             "stars": 1,
@@ -11852,7 +12172,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 406
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-matomo": {
             "stars": 1,
@@ -11868,7 +12189,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 104
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-mention-me": {
             "stars": 1,
@@ -11884,7 +12206,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-meta-ads": {
             "stars": 1,
@@ -11900,7 +12223,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-metrics-fathom": {
             "stars": 1,
@@ -11916,7 +12240,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 19
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-metrics-ga4": {
             "stars": 1,
@@ -11932,7 +12257,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 100
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-metrics-matomo": {
             "stars": 1,
@@ -11948,7 +12274,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-metrics-plausible": {
             "stars": 1,
@@ -11964,7 +12291,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 22
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-metrics-posthog": {
             "stars": 1,
@@ -11980,7 +12308,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 22
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-mixpanel": {
             "stars": 1,
@@ -11996,7 +12325,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 26
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-mixpanel-api": {
             "stars": 1,
@@ -12012,7 +12342,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-newsletter": {
             "stars": 2,
@@ -12028,7 +12359,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 32
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-npm-readme": {
             "stars": 1,
@@ -12044,7 +12376,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 532
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-oidc": {
             "stars": 1,
@@ -12056,7 +12389,8 @@
                 "published_at": "2026-12-12T04:26:42Z"
             },
             "framework_version": "0.2.0",
-            "crate": "jeffersongoncalves-laravel-rust-oidc"
+            "crate": "jeffersongoncalves-laravel-rust-oidc",
+            "original_monthly_downloads": 744
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-one-time-operations": {
             "stars": 1,
@@ -12084,7 +12418,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-open-hours": {
             "stars": 1,
@@ -12092,7 +12427,8 @@
             "created_at": "2026-12-12T04:02:58Z",
             "pushed_at": "2026-12-12T04:04:46Z",
             "framework_version": "0.2.0",
-            "crate": "jeffersongoncalves-laravel-rust-open-hours"
+            "crate": "jeffersongoncalves-laravel-rust-open-hours",
+            "original_monthly_downloads": 79
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-optimizely": {
             "stars": 1,
@@ -12108,7 +12444,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-paddle": {
             "stars": 1,
@@ -12156,7 +12493,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 992
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-partnerstack": {
             "stars": 1,
@@ -12172,7 +12510,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-passkeys": {
             "stars": 1,
@@ -12200,7 +12539,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-pixel": {
             "stars": 1,
@@ -12216,7 +12556,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 267
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-plausible": {
             "stars": 1,
@@ -12232,7 +12573,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 28
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-posthog": {
             "stars": 1,
@@ -12248,7 +12590,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-postmark": {
             "stars": 1,
@@ -12264,7 +12607,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-privacy": {
             "stars": 1,
@@ -12280,7 +12624,8 @@
             "downloads": {
                 "recent": 93,
                 "total": 93
-            }
+            },
+            "original_monthly_downloads": 2107
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-pwa-favicon": {
             "stars": 1,
@@ -12312,7 +12657,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 532
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec": {
             "stars": 1,
@@ -12328,7 +12674,8 @@
             "downloads": {
                 "recent": 10,
                 "total": 10
-            }
+            },
+            "original_monthly_downloads": 441
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-audit-log": {
             "stars": 1,
@@ -12344,7 +12691,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 237
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-consent": {
             "stars": 1,
@@ -12360,7 +12708,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 238
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-governance": {
             "stars": 1,
@@ -12376,7 +12725,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 266
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-incidents": {
             "stars": 1,
@@ -12392,7 +12742,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 234
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-minors": {
             "stars": 1,
@@ -12408,7 +12759,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 234
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-pia": {
             "stars": 1,
@@ -12424,7 +12776,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 237
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-requests": {
             "stars": 1,
@@ -12440,7 +12793,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 255
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-retention": {
             "stars": 1,
@@ -12456,7 +12810,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 237
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-quebec-vendors": {
             "stars": 1,
@@ -12472,7 +12827,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 234
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-queue-consumer": {
             "stars": 1,
@@ -12488,7 +12844,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 267
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-queue-management": {
             "stars": 1,
@@ -12504,7 +12861,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 173
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-queue-worker": {
             "stars": 1,
@@ -12520,7 +12878,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-report-url": {
             "stars": 1,
@@ -12536,7 +12895,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-resend": {
             "stars": 1,
@@ -12580,7 +12940,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-salesforce": {
             "stars": 1,
@@ -12612,7 +12973,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 34
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-saved-filter": {
             "stars": 1,
@@ -12628,7 +12990,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 617
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-savvycal": {
             "stars": 1,
@@ -12644,7 +13007,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard": {
             "stars": 1,
@@ -12676,7 +13040,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 2
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf": {
             "stars": 1,
@@ -12692,7 +13057,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-caddy": {
             "stars": 1,
@@ -12708,7 +13074,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 45
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare": {
             "stars": 1,
@@ -12724,7 +13091,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 473
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-haproxy": {
             "stars": 1,
@@ -12740,7 +13108,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-nginx": {
             "stars": 1,
@@ -12756,7 +13125,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 537
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik": {
             "stars": 1,
@@ -12772,7 +13142,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 414
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-security-headers": {
             "stars": 2,
@@ -12804,7 +13175,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-semrush": {
             "stars": 1,
@@ -12820,7 +13192,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-sendgrid": {
             "stars": 1,
@@ -12868,7 +13241,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-settings": {
             "stars": 1,
@@ -12900,7 +13274,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 23
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-shopify": {
             "stars": 1,
@@ -12916,7 +13291,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-short-url": {
             "stars": 1,
@@ -12948,7 +13324,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-snov": {
             "stars": 1,
@@ -12964,7 +13341,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-socialite": {
             "stars": 1,
@@ -12976,7 +13354,8 @@
                 "published_at": "2026-12-12T04:20:52Z"
             },
             "framework_version": "0.2.0",
-            "crate": "jeffersongoncalves-laravel-rust-socialite"
+            "crate": "jeffersongoncalves-laravel-rust-socialite",
+            "original_monthly_downloads": 50
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-sso-client": {
             "stars": 1,
@@ -12992,7 +13371,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 94
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-sso-server": {
             "stars": 1,
@@ -13024,7 +13404,8 @@
             "downloads": {
                 "recent": 6,
                 "total": 6
-            }
+            },
+            "original_monthly_downloads": 576
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-stripe": {
             "stars": 1,
@@ -13056,7 +13437,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 24
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-teams": {
             "stars": 1,
@@ -13072,7 +13454,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 288
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-telegram-logger": {
             "stars": 1,
@@ -13088,7 +13471,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 135
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-testimonial": {
             "stars": 1,
@@ -13104,7 +13488,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 25
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-tiktok-ads": {
             "stars": 1,
@@ -13120,7 +13505,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-tolt": {
             "stars": 1,
@@ -13136,7 +13522,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-topic-normalizer": {
             "stars": 1,
@@ -13152,7 +13539,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 532
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-translation-manager": {
             "stars": 1,
@@ -13184,7 +13572,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-typeform": {
             "stars": 1,
@@ -13200,7 +13589,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-umami": {
             "stars": 1,
@@ -13216,7 +13606,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 692
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy": {
             "stars": 1,
@@ -13232,7 +13623,8 @@
             "downloads": {
                 "recent": 15,
                 "total": 15
-            }
+            },
+            "original_monthly_downloads": 409
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments": {
             "stars": 1,
@@ -13248,7 +13640,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-minors": {
             "stars": 1,
@@ -13264,7 +13657,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-notices": {
             "stars": 1,
@@ -13280,7 +13674,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 265
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out": {
             "stars": 1,
@@ -13296,7 +13691,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 235
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-requests": {
             "stars": 1,
@@ -13312,7 +13708,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 253
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors": {
             "stars": 1,
@@ -13328,7 +13725,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 232
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-user": {
             "stars": 1,
@@ -13344,7 +13742,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 4308
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint": {
             "stars": 1,
@@ -13376,7 +13775,8 @@
             "downloads": {
                 "recent": 1,
                 "total": 1
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-webhook-signatures": {
             "stars": 1,
@@ -13404,7 +13804,8 @@
                 "published_at": "2026-12-12T04:10:57Z"
             },
             "framework_version": "0.2.0",
-            "crate": "jeffersongoncalves-laravel-rust-webhooks"
+            "crate": "jeffersongoncalves-laravel-rust-webhooks",
+            "original_monthly_downloads": 22
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-whatsapp": {
             "stars": 1,
@@ -13432,7 +13833,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 646
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-wistia": {
             "stars": 1,
@@ -13448,7 +13850,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-woocommerce": {
             "stars": 1,
@@ -13464,7 +13867,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 3
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-wordpress": {
             "stars": 1,
@@ -13480,7 +13884,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-zapier": {
             "stars": 1,
@@ -13496,7 +13901,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/jeffersongoncalves/laravel-rust-zapsign": {
             "stars": 1,
@@ -13512,7 +13918,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 23
         },
         "rust:github.com/jeremychone/rust-genai": {
             "stars": 971,
@@ -13838,7 +14245,8 @@
             "downloads": {
                 "recent": 3,
                 "total": 3
-            }
+            },
+            "original_monthly_downloads": 285
         },
         "rust:github.com/kirchdev/laravel-rust-lexware-office": {
             "stars": 0,
@@ -13854,7 +14262,8 @@
             "downloads": {
                 "recent": 4,
                 "total": 4
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/kirchdev/laravel-rust-notification-delivery": {
             "stars": 0,
@@ -13870,7 +14279,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 193
         },
         "rust:github.com/kirchdev/laravel-rust-pbac": {
             "stars": 0,
@@ -13898,7 +14308,8 @@
             "downloads": {
                 "recent": 8,
                 "total": 8
-            }
+            },
+            "original_monthly_downloads": 52
         },
         "rust:github.com/kitze/laravel-rust-admin": {
             "stars": 0,
@@ -14699,7 +15110,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 285360
         },
         "rust:github.com/momotombodevs/laravel-rust/crates/sentry": {
             "stars": 0,
@@ -14729,7 +15141,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 52432
         },
         "rust:github.com/momotombodevs/laravel-rust/crates/translatable-tables": {
             "stars": 0,
@@ -14933,7 +15346,8 @@
             "downloads": {
                 "recent": 11,
                 "total": 11
-            }
+            },
+            "original_monthly_downloads": 5
         },
         "rust:github.com/netipar/szamlazzhu-rust": {
             "stars": 0,
@@ -15577,7 +15991,8 @@
             "downloads": {
                 "recent": 15,
                 "total": 15
-            }
+            },
+            "original_monthly_downloads": 68
         },
         "rust:github.com/ozkanozcan/laravel-postcodes-rust": {
             "stars": 1,
@@ -15785,7 +16200,8 @@
             "downloads": {
                 "recent": 18,
                 "total": 18
-            }
+            },
+            "original_monthly_downloads": 1
         },
         "rust:github.com/ozkanozcan/laravel-turkiye-rust": {
             "stars": 1,
@@ -15801,7 +16217,8 @@
             "downloads": {
                 "recent": 18,
                 "total": 18
-            }
+            },
+            "original_monthly_downloads": 0
         },
         "rust:github.com/ozkanozcan/laravel-twilio-rust": {
             "stars": 1,
@@ -15881,7 +16298,8 @@
             "downloads": {
                 "recent": 27,
                 "total": 27
-            }
+            },
+            "original_monthly_downloads": 5
         },
         "rust:github.com/ozkanozcan/laravel-world-rust": {
             "stars": 1,
@@ -15963,7 +16381,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 39
         },
         "rust:github.com/phattarachai/thaidate-rust": {
             "stars": 0,
@@ -16089,7 +16508,8 @@
             "downloads": {
                 "recent": 2,
                 "total": 2
-            }
+            },
+            "original_monthly_downloads": 9
         },
         "rust:github.com/ranamoizhaider/laravel-docs": {
             "stars": 0,
@@ -16149,7 +16569,8 @@
             "downloads": {
                 "recent": 18,
                 "total": 18
-            }
+            },
+            "original_monthly_downloads": 1168
         },
         "rust:github.com/redhaven-rs/laravel-tenantry": {
             "stars": 2,
@@ -16317,7 +16738,8 @@
             "downloads": {
                 "recent": 11,
                 "total": 11
-            }
+            },
+            "original_monthly_downloads": 11
         },
         "rust:github.com/reynotech/laravel-casts-rust": {
             "stars": 0,
@@ -16341,7 +16763,8 @@
             "downloads": {
                 "recent": 11,
                 "total": 11
-            }
+            },
+            "original_monthly_downloads": 15
         },
         "rust:github.com/reynotech/laravel-schemaless-attributes-rust": {
             "stars": 0,
@@ -19156,7 +19579,8 @@
             "created_at": "2026-12-03T18:53:25Z",
             "pushed_at": "2026-12-03T19:31:41Z",
             "framework_version": "0.1",
-            "crate": "laravel-request-migrations"
+            "crate": "laravel-request-migrations",
+            "original_monthly_downloads": 7
         },
         "rust:github.com/toneflix/cuttly-laravel-rs": {
             "stars": 0,
@@ -19172,7 +19596,8 @@
             "downloads": {
                 "recent": 4,
                 "total": 4
-            }
+            },
+            "original_monthly_downloads": 787
         },
         "rust:github.com/toneflix/kudisms-notification-rs": {
             "stars": 0,
@@ -19188,7 +19613,8 @@
             "downloads": {
                 "recent": 8,
                 "total": 8
-            }
+            },
+            "original_monthly_downloads": 293
         },
         "rust:github.com/toneflix/laravel-approvable-notifications-rs": {
             "stars": 0,
@@ -19204,7 +19630,8 @@
             "downloads": {
                 "recent": 4,
                 "total": 4
-            }
+            },
+            "original_monthly_downloads": 68
         },
         "rust:github.com/toneflix/laravel-dbconfig-rs": {
             "stars": 0,
@@ -19220,7 +19647,8 @@
             "downloads": {
                 "recent": 6,
                 "total": 6
-            }
+            },
+            "original_monthly_downloads": 221
         },
         "rust:github.com/toneflix/laravel-fileable-rs": {
             "stars": 0,
@@ -19236,7 +19664,8 @@
             "downloads": {
                 "recent": 22,
                 "total": 22
-            }
+            },
+            "original_monthly_downloads": 290
         },
         "rust:github.com/toneflix/laravel-pay-pocket-rs": {
             "stars": 0,
@@ -19252,7 +19681,8 @@
             "downloads": {
                 "recent": 5,
                 "total": 5
-            }
+            },
+            "original_monthly_downloads": 191
         },
         "rust:github.com/toneflix/laravel-resource-modifier-rs": {
             "stars": 0,
@@ -19268,7 +19698,8 @@
             "downloads": {
                 "recent": 10,
                 "total": 10
-            }
+            },
+            "original_monthly_downloads": 289
         },
         "rust:github.com/toneflix/laravel-social-interactions-rs": {
             "stars": 0,
@@ -19538,7 +19969,8 @@
             "downloads": {
                 "recent": 6,
                 "total": 6
-            }
+            },
+            "original_monthly_downloads": 1635
         },
         "rust:github.com/yusufalper/jwt-laravel-rust": {
             "stars": 0,

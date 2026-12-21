@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-cron",
     "name": "laravel-rust-cron",
     "description": "Rust port of dragonmantank/cron-expression: parse and validate cron expressions and compute run dates with time zones and DST.",
+    "original": "dragonmantank/cron-expression",
     "status": "in-progress",
     "capabilities": [
         "dates-and-calendars"

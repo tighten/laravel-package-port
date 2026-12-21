@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-ga4",
     "name": "jeffersongoncalves-laravel-rust-metrics-ga4",
     "description": "Google Analytics 4 Data API client for Laravel for Rust, with the service account stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-ga4",
     "status": "ported",
     "capabilities": [
         "web-analytics",

@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-countries",
     "name": "github.com/bowerbird-si/laravel-go-countries",
     "description": "Go port of rinvex/countries: country and currency data for 250 countries and territories.",
+    "original": "rinvex/countries",
     "status": "in-progress",
     "capabilities": [
         "money-and-currency",

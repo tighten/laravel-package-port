@@ -4,6 +4,7 @@
     "url": "https://github.com/edulazaro/lararand-rust",
     "name": "lararand",
     "description": "Randomness for Laravel for Rust with the source as a config line: quantum vacuum noise from the ANU, atmospheric noise from random.org, or the system CSPRNG, chained with fallbacks.",
+    "original": "edulazaro/lararand",
     "status": "ported",
     "capabilities": [
         "unique-ids"

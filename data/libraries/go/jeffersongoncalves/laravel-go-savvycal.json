@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-savvycal",
     "name": "github.com/jeffersongoncalves/laravel-go-savvycal",
     "description": "SavvyCal API client for Laravel for Go: scheduling links, slots, events and webhooks.",
+    "original": "jeffersongoncalves/laravel-savvycal",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

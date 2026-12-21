@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-mixpanel-api",
     "name": "github.com/jeffersongoncalves/laravel-go-mixpanel-api",
     "description": "Mixpanel API client for Laravel for Go: track events, set profiles, insights, funnels, retention and raw export.",
+    "original": "jeffersongoncalves/laravel-mixpanel-api",
     "status": "ported",
     "capabilities": [
         "web-analytics",

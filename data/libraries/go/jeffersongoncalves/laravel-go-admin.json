@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-admin",
     "name": "github.com/jeffersongoncalves/laravel-go-admin",
     "description": "A ready-made Admin model for Laravel for Go: an admins table, an admin login beside the user session, an admin-only provider and a cached admin count.",
+    "original": "jeffersongoncalves/laravel-admin",
     "status": "ported",
     "capabilities": [
         "user-administration",

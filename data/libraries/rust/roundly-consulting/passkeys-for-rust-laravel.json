@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/passkeys-for-rust-laravel",
     "name": "passkeys-for-rust-laravel",
     "description": "Passkeys (WebAuthn) for Laravel for Rust: registration and sign-in ceremonies, packed and Apple attestation with a trust ladder, single-use challenges and forward-only sign counters.",
+    "original": "roundly-consulting/passkeys-for-laravel",
     "status": "ported",
     "capabilities": [
         "passkeys"

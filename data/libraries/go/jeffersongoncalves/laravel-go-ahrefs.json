@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ahrefs",
     "name": "github.com/jeffersongoncalves/laravel-go-ahrefs",
     "description": "Ahrefs API v3 client for Laravel for Go: Site Explorer (domain rating, backlinks, referring domains, organic keywords, top pages) and Keywords Explorer.",
+    "original": "jeffersongoncalves/laravel-ahrefs",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

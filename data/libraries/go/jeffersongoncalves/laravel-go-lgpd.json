@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd",
     "description": "LGPD (Brazil) core for Laravel for Go: data categories and legal bases on each personal data column, on the laravel-go-privacy engine.",
+    "original": "jeffersongoncalves/laravel-lgpd",
     "status": "ported",
     "capabilities": [
         "security-audits"

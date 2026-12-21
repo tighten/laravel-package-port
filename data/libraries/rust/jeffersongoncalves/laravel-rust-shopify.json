@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-shopify",
     "name": "laravel-rust-shopify",
     "description": "Shopify Admin API client (REST + GraphQL) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-shopify",
     "status": "ported",
     "capabilities": [
         "api-clients",

@@ -39,8 +39,12 @@ test('it writes packagist stats and keeps old values when a fetch fails', functi
 });
 
 test('library stats read releases, the framework version and a monorepo subdirectory parity manifest', function () {
+    $file = "{$this->directory}/libraries/go/someone/native-auth.json";
+    File::put($file, json_encode([...json_decode(File::get($file), true), 'original' => 'someone/laravel-auth']));
+
     Http::preventStrayRequests();
     Http::fake([
+        'packagist.org/packages/someone/laravel-auth.json' => Http::response(['package' => ['downloads' => ['total' => 9000, 'monthly' => 2500]]]),
         'api.github.com/repos/someone/go-kit/releases/latest' => Http::response(['tag_name' => 'v0.4.0', 'published_at' => '2026-12-01T00:00:00Z']),
         'api.github.com/repos/someone/go-kit' => Http::response(['stargazers_count' => 31, 'archived' => false, 'default_branch' => 'dev', 'created_at' => '2026-11-01T00:00:00Z', 'pushed_at' => '2026-12-01T00:00:00Z']),
         'raw.githubusercontent.com/someone/go-kit/dev/auth/go.mod' => Http::response("module github.com/someone/go-kit/auth\n\nrequire go.laravel.com v0.2.0\n"),
@@ -67,6 +71,7 @@ test('library stats read releases, the framework version and a monorepo subdirec
         'stars' => 31,
         'latest_release' => ['tag' => 'v0.4.0', 'published_at' => '2026-12-01T00:00:00Z'],
         'framework_version' => 'v0.2.0',
+        'original_monthly_downloads' => 2500,
     ])
         ->and($stats['go:github.com/someone/go-kit/auth']['parity'])->toMatchArray(['upstream' => 'acme/popular', 'abilities' => 2, 'covered' => 1, 'planned' => 1])
         ->and($stats)->not->toHaveKey('rust:github.com/acme/popular-rs');

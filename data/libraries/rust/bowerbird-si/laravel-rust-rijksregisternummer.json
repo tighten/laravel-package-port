@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-rijksregisternummer",
     "name": "laravel-rust-rijksregisternummer",
     "description": "Validate, format, parse and create Belgian national register numbers (rijksregisternummer) for Laravel for Rust.",
+    "original": "setbased/rijksregisternummer",
     "status": "in-progress",
     "capabilities": [
         "validation"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-consent",
     "name": "laravel-rust-quebec-consent",
     "description": "Quebec Law 25 consent for Laravel for Rust: append-only consent ledger per purpose, a banner endpoint for visitors and users, and claiming a visitor's choices at login.",
+    "original": "jeffersongoncalves/laravel-quebec-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

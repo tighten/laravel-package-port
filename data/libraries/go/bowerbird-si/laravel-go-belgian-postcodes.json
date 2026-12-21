@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-belgian-postcodes",
     "name": "github.com/bowerbird-si/laravel-go-belgian-postcodes",
     "description": "Go port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities, provinces and regions with lookups both ways, for Laravel for Go.",
+    "original": "optiosteam/belgian-region-zip",
     "status": "in-progress",
     "capabilities": [
         "phone-numbers-and-addresses"

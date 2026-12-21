@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-newsletter",
     "name": "jeffersongoncalves-laravel-rust-newsletter",
     "description": "Newsletters for Laravel for Rust: email groups with double opt-in, signed confirm and unsubscribe links, batched queued sending, UTM tagging, open tracking, scheduling and a webview page.",
+    "original": "jeffersongoncalves/laravel-newsletter",
     "status": "ported",
     "capabilities": [
         "newsletters",

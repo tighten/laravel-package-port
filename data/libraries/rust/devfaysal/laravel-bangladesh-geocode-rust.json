@@ -4,6 +4,7 @@
     "url": "https://github.com/devfaysal/laravel-bangladesh-geocode-rust",
     "name": "laravel-bangladesh-geocode",
     "description": ".",
+    "original": "devfaysal/laravel-bangladesh-geocode",
     "status": "ported",
     "capabilities": [
         "geolocation",

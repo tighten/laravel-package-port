@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog",
     "name": "jeffersongoncalves-laravel-rust-metrics-posthog",
     "description": "PostHog web analytics via HogQL for Laravel for Rust, with credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-posthog",
     "status": "ported",
     "capabilities": [
         "web-analytics",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-meta-ads",
     "name": "github.com/jeffersongoncalves/laravel-go-meta-ads",
     "description": "Meta (Facebook/Instagram) Marketing API client for Laravel for Go: ad accounts, campaigns, insights, ad sets, ads, custom and lookalike audiences.",
+    "original": "jeffersongoncalves/laravel-meta-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

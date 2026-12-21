@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-woocommerce",
     "name": "laravel-rust-woocommerce",
     "description": "WooCommerce REST API v3 client for Laravel for Rust: products, variations, orders, refunds, customers, coupons, webhooks, taxes, gateways, shipping, reports and batch.",
+    "original": "jeffersongoncalves/laravel-woocommerce",
     "status": "ported",
     "capabilities": [
         "api-clients"

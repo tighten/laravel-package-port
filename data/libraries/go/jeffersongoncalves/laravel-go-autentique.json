@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-autentique",
     "name": "github.com/jeffersongoncalves/laravel-go-autentique",
     "description": "Autentique (Brazilian e-signature) GraphQL client for Laravel for Go: documents, signers, folders and signed webhooks.",
+    "original": "jeffersongoncalves/laravel-autentique",
     "status": "ported",
     "capabilities": [
         "api-clients",

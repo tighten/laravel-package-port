@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-github-contributions",
     "name": "laravel-rust-github-contributions",
     "description": "GitHub contribution calendar for Laravel for Rust: GraphQL to heatmap levels, cached, never throws.",
+    "original": "jeffersongoncalves/laravel-github-contributions",
     "status": "ported",
     "capabilities": [
         "api-clients"

@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-countries",
     "name": "laravel-rust-countries",
     "description": "Country data, currencies, flags, geodata, divisions, and validation rules for Laravel for Rust (port of rinvex/countries).",
+    "original": "rinvex/countries",
     "status": "ported",
     "capabilities": [
         "money-and-currency",

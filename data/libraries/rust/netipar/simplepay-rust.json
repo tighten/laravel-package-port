@@ -4,6 +4,7 @@
     "url": "https://github.com/netipar/simplepay-rust",
     "name": "netipar-simplepay",
     "description": "SimplePay online payment integration for Laravel for Rust applications. The Rust port of netipar/simplepay.",
+    "original": "netipar/simplepay",
     "status": "ported",
     "capabilities": [
         "payments"

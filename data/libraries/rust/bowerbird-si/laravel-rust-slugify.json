@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-slugify",
     "name": "laravel-rust-slugify",
     "description": "Multilingual URL slug generator with language rulesets for Laravel for Rust (port of cocur/slugify).",
+    "original": "cocur/slugify",
     "status": "in-progress",
     "capabilities": [
         "slugs"

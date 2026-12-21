@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-fake-cartoons",
     "name": "github.com/jeffersongoncalves/laravel-go-fake-cartoons",
     "description": "Cartoon company names (Planet Express, Krusty Krab, ACME...) for Laravel for Go model factories.",
+    "original": "jeffersongoncalves/laravel-fake-cartoons",
     "status": "ported",
     "capabilities": [
         "testing"

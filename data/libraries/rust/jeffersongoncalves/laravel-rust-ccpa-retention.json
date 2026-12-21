@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention",
     "name": "laravel-rust-ccpa-retention",
     "description": "CCPA retention for Laravel for Rust: anonymize personal information when its retention period ends, with tombstones and re-apply after a restore.",
+    "original": "jeffersongoncalves/laravel-ccpa-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

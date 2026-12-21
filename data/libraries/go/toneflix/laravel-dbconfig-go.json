@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-dbconfig-go",
     "name": "github.com/toneflix/laravel-dbconfig-go",
     "description": "Laravel for Go port of toneflix/laravel-dbconfig.",
+    "original": "toneflix/laravel-dbconfig",
     "status": "ported",
     "capabilities": [
         "app-settings"

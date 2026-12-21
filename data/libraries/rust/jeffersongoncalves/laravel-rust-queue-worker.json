@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-queue-worker",
     "name": "laravel-rust-queue-worker",
     "description": "Queue hub for Laravel for Rust: receives jobs from other apps over HTTP and runs each one in its PHP or Rust app, with retries and deduplication.",
+    "original": "jeffersongoncalves/laravel-queue-worker",
     "status": "ported",
     "capabilities": [
         "message-queues"

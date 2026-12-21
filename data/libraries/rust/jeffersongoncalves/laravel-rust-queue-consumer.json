@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-queue-consumer",
     "name": "laravel-rust-queue-consumer",
     "description": "Queue driver for Laravel for Rust that hands jobs to a queue hub over HTTP; the hub runs each job back through queue:work.",
+    "original": "jeffersongoncalves/laravel-queue-consumer",
     "status": "ported",
     "capabilities": [
         "message-queues"

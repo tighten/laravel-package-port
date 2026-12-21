@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ahrefs",
     "name": "laravel-rust-ahrefs",
     "description": "Ahrefs API v3 client for Laravel for Rust: domain rating, backlinks, referring domains, organic keywords, top pages, keyword overview and suggestions, SERP overview.",
+    "original": "jeffersongoncalves/laravel-ahrefs",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

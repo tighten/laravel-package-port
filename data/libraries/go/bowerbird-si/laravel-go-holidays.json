@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-holidays",
     "name": "github.com/bowerbird-si/laravel-go-holidays",
     "description": "Public holidays and working-day calculations for many countries and regions for Laravel for Go (port of azuyalabs/yasumi).",
+    "original": "azuyalabs/yasumi",
     "status": "in-progress",
     "capabilities": [
         "dates-and-calendars"

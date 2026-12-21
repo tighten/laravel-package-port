@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/forms-for-rust-laravel",
     "name": "forms-for-rust-laravel",
     "description": "Dynamic forms for Laravel for Rust with groups, fields, conditional visibility, stored validation rules, drafts, file uploads and approval reviews.",
+    "original": "roundly-consulting/forms-for-laravel",
     "status": "ported",
     "capabilities": [
         "validation",

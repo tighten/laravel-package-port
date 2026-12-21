@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-country-names",
     "name": "github.com/bowerbird-si/laravel-go-country-names",
     "description": "The country of every Laravel-Lang locale, named in its own language and in every display locale, for Laravel for Go (port of laravel-lang/native-country-names).",
+    "original": "laravel-lang/native-country-names",
     "status": "in-progress",
     "capabilities": [
         "translations"

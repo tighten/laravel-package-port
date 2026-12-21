@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-json-schema",
     "name": "github.com/bowerbird-si/laravel-go-json-schema",
     "description": "JSON Schema validation for drafts 3 to 2019-09 with $ref resolution for Laravel for Go (port of justinrainbow/json-schema).",
+    "original": "justinrainbow/json-schema",
     "status": "in-progress",
     "capabilities": [
         "validation"

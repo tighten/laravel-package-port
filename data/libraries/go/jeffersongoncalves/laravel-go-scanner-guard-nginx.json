@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx",
     "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx",
     "description": "Nginx denylist sink for Laravel for Go Scanner Guard: writes banned IPs as nginx deny lines and reloads nginx.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-nginx",
     "status": "ported",
     "capabilities": [
         "bot-protection"

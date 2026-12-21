@@ -4,6 +4,7 @@
     "url": "https://github.com/tomschlick/laravel-go-request-migrations",
     "name": "github.com/tomschlick/laravel-go-request-migrations",
     "description": "HTTP Request Migrations for API Versioning in Laravel for Go.",
+    "original": "tomschlick/request-migrations",
     "status": "ported",
     "capabilities": [
         "rest-apis"

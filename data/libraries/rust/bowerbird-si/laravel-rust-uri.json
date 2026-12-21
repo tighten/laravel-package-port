@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-uri",
     "name": "laravel-rust-uri",
     "description": "RFC 3986/3987 URI parsing, normalisation and resolution with RFC 6570 templates for Laravel for Rust (port of league/uri).",
+    "original": "league/uri",
     "status": "in-progress",
     "capabilities": [
         "api-clients"

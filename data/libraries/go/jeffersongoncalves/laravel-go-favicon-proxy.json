@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-favicon-proxy",
     "name": "github.com/jeffersongoncalves/laravel-go-favicon-proxy",
     "description": "Same-origin favicon proxy for Laravel for Go: raster-only, size-capped, cached hits and misses, transparent PNG fallback.",
+    "original": "jeffersongoncalves/laravel-favicon-proxy",
     "status": "ported",
     "capabilities": [
         "image-processing"

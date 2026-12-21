@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-retention",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-retention",
     "description": "Quebec Law 25 retention for Laravel for Go: anonymize personal data once its retention period ends.",
+    "original": "jeffersongoncalves/laravel-quebec-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

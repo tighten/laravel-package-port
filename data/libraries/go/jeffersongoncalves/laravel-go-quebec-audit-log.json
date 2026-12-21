@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-audit-log",
     "description": "Quebec Law 25 audit trail for Laravel for Go: hash-chained, append-only log of personal data access.",
+    "original": "jeffersongoncalves/laravel-quebec-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

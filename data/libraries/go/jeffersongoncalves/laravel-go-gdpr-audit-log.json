@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-audit-log",
     "description": "GDPR audit trail (Arts. 5(2), 30, 32) for Laravel for Go: hash-chained log of who touched personal data.",
+    "original": "jeffersongoncalves/laravel-gdpr-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

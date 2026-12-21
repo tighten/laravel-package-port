@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-wordpress",
     "name": "laravel-rust-wordpress",
     "description": "WordPress REST API v2 client for Laravel for Rust: posts, pages, media uploads, categories, tags, comments and users with application passwords.",
+    "original": "jeffersongoncalves/laravel-wordpress",
     "status": "ported",
     "capabilities": [
         "api-clients"

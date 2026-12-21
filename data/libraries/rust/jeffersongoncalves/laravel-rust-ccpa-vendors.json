@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors",
     "name": "laravel-rust-ccpa-vendors",
     "description": "CCPA/CPRA vendor register for Laravel for Rust: service providers, contractors and third parties, contract terms per role, reviews and offboarding.",
+    "original": "jeffersongoncalves/laravel-ccpa-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

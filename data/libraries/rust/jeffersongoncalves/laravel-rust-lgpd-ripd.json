@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd",
     "name": "laravel-rust-lgpd-ripd",
     "description": "LGPD data protection impact assessments (RIPD, art. 38) for Laravel for Rust: scored risks with LINDDUN threats, residual risk, approval, periodic review and candidates.",
+    "original": "jeffersongoncalves/laravel-lgpd-ripd",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-notices",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-notices",
     "description": "CCPA/CPRA notices for Laravel for Go: privacy policy, notice at collection and opt-out links in English and Spanish.",
+    "original": "jeffersongoncalves/laravel-ccpa-notices",
     "status": "ported",
     "capabilities": [
         "security-audits"

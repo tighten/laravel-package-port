@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-cookie-consent",
     "name": "jeffersongoncalves-laravel-rust-cookie-consent",
     "description": "Cookie consent banner for Laravel for Rust, configured from the database, with Consent Mode v2, script blocking and Global Privacy Control.",
+    "original": "jeffersongoncalves/laravel-cookie-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

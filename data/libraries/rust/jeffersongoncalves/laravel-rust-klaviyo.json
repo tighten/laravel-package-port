@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-klaviyo",
     "name": "laravel-rust-klaviyo",
     "description": "Klaviyo API client for Laravel for Rust: profiles, lists and list membership, events, campaigns, flows, metrics, segments and templates.",
+    "original": "jeffersongoncalves/laravel-klaviyo",
     "status": "ported",
     "capabilities": [
         "newsletters",

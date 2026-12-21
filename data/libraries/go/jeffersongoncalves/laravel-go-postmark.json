@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-postmark",
     "name": "github.com/jeffersongoncalves/laravel-go-postmark",
     "description": "Postmark API client for Laravel for Go: send (single, template, batch), templates, bounces, messages, stats and suppressions.",
+    "original": "jeffersongoncalves/laravel-postmark",
     "status": "ported",
     "capabilities": [
         "email"

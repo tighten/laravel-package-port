@@ -4,6 +4,7 @@
     "url": "https://github.com/Appforge-Solution/laravel-rust-cib-payment",
     "name": "laravel-cib-payment",
     "description": "CIB Bank PayNow hosted checkout and Mastercard Gateway (MPGS) payments with a Laravel for Rust provider.",
+    "original": "appforge-solution/laravel-cib-payment",
     "status": "ported",
     "capabilities": [
         "payments"

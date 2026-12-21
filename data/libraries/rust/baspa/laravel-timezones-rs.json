@@ -4,6 +4,7 @@
     "url": "https://github.com/baspa/laravel-timezones-rs",
     "name": "laravel-timezones",
     "description": "Timezone dropdowns for Laravel for Rust: DST-aware timezone lists grouped by continent, a <select> view, and validation rules.",
+    "original": "baspa/laravel-timezones",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

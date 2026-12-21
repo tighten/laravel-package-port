@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-buffer",
     "name": "github.com/jeffersongoncalves/laravel-go-buffer",
     "description": "Buffer API client for Laravel for Go: user, profiles and schedules, pending and sent updates, and creating, sharing, deleting and shuffling posts.",
+    "original": "jeffersongoncalves/laravel-buffer",
     "status": "ported",
     "capabilities": [
         "api-clients"

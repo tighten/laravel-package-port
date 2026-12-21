@@ -4,6 +4,7 @@
     "url": "https://github.com/jakub-lipinski/oxidize-for-laravel",
     "name": "oxidize-laravel",
     "description": "Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.",
+    "original": "jakub-lipinski/oxidize-for-laravel",
     "status": "ported",
     "capabilities": [
         "application-architecture"

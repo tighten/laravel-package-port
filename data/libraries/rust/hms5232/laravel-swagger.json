@@ -4,6 +4,7 @@
     "url": "https://github.com/hms5232/laravel-swagger-rs",
     "name": "laravel-swagger",
     "description": "Serves OpenAPI JSON or YAML files with Swagger UI and Swagger Editor in Laravel for Rust.",
+    "original": "hms5232/laravel-swagger",
     "status": "ported",
     "capabilities": [
         "api-documentation"

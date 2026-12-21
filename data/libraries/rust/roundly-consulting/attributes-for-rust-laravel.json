@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/attributes-for-rust-laravel",
     "name": "attributes-for-rust-laravel",
     "description": "Typed key/value attributes on any Laravel for Rust model: definitions, validation, uniqueness, encryption, query filters and history.",
+    "original": "roundly-consulting/attributes-for-laravel",
     "status": "ported",
     "capabilities": [
         "data-objects",

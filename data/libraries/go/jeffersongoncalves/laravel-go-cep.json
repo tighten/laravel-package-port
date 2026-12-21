@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-cep",
     "name": "github.com/jeffersongoncalves/laravel-go-cep",
     "description": "Brazilian CEP lookup for Laravel for Go: BrasilAPI, ViaCEP and AwesomeAPI fallback chain, sanitized input and a per-process cache.",
+    "original": "jeffersongoncalves/laravel-cep",
     "status": "ported",
     "capabilities": [
         "phone-numbers-and-addresses"

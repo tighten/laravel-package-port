@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-incidents",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-incidents",
     "description": "LGPD security incidents for Laravel for Go: risk assessment, ANPD and data subject notices within 3 business days (Brazilian holidays skipped), overdue list.",
+    "original": "jeffersongoncalves/laravel-lgpd-incidents",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-tolt",
     "name": "laravel-rust-tolt",
     "description": "Tolt affiliate API client (partners, links, commissions, transactions) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-tolt",
     "status": "ported",
     "capabilities": [
         "api-clients"

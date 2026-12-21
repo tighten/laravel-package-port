@@ -4,6 +4,7 @@
     "url": "https://github.com/edulazaro/laracards-rust",
     "name": "laracards",
     "description": "Editorial social cards and blog covers for Laravel for Rust, rendered natively from SVG templates.",
+    "original": "edulazaro/laracards",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

@@ -21,6 +21,11 @@
         },
         "description": { "type": "string" },
         "status": { "type": "string", "enum": ["ported", "in-progress"], "default": "ported" },
+        "original": {
+            "description": "The Composer package it ports, when that package has no file in data/packages/ (for one that does, add a port-of relation). The library is only listed while the package has at least 1,000 monthly Packagist downloads.",
+            "type": "string",
+            "pattern": "^[a-z0-9]([_.-]?[a-z0-9]+)*/[a-z0-9]([_.-]?[a-z0-9]+)*$"
+        },
         "official": {
             "description": "true when the original author of the related PHP package made it",
             "type": "boolean",

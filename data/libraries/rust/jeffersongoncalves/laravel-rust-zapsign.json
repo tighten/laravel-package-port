@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-zapsign",
     "name": "laravel-rust-zapsign",
     "description": "ZapSign e-signature client for Laravel for Rust: documents, templates, signers, batch signing and webhooks.",
+    "original": "jeffersongoncalves/laravel-zapsign",
     "status": "ported",
     "capabilities": [
         "api-clients",

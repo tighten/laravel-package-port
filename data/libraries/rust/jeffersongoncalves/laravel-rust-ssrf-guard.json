@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard",
     "name": "laravel-rust-ssrf-guard",
     "description": "SSRF guard for Laravel for Rust: public IPs only, DNS pinned per hop, redirects re-checked, response size capped.",
+    "original": "jeffersongoncalves/laravel-ssrf-guard",
     "status": "ported",
     "capabilities": [
         "web-crawling"

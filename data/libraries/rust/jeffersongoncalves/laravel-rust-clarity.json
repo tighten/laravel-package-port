@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-clarity",
     "name": "jeffersongoncalves-laravel-rust-clarity",
     "description": "Microsoft Clarity tracking script for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-clarity",
     "status": "ported",
     "capabilities": [
         "web-analytics"

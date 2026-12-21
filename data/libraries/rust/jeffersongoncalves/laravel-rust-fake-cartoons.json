@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons",
     "name": "laravel-rust-fake-cartoons",
     "description": "Cartoon company names for Laravel for Rust model factories: fake.cartoon_company().",
+    "original": "jeffersongoncalves/laravel-fake-cartoons",
     "status": "ported",
     "capabilities": [
         "testing"

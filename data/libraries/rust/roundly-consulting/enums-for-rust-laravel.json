@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/enums-for-rust-laravel",
     "name": "enums-for-rust-laravel",
     "description": "Label, option, lookup and presentation helpers for Rust enums in Laravel for Rust apps, with labels translated in en and sk.",
+    "original": "roundly-consulting/enums-for-laravel",
     "status": "ported",
     "capabilities": [
         "enums-and-states"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-tolt",
     "name": "github.com/jeffersongoncalves/laravel-go-tolt",
     "description": "Tolt affiliate API client for Laravel for Go: programs, partners, customers, clicks, links, commissions, transactions and promotion codes.",
+    "original": "jeffersongoncalves/laravel-tolt",
     "status": "ported",
     "capabilities": [
         "api-clients"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors",
     "name": "laravel-rust-us-privacy-minors",
     "description": "Minors under the US state privacy laws for Laravel for Rust: age assurance that expires, consent for targeted advertising and sale under each state's minor age, parent consent under 13, banned under 18 in Maryland, adult-only middleware.",
+    "original": "jeffersongoncalves/laravel-us-privacy-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

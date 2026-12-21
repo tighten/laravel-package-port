@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/options-for-rust-laravel",
     "name": "options-for-rust-laravel",
     "description": "Typed global and per-model options for Laravel for Rust: owner-scoped settings with PHP-compatible casts, encryption, two-level caching, groups, observers, authorization and import/export.",
+    "original": "roundly-consulting/options-for-laravel",
     "status": "ported",
     "capabilities": [
         "app-settings"

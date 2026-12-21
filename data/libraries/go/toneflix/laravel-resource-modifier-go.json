@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-resource-modifier-go",
     "name": "github.com/toneflix/laravel-resource-modifier-go",
     "description": "Laravel for Go port of toneflix/laravel-resource-modifier.",
+    "original": "toneflix/laravel-resource-modifier",
     "status": "ported",
     "capabilities": [
         "rest-apis",

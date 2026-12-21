@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-benefit",
     "name": "github.com/jeffersongoncalves/laravel-go-benefit",
     "description": "Translatable benefits for Laravel for Go: name and description stored as locale JSON maps, a unique slug and locale fallback.",
+    "original": "jeffersongoncalves/laravel-benefit",
     "status": "ported",
     "capabilities": [
         "translatable-models"

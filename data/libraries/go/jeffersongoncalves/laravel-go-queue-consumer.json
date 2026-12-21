@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-queue-consumer",
     "name": "github.com/jeffersongoncalves/laravel-go-queue-consumer",
     "description": "A hub queue connection for Laravel for Go: jobs are sent to a queue hub, which runs the app when each one is due.",
+    "original": "jeffersongoncalves/laravel-queue-consumer",
     "status": "ported",
     "capabilities": [
         "message-queues"

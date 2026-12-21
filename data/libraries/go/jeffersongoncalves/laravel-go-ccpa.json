@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa",
     "description": "CCPA/CPRA core for Laravel for Go: PI categories, sensitive data, sold and shared flags on each column, on laravel-go-privacy.",
+    "original": "jeffersongoncalves/laravel-ccpa",
     "status": "ported",
     "capabilities": [
         "security-audits"

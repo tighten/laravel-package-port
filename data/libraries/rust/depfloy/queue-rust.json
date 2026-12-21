@@ -4,6 +4,7 @@
     "url": "https://github.com/depfloy/queue-rust",
     "name": "depfloy-queue",
     "description": "Laravel for Rust queue depth and job outcomes for the Depfloy queue manager.",
+    "original": "depfloy/queue",
     "status": "ported",
     "capabilities": [
         "message-queues",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-testimonial",
     "name": "jeffersongoncalves-laravel-rust-testimonial",
     "description": "Customer testimonials for Laravel for Rust: name, role, company, avatar and rating with translatable content stored as a locale JSON map, active and ordered scopes and locale fallback.",
+    "original": "jeffersongoncalves/laravel-testimonial",
     "status": "ported",
     "capabilities": [
         "translatable-models"

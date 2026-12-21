@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-knowledge-base",
     "name": "github.com/jeffersongoncalves/laravel-go-knowledge-base",
     "description": "Multilingual knowledge base for Laravel for Go: categories, articles, versions, audiences, help center and assets.",
+    "original": "jeffersongoncalves/laravel-knowledge-base",
     "status": "ported",
     "capabilities": [
         "support-tickets"

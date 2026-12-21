@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-mention-me",
     "name": "laravel-rust-mention-me",
     "description": "Mention Me referral API client (offers, referrals, rewards, referees) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-mention-me",
     "status": "ported",
     "capabilities": [
         "api-clients"

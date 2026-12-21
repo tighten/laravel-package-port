@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-beehiiv",
     "name": "laravel-rust-beehiiv",
     "description": "Beehiiv API v2 client for Laravel for Rust: publications, subscriptions, posts, segments, automations and the referral program.",
+    "original": "jeffersongoncalves/laravel-beehiiv",
     "status": "ported",
     "capabilities": [
         "newsletters",

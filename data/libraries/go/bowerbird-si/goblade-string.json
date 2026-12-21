@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/goblade-string",
     "name": "github.com/bowerbird-si/goblade-string",
     "description": "Go port of wpb/string-blade-compiler: render Blade templates from strings with goblade and Laravel for Go.",
+    "original": "wpb/string-blade-compiler",
     "status": "in-progress",
     "capabilities": [
         "templating"

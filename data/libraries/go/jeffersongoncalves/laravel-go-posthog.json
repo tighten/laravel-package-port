@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-posthog",
     "name": "github.com/jeffersongoncalves/laravel-go-posthog",
     "description": "PostHog client for Laravel for Go: event capture, identify, feature flags, HogQL, insights and session recordings.",
+    "original": "jeffersongoncalves/laravel-posthog",
     "status": "ported",
     "capabilities": [
         "web-analytics",

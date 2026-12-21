@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-settings-discord-logger",
     "name": "github.com/jeffersongoncalves/laravel-go-settings-discord-logger",
     "description": "Manage laravel-go-discord-logger from the database: webhooks, level, mentions, dedup and rate limits shared with the PHP app.",
+    "original": "jeffersongoncalves/laravel-settings-discord-logger",
     "status": "ported",
     "capabilities": [
         "chat-notifications",

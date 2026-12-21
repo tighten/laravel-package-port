@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors",
     "name": "laravel-rust-lgpd-minors",
     "description": "Children and adolescents online (ECA Digital, Lei 15.211/2025) for Laravel for Rust: age assurance by band, guardian links, protective defaults, suspensions with appeal, middleware.",
+    "original": "jeffersongoncalves/laravel-lgpd-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

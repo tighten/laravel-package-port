@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-pirsch",
     "name": "github.com/jeffersongoncalves/laravel-go-pirsch",
     "description": "Pirsch Analytics script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-pirsch",
     "status": "ported",
     "capabilities": [
         "web-analytics"

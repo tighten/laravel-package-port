@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare",
     "name": "laravel-rust-scanner-guard-cloudflare",
     "description": "Cloudflare denylist sink for laravel-rust-scanner-guard: keeps a Custom IP List in sync with the bans, blocked at the edge by a WAF rule.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-cloudflare",
     "status": "ported",
     "capabilities": [
         "bot-protection"

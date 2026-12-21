@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-consent",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-consent",
     "description": "LGPD consent for Laravel for Go: a cookie banner endpoint recording users' and visitors' choices in the privacy engine's append-only ledger, claimed on login.",
+    "original": "jeffersongoncalves/laravel-lgpd-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out",
     "name": "laravel-rust-ccpa-opt-out",
     "description": "CCPA/CPRA opt-outs for Laravel for Rust: Do Not Sell or Share and Limit Sensitive PI ledger, Global Privacy Control, 12-month re-ask, visitor endpoint.",
+    "original": "jeffersongoncalves/laravel-ccpa-opt-out",
     "status": "ported",
     "capabilities": [
         "web-analytics"

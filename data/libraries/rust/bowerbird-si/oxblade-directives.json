@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/oxblade-directives",
     "name": "oxblade-directives",
     "description": "Rust port of appstract/laravel-blade-directives: handy extra Blade directives for oxblade and Laravel for Rust.",
+    "original": "appstract/laravel-blade-directives",
     "status": "in-progress",
     "capabilities": [
         "templating"

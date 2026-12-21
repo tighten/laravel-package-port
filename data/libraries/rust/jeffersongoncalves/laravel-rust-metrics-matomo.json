@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo",
     "name": "jeffersongoncalves-laravel-rust-metrics-matomo",
     "description": "Matomo Reporting API client for Laravel for Rust, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-matomo",
     "status": "ported",
     "capabilities": [
         "web-analytics",

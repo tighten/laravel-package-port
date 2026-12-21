@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-optimizely",
     "name": "laravel-rust-optimizely",
     "description": "Optimizely REST API v2 client for Laravel for Rust: projects, experiments and results, campaigns, audiences, events and pages.",
+    "original": "jeffersongoncalves/laravel-optimizely",
     "status": "ported",
     "capabilities": [
         "feature-flags",

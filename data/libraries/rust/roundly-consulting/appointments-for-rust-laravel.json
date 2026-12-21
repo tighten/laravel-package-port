@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/appointments-for-rust-laravel",
     "name": "appointments-for-rust-laravel",
     "description": "Appointments for Laravel for Rust models: a booking builder, time zones, recurrence, conflict prevention, participants, ICS export, approvals and reviews.",
+    "original": "roundly-consulting/appointments-for-laravel",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars"

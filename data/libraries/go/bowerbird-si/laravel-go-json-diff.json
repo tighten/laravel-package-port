@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-json-diff",
     "name": "github.com/bowerbird-si/laravel-go-json-diff",
     "description": "JSON diff with RFC 6902 patches, RFC 7396 merge patches and RFC 6901 pointers for Laravel for Go (port of swaggest/json-diff).",
+    "original": "swaggest/json-diff",
     "status": "ported",
     "capabilities": [
         "rest-apis"

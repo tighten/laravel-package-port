@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-customer-io",
     "name": "laravel-rust-customer-io",
     "description": "Customer.io client for Laravel for Rust: Track API (identify, events) and App API (campaigns, transactional email).",
+    "original": "jeffersongoncalves/laravel-customer-io",
     "status": "ported",
     "capabilities": [
         "newsletters",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-partnerstack",
     "name": "laravel-rust-partnerstack",
     "description": "PartnerStack v2 API client (partnerships, customers, transactions, deals, leads) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-partnerstack",
     "status": "ported",
     "capabilities": [
         "api-clients"

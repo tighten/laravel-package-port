@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-meta-ads",
     "name": "laravel-rust-meta-ads",
     "description": "Meta (Facebook/Instagram) Marketing API client for Laravel for Rust: campaigns, insights, ad sets, ads, audiences.",
+    "original": "jeffersongoncalves/laravel-meta-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

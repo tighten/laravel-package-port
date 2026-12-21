@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-adobe-analytics",
     "name": "github.com/jeffersongoncalves/laravel-go-adobe-analytics",
     "description": "Adobe Analytics 2.0 API client for Laravel for Go: report suites, dimensions, metrics, segments and reports, with cached IMS server-to-server tokens.",
+    "original": "jeffersongoncalves/laravel-adobe-analytics",
     "status": "ported",
     "capabilities": [
         "web-analytics",

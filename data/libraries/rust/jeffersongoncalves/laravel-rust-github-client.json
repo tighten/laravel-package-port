@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-github-client",
     "name": "laravel-rust-github-client",
     "description": "Small GitHub client for Laravel for Rust: tri-state repo probe, branches, version branches, manifests and rate limits.",
+    "original": "jeffersongoncalves/laravel-github-client",
     "status": "ported",
     "capabilities": [
         "api-clients"

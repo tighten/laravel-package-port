@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-trustpilot",
     "name": "laravel-rust-trustpilot",
     "description": "Trustpilot REST API client (reviews, invitations, replies, tags) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-trustpilot",
     "status": "ported",
     "capabilities": [
         "api-clients"

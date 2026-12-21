@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-holidays",
     "name": "laravel-rust-holidays",
     "description": "Public holidays and working-day calculations for many countries and regions for Laravel for Rust (port of azuyalabs/yasumi).",
+    "original": "azuyalabs/yasumi",
     "status": "in-progress",
     "capabilities": [
         "dates-and-calendars"

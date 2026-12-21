@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-dub",
     "name": "github.com/jeffersongoncalves/laravel-go-dub",
     "description": "Dub.co API client for Laravel for Go: short links (create, list, update, delete, bulk create) and click analytics by country and device.",
+    "original": "jeffersongoncalves/laravel-dub",
     "status": "ported",
     "capabilities": [
         "web-analytics",

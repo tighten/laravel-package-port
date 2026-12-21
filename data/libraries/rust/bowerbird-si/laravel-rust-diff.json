@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-diff",
     "name": "laravel-rust-diff",
     "description": "Rust port of sebastian/diff: Myers line diff, unified diff output builders and unified diff parser for Laravel for Rust.",
+    "original": "sebastian/diff",
     "status": "in-progress",
     "capabilities": [
         "testing"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads",
     "name": "laravel-rust-tiktok-ads",
     "description": "TikTok Marketing API client for Laravel for Rust: advertisers, campaigns, ad groups, reports and audiences.",
+    "original": "jeffersongoncalves/laravel-tiktok-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-page-visits",
     "name": "laravel-rust-page-visits",
     "description": "Page-view tracking for Laravel for Rust: device, browser, geo, referer and UTM capture, bot filtering and daily stats.",
+    "original": "jeffersongoncalves/laravel-page-visits",
     "status": "ported",
     "capabilities": [
         "web-analytics"

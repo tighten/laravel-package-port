@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-country-names",
     "name": "laravel-rust-country-names",
     "description": "The country of every Laravel-Lang locale, named in its own language and in every other locale, for Laravel for Rust (port of laravel-lang/native-country-names).",
+    "original": "laravel-lang/native-country-names",
     "status": "ported",
     "capabilities": [
         "translations"

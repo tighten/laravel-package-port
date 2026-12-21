@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-beehiiv",
     "name": "github.com/jeffersongoncalves/laravel-go-beehiiv",
     "description": "beehiiv API v2 client for Laravel for Go: publications, subscriptions, posts, segments, automations and the referral program.",
+    "original": "jeffersongoncalves/laravel-beehiiv",
     "status": "ported",
     "capabilities": [
         "newsletters",

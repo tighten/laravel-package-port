@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gtm",
     "name": "jeffersongoncalves-laravel-rust-gtm",
     "description": "Google Tag Manager snippets for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-gtm",
     "status": "ported",
     "capabilities": [
         "web-analytics"

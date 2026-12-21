@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-posthog",
     "name": "laravel-rust-posthog",
     "description": "PostHog client for Laravel for Rust: capture, identify, feature flags, persons, HogQL and insights.",
+    "original": "jeffersongoncalves/laravel-posthog",
     "status": "ported",
     "capabilities": [
         "web-analytics",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia",
     "name": "laravel-rust-gdpr-dpia",
     "description": "GDPR data protection impact assessments (Art. 35) for Laravel for Rust: scored risks, LINDDUN threats, prior consultation, approval, periodic review.",
+    "original": "jeffersongoncalves/laravel-gdpr-dpia",
     "status": "ported",
     "capabilities": [
         "security-audits"

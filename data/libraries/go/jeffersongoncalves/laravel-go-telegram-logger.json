@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-telegram-logger",
     "name": "github.com/jeffersongoncalves/laravel-go-telegram-logger",
     "description": "Send Laravel for Go logs to Telegram: grouping, dedup, rate limits, redaction, per-level chats and topics.",
+    "original": "jeffersongoncalves/laravel-telegram-logger",
     "status": "ported",
     "capabilities": [
         "chat-notifications",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-favicon",
     "name": "laravel-rust-favicon",
     "description": "Favicon set for Laravel for Rust: /favicon.ico and /browserconfig.xml routes plus icon, Apple touch and msapplication head tags from the Vite build.",
+    "original": "jeffersongoncalves/laravel-favicon",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags"

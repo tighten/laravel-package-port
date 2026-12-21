@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-html-to-markdown",
     "name": "laravel-rust-html-to-markdown",
     "description": "Rust port of league/html-to-markdown: extensible HTML to Markdown converter for Laravel for Rust.",
+    "original": "league/html-to-markdown",
     "status": "ported",
     "capabilities": [
         "templating"

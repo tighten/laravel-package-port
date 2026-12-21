@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-intercom",
     "name": "github.com/jeffersongoncalves/laravel-go-intercom",
     "description": "Intercom REST API client for Laravel for Go: contacts, conversations, messages, companies, tags and events.",
+    "original": "jeffersongoncalves/laravel-intercom",
     "status": "ported",
     "capabilities": [
         "api-clients",

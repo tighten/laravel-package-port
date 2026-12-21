@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr",
     "name": "laravel-rust-gdpr",
     "description": "GDPR core for Laravel for Rust: data categories, lawful bases (Art. 6) and personal data declarations on the privacy engine.",
+    "original": "jeffersongoncalves/laravel-gdpr",
     "status": "ported",
     "capabilities": [
         "security-audits"

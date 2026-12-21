@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments",
     "name": "laravel-rust-ccpa-risk-assessments",
     "description": "CCPA/CPRA risk assessments for Laravel for Rust: scored risks, residual risk, reviewer opinion, approval, review every three years, CPPA submission and candidates.",
+    "original": "jeffersongoncalves/laravel-ccpa-risk-assessments",
     "status": "ported",
     "capabilities": [
         "security-audits"

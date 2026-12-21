@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-cookie-consent",
     "name": "github.com/jeffersongoncalves/laravel-go-cookie-consent",
     "description": "Cookie consent banner for Laravel for Go, configured from the database: Consent Mode v2, script blocking, GPC and a cookie policy table.",
+    "original": "jeffersongoncalves/laravel-cookie-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

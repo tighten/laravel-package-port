@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec",
     "description": "Quebec Law 25 core for Laravel for Go: sensitive, outside-Quebec and profiling flags on each column, on laravel-go-privacy.",
+    "original": "jeffersongoncalves/laravel-quebec",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/two-factor-for-rust-laravel",
     "name": "two-factor-for-rust-laravel",
     "description": "Native RFC 6238 TOTP two-factor authentication for Laravel for Rust: encrypted secrets, single-use recovery codes and replay protection, wire-compatible with two-factor-for-laravel.",
+    "original": "roundly-consulting/two-factor-for-laravel",
     "status": "ported",
     "capabilities": [
         "two-factor-authentication"

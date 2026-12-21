@@ -4,6 +4,7 @@
     "url": "https://github.com/yungifez/april-ui-rust",
     "name": "april-ui-rust",
     "description": "April UI components for Laravel for Rust and MiniJinja. Initial POC.",
+    "original": "yungifez/april-ui",
     "status": "in-progress",
     "capabilities": [
         "ui-components"

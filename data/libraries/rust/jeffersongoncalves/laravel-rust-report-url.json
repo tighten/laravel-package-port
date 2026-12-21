@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-report-url",
     "name": "laravel-rust-report-url",
     "description": "Expiring, signed download links for generated reports in Laravel for Rust (owner-only access, daily prune).",
+    "original": "jeffersongoncalves/laravel-report-url",
     "status": "ported",
     "capabilities": [
         "file-storage"

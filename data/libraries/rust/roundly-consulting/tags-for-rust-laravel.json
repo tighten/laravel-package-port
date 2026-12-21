@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/tags-for-rust-laravel",
     "name": "tags-for-rust-laravel",
     "description": "Typed tags for Laravel for Rust models with per-locale names and slugs, trees, scopes, merges and a JSON API.",
+    "original": "roundly-consulting/tags-for-laravel",
     "status": "ported",
     "capabilities": [
         "tags"

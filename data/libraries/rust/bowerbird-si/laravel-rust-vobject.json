@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-vobject",
     "name": "laravel-rust-vobject",
     "description": "iCalendar and vCard parsing, validation, conversion and recurrence expansion for Laravel for Rust (port of sabre/vobject).",
+    "original": "sabre/vobject",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars"

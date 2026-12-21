@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-dub",
     "name": "laravel-rust-dub",
     "description": "Dub.co API client for Laravel for Rust: short links (create, list, info, update, delete, bulk) and click analytics by country and device.",
+    "original": "jeffersongoncalves/laravel-dub",
     "status": "ported",
     "capabilities": [
         "redirects",

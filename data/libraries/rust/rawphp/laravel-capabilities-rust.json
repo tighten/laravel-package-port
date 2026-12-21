@@ -4,6 +4,7 @@
     "url": "https://github.com/rawphp/laravel-capabilities-rust",
     "name": "laravel-capabilities",
     "description": "Capability bus for Laravel for Rust: define an operation once with typed input and output, then run it over a versioned HTTP API, in process or from an Artisan command, with authorization, idempotency and an audit log.",
+    "original": "rawphp/laravel-capabilities",
     "status": "ported",
     "capabilities": [
         "application-architecture",

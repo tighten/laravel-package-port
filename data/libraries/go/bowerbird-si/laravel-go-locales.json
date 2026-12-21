@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-locales",
     "name": "github.com/bowerbird-si/laravel-go-locales",
     "description": "Available, installed and protected locales, locale aliases, and native and localized locale names for Laravel for Go (port of laravel-lang/locales, locale-list and native-locale-names).",
+    "original": "laravel-lang/locales",
     "status": "in-progress",
     "capabilities": [
         "translations"

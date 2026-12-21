@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-plausible",
     "name": "github.com/jeffersongoncalves/laravel-go-plausible",
     "description": "Plausible Analytics script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-plausible",
     "status": "ported",
     "capabilities": [
         "web-analytics"

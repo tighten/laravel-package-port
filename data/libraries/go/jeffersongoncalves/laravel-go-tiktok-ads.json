@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-tiktok-ads",
     "name": "github.com/jeffersongoncalves/laravel-go-tiktok-ads",
     "description": "TikTok Marketing API client for Laravel for Go: campaigns, ad groups, integrated reports and custom audiences.",
+    "original": "jeffersongoncalves/laravel-tiktok-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-telegram-logger",
     "name": "laravel-rust-telegram-logger",
     "description": "Send Laravel for Rust logs to Telegram: grouping, deduplication, rate limiting, redaction, forum topics, background delivery.",
+    "original": "jeffersongoncalves/laravel-telegram-logger",
     "status": "ported",
     "capabilities": [
         "chat-notifications",

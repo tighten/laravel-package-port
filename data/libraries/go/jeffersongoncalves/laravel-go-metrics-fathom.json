@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-metrics-fathom",
     "name": "github.com/jeffersongoncalves/laravel-go-metrics-fathom",
     "description": "Fathom Analytics API client for Laravel for Go, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-fathom",
     "status": "ported",
     "capabilities": [
         "web-analytics",

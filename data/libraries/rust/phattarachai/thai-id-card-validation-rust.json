@@ -4,6 +4,7 @@
     "url": "https://github.com/phattarachai/thai-id-card-validation-rust",
     "name": "thai-id-card-validation-laravel-rust",
     "description": "Thai national ID and tax ID validation for Laravel for Rust.",
+    "original": "phattarachai/thai-id-card-validation",
     "status": "ported",
     "capabilities": [
         "validation"

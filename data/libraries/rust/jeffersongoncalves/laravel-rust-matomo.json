@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-matomo",
     "name": "jeffersongoncalves-laravel-rust-matomo",
     "description": "Matomo tracking code for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-matomo",
     "status": "ported",
     "capabilities": [
         "web-analytics"

@@ -4,6 +4,7 @@
     "url": "https://github.com/Appforge-Solution/laravel-rust-simplepay",
     "name": "laravel-simplepay",
     "description": "OTP SimplePay v2 payments with IPN verification, refunds and two-step capture, and a Laravel for Rust provider.",
+    "original": "appforge-solution/laravel-simplepay",
     "status": "ported",
     "capabilities": [
         "payments"

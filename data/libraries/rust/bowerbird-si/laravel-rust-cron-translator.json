@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-cron-translator",
     "name": "laravel-rust-cron-translator",
     "description": "Rust port of lorisleiva/cron-translator: turn cron expressions into human-readable sentences in 20 locales, with a Laravel for Rust service provider and validation.",
+    "original": "lorisleiva/cron-translator",
     "status": "in-progress",
     "capabilities": [
         "dates-and-calendars"

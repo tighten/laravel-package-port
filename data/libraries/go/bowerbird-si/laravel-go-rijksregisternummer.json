@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-rijksregisternummer",
     "name": "github.com/bowerbird-si/laravel-go-rijksregisternummer",
     "description": "Go port of setbased/rijksregisternummer: validate, format, parse and create Belgian national register numbers (rijksregisternummer, bis numbers) for Go and Laravel for Go.",
+    "original": "setbased/rijksregisternummer",
     "status": "in-progress",
     "capabilities": [
         "validation"

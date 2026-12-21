@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-incidents",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-incidents",
     "description": "Quebec Law 25 confidentiality incidents for Laravel for Go: register, serious-injury risk, CAI and persons notices.",
+    "original": "jeffersongoncalves/laravel-quebec-incidents",
     "status": "ported",
     "capabilities": [
         "security-audits"

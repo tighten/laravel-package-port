@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-calendly",
     "name": "github.com/jeffersongoncalves/laravel-go-calendly",
     "description": "Calendly API v2 client for Laravel for Go: event types, scheduled events and invitees, cancellations, availability, webhooks and organization members.",
+    "original": "jeffersongoncalves/laravel-calendly",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

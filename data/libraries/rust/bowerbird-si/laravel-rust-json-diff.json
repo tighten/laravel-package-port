@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-json-diff",
     "name": "laravel-rust-json-diff",
     "description": "JSON diff with RFC 6902 patches, RFC 7396 merge patches and RFC 6901 pointers for Laravel for Rust (port of swaggest/json-diff).",
+    "original": "swaggest/json-diff",
     "status": "ported",
     "capabilities": [
         "rest-apis"

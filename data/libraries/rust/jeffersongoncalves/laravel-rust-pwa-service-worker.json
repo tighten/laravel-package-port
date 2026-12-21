@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker",
     "name": "laravel-rust-pwa-service-worker",
     "description": "Service worker for Laravel for Rust PWAs: build-hash cache versions, network-first pages, cache-first assets, offline fallback.",
+    "original": "jeffersongoncalves/laravel-pwa-service-worker",
     "status": "ported",
     "capabilities": [
         "progressive-web-apps"

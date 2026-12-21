@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-crisp",
     "name": "github.com/jeffersongoncalves/laravel-go-crisp",
     "description": "Crisp live chat for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-crisp",
     "status": "ported",
     "capabilities": [
         "ui-components"

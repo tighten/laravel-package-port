@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-webflow",
     "name": "github.com/jeffersongoncalves/laravel-go-webflow",
     "description": "Webflow Data API v2 client for Laravel for Go: sites, publishing, CMS collections and items, forms.",
+    "original": "jeffersongoncalves/laravel-webflow",
     "status": "ported",
     "capabilities": [
         "api-clients"

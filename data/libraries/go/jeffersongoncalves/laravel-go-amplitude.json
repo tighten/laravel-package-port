@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-amplitude",
     "name": "github.com/jeffersongoncalves/laravel-go-amplitude",
     "description": "Amplitude browser SDK for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-amplitude",
     "status": "ported",
     "capabilities": [
         "web-analytics"

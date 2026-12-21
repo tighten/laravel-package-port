@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-dpia",
     "description": "GDPR data protection impact assessments (Art. 35) for Laravel for Go: risk scoring, prior consultation, reviews.",
+    "original": "jeffersongoncalves/laravel-gdpr-dpia",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare",
     "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare",
     "description": "Cloudflare denylist sink for Laravel for Go Scanner Guard: keeps a Cloudflare IP List in sync with the bans, for a WAF rule at the edge.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-cloudflare",
     "status": "ported",
     "capabilities": [
         "bot-protection"

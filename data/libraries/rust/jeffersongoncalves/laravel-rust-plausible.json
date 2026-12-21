@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-plausible",
     "name": "jeffersongoncalves-laravel-rust-plausible",
     "description": "Plausible Analytics script for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-plausible",
     "status": "ported",
     "capabilities": [
         "web-analytics"

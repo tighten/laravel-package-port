@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/approvals-for-rust-laravel",
     "name": "approvals-for-rust-laravel",
     "description": "Approvals for Laravel for Rust models with multi-approver rounds, staged pipelines, quorum and weighted rules, delegation and single-use confirmations.",
+    "original": "roundly-consulting/approvals-for-laravel",
     "status": "ported",
     "capabilities": [
         "enums-and-states"

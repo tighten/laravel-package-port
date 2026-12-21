@@ -4,6 +4,7 @@
     "url": "https://github.com/Linkxtr/laravel-links-go",
     "name": "github.com/Linkxtr/laravel-links-go",
     "description": "Short links with password, expiry and click limits, retargeting pixels and privacy-first click analytics for Laravel for Go.",
+    "original": "linkxtr/laravel-links",
     "status": "ported",
     "capabilities": [
         "redirects",

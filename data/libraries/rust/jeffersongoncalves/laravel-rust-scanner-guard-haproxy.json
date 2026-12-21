@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-haproxy",
     "name": "laravel-rust-scanner-guard-haproxy",
     "description": "HAProxy denylist sink for laravel-rust-scanner-guard: banned IPs in an ACL file, reloaded on change.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-haproxy",
     "status": "ported",
     "capabilities": [
         "bot-protection"

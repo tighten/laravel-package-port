@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-autentique",
     "name": "laravel-rust-autentique",
     "description": "Autentique e-signature GraphQL client for Laravel for Rust: documents, signers, links, folders and signed webhooks.",
+    "original": "jeffersongoncalves/laravel-autentique",
     "status": "ported",
     "capabilities": [
         "api-clients",

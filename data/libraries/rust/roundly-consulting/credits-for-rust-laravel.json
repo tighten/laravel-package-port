@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/credits-for-rust-laravel",
     "name": "credits-for-rust-laravel",
     "description": "Credits and wallet balances for Laravel for Rust on an append-only ledger with named buckets, overdraft guards, holds, periodic resets and nested budgets.",
+    "original": "roundly-consulting/credits-for-laravel",
     "status": "ported",
     "capabilities": [
         "money-and-currency"

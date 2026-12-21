@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/trading-analytics-for-rust-laravel",
     "name": "trading-analytics-for-rust-laravel",
     "description": "Trading performance analytics for Laravel for Rust: P&L, returns, streaks, drawdown, Sharpe and Sortino, exact to the last digit.",
+    "original": "roundly-consulting/trading-analytics-for-laravel",
     "status": "ported",
     "capabilities": [
         "trends",

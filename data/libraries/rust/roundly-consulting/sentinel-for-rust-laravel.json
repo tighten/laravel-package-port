@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/sentinel-for-rust-laravel",
     "name": "sentinel-for-rust-laravel",
     "description": "Tamper-evident models, an append-only ledger with checkpoints, rotating key rings, RFC 9421 HTTP message signatures, idempotency keys and nonces for Laravel for Rust.",
+    "original": "roundly-consulting/sentinel-for-laravel",
     "status": "ported",
     "capabilities": [
         "model-history",

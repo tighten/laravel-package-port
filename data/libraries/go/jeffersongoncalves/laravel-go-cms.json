@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-cms",
     "name": "github.com/jeffersongoncalves/laravel-go-cms",
     "description": "Backend CMS for Laravel for Go: translatable pages and posts, categories, tags, threaded comments, revisions, SEO metadata, media collections, menus and a sitemap command.",
+    "original": "jeffersongoncalves/laravel-cms",
     "status": "ported",
     "capabilities": [
         "translatable-models",

@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/goblade-mobile-detect",
     "name": "github.com/bowerbird-si/goblade-mobile-detect",
     "description": "Go port of riverskies/laravel-mobile-detect: device detection Blade directives such as @desktop, @mobile, @tablet and @handheld for goblade and Laravel for Go.",
+    "original": "riverskies/laravel-mobile-detect",
     "status": "in-progress",
     "capabilities": [
         "user-agent-detection",

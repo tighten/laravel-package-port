@@ -4,6 +4,7 @@
     "url": "https://github.com/comfycodersbv/laravel-crud-builder-rust",
     "name": "tranquil-tools-crud-builder",
     "description": "CRUD scaffolding for Laravel for Rust, built on the tranquil-tools form and table builders.",
+    "original": "tranquil-tools/laravel-vue-crud-builder",
     "status": "ported",
     "capabilities": [
         "admin-panels",

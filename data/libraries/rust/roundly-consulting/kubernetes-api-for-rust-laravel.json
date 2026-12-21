@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/kubernetes-api-for-rust-laravel",
     "name": "kubernetes-api-for-rust-laravel",
     "description": "Kubernetes API client for Laravel for Rust with typed resources, kubeconfig and in-cluster auth, watch, logs, exec, patch, scale and a fake apiserver.",
+    "original": "roundly-consulting/kubernetes-api-for-laravel",
     "status": "ported",
     "capabilities": [
         "api-clients",

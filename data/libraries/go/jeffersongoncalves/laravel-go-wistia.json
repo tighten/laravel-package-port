@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-wistia",
     "name": "github.com/jeffersongoncalves/laravel-go-wistia",
     "description": "Wistia Data API client for Laravel for Go: projects, medias, stats, visitors, events and captions.",
+    "original": "jeffersongoncalves/laravel-wistia",
     "status": "ported",
     "capabilities": [
         "api-clients",

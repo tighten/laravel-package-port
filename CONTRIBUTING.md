@@ -187,7 +187,15 @@ Leave download and star counts alone. They're pulled from Packagist automaticall
 
 ## Adding a library
 
-Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library). Instead of the Packagist download floor, a library file is only shown once it has a tagged release (a version on crates.io, a tag on the Go module proxy, or a GitHub release). Until the weekly refresh confirms that, the file is kept, so the library isn't added twice, but the site, the API and MCP hide it.
+Some Laravel for Rust and Laravel for Go libraries don't port a package we track: they were built natively for the framework, they port a PHP package without its own file here, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library).
+
+A library file is kept even when the site doesn't show it, so the library isn't added twice. The site, the API and MCP only show it once the weekly refresh confirms all of these:
+
+- It has a tagged release: a version on crates.io, a tag on the Go module proxy, or a GitHub release. Alpha releases count; mark them `in-progress`.
+- If it ports a PHP package, that package has at least **1,000 monthly downloads** on Packagist, the same floor as for adding a package. A port of a package almost nobody uses isn't a sign anyone needs it in Rust or Go.
+- If it's a Rust crate on crates.io, it has more than **10 total downloads**. Official and verified libraries are exempt, and so are crates only released on GitHub, since Go has no download counts either.
+
+A hidden library appears on its own once it clears them, for example when its crate passes 10 downloads.
 
 ```json
 {
@@ -208,8 +216,9 @@ Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP packa
 - `name` is the crate name or Go module path.
 - `capabilities` and `relations` are how people find it; add at least one.
 - Relation `type` is one of `port-of`, `similar-to`, `plugin-of`, `wire-compatible-with` or `depends-on`. `target` is a Composer package name with a file in `data/packages/`, or another library's ref, such as `rust:github.com/owner/repo`.
+- `original` is the Composer package it ports, when that package has no file in `data/packages/`, such as `"original": "acme/laravel-thing"`. Set it whenever the README says it ports or is based on a PHP package, even an obscure one; a port isn't native, and the 1,000 download floor applies to its original.
 - A library that ports a tracked PHP package belongs in that package's file instead, as described in [Reporting a port](#reporting-a-port). You can still add a library file for it to record extra relations; the site merges the two.
-- The site labels a library **Native** when no package file lists it as a port.
+- The site labels a library **Native** when it has no `original` and no package file lists it as a port.
 
 ### Verified
 

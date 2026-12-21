@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/google-places-for-rust-laravel",
     "name": "google-places-for-rust-laravel",
     "description": "Google Places for Laravel for Rust: place search, autocomplete sessions, details, photos, geocoding and route distances, with caching and a fake.",
+    "original": "roundly-consulting/google-places-for-laravel",
     "status": "ported",
     "capabilities": [
         "api-clients",

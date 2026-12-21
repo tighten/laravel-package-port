@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-semrush",
     "name": "laravel-rust-semrush",
     "description": "Semrush Analytics API client for Laravel for Rust: domain, keyword and backlink reports as rows.",
+    "original": "jeffersongoncalves/laravel-semrush",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

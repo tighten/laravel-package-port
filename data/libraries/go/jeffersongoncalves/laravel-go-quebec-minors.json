@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-minors",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-minors",
     "description": "Quebec Law 25 minors for Laravel for Go: expiring age checks, parental consent under 14, profiling off.",
+    "original": "jeffersongoncalves/laravel-quebec-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

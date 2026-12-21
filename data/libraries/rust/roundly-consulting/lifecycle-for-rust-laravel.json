@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/lifecycle-for-rust-laravel",
     "name": "lifecycle-for-rust-laravel",
     "description": "State machines for Laravel for Rust models: guarded transitions, history, expiry, quotas, schedules and rollback.",
+    "original": "roundly-consulting/lifecycle-for-laravel",
     "status": "ported",
     "capabilities": [
         "enums-and-states"

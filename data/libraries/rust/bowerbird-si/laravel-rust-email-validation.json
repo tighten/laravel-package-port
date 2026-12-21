@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-email-validation",
     "name": "laravel-rust-email-validation",
     "description": "RFC email address, DNS and Unicode spoof validation for Laravel for Rust (port of egulias/email-validator).",
+    "original": "egulias/email-validator",
     "status": "in-progress",
     "capabilities": [
         "validation"

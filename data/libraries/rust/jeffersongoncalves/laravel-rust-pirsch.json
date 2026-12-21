@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-pirsch",
     "name": "jeffersongoncalves-laravel-rust-pirsch",
     "description": "Pirsch Analytics script for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-pirsch",
     "status": "ported",
     "capabilities": [
         "web-analytics"

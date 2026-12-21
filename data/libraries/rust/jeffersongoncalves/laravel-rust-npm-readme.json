@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-npm-readme",
     "name": "laravel-rust-npm-readme",
     "description": "Render npm package READMEs to HTML in Laravel for Rust: registry fetch, GFM rendering and per-package caching.",
+    "original": "jeffersongoncalves/laravel-npm-readme",
     "status": "ported",
     "capabilities": [
         "templating",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-wordpress",
     "name": "github.com/jeffersongoncalves/laravel-go-wordpress",
     "description": "WordPress REST API client for Laravel for Go: posts, pages, media, terms, comments and users.",
+    "original": "jeffersongoncalves/laravel-wordpress",
     "status": "ported",
     "capabilities": [
         "api-clients"

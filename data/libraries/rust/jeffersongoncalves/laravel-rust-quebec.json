@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec",
     "name": "laravel-rust-quebec",
     "description": "Quebec Law 25 core for Laravel for Rust: personal and sensitive information, communications outside Quebec and profiling flagged on each column of the privacy engine.",
+    "original": "jeffersongoncalves/laravel-quebec",
     "status": "ported",
     "capabilities": [
         "security-audits"

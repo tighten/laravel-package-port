@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/refresh-tokens-for-rust-laravel",
     "name": "refresh-tokens-for-rust-laravel",
     "description": "Opaque, rotating refresh tokens and device sessions for Laravel for Rust: hashed at rest, atomic anti-double-spend rotation, family revocation on reuse.",
+    "original": "roundly-consulting/refresh-tokens-for-laravel",
     "status": "ported",
     "capabilities": [
         "api-tokens",

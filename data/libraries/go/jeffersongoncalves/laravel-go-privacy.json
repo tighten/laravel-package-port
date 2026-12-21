@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-privacy",
     "name": "github.com/jeffersongoncalves/laravel-go-privacy",
     "description": "LGPD/GDPR privacy engine for Laravel for Go: personal data inventory, export, anonymization, retention with tombstones, hash-chained audit log, consent ledger and k-anonymity.",
+    "original": "jeffersongoncalves/laravel-privacy",
     "status": "ported",
     "capabilities": [
         "activity-log",

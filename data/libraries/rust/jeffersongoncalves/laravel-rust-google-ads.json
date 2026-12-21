@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-google-ads",
     "name": "laravel-rust-google-ads",
     "description": "Google Ads REST client for Laravel for Rust: GAQL search, performance reports, pause/enable campaigns, budgets.",
+    "original": "jeffersongoncalves/laravel-google-ads",
     "status": "ported",
     "capabilities": [
         "api-clients"

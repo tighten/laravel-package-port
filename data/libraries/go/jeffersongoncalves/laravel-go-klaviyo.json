@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-klaviyo",
     "name": "github.com/jeffersongoncalves/laravel-go-klaviyo",
     "description": "Klaviyo API client for Laravel for Go: profiles, lists, events, campaigns, flows, metrics, segments, templates.",
+    "original": "jeffersongoncalves/laravel-klaviyo",
     "status": "ported",
     "capabilities": [
         "api-clients",

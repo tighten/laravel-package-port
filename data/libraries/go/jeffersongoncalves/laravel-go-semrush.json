@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-semrush",
     "name": "github.com/jeffersongoncalves/laravel-go-semrush",
     "description": "Semrush Analytics API client for Laravel for Go: domain, keyword and backlink reports parsed into rows.",
+    "original": "jeffersongoncalves/laravel-semrush",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

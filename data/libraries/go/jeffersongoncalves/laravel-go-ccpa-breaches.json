@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-breaches",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-breaches",
     "description": "California data breach notices (1798.82) for Laravel for Go: resident notice target, law enforcement delay, AG sample.",
+    "original": "jeffersongoncalves/laravel-ccpa-breaches",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/plausible-for-rust-laravel",
     "name": "plausible-for-rust-laravel",
     "description": "Plausible Analytics for Laravel for Rust: the Stats, Events and Sites APIs, server-side pageview and model tracking, the tracking script and a test fake.",
+    "original": "roundly-consulting/plausible-for-laravel",
     "status": "ported",
     "capabilities": [
         "web-analytics",

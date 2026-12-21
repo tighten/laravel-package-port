@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/cuttly-laravel-rs",
     "name": "cuttly-laravel",
     "description": "A Laravel for Rust API wrapper for Cutt.ly API.",
+    "original": "toneflix-code/cuttly-laravel",
     "status": "ported",
     "capabilities": [
         "redirects",

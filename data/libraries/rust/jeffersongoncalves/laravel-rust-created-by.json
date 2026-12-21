@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-created-by",
     "name": "laravel-rust-created-by",
     "description": "Track which user created, updated, deleted or restored a model in Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-created-by",
     "status": "ported",
     "capabilities": [
         "activity-log",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-session-management",
     "name": "github.com/jeffersongoncalves/laravel-go-session-management",
     "description": "Manage Laravel for Go database sessions: a user's active sessions with device and IP, revoke one or every other device, and a daily prune of expired sessions.",
+    "original": "jeffersongoncalves/laravel-session-management",
     "status": "ported",
     "capabilities": [
         "authentication"

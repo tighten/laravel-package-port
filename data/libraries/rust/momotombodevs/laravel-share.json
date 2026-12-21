@@ -4,6 +4,7 @@
     "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/share",
     "name": "laravel-share",
     "description": "Social share links for WhatsApp, Telegram, Facebook, X, LinkedIn, Reddit and email in Laravel for Rust, a port of jorenvanhocht/laravel-share.",
+    "original": "jorenvanhocht/laravel-share",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags"

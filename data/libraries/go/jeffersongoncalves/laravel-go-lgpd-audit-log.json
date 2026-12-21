@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-audit-log",
     "description": "LGPD audit trail for Laravel for Go: who viewed, changed, deleted or anonymized personal data, append-only and hash-chained.",
+    "original": "jeffersongoncalves/laravel-lgpd-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

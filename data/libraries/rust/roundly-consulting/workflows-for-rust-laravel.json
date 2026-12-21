@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/workflows-for-rust-laravel",
     "name": "workflows-for-rust-laravel",
     "description": "Durable, versioned workflows for Laravel for Rust: JSON graphs run step by step on queues, with triggers, conditions, approvals, waits, business-time delays, escalations, retries, dry runs and templates.",
+    "original": "roundly-consulting/workflows-for-laravel",
     "status": "ported",
     "capabilities": [
         "message-queues",

@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/messages-for-rust-laravel",
     "name": "messages-for-rust-laravel",
     "description": "Messages between your models for Laravel for Rust: direct and group threads, roles, read receipts, unread counts, attachments, broadcasting and pruning.",
+    "original": "roundly-consulting/messages-for-laravel",
     "status": "ported",
     "capabilities": [
         "websockets",

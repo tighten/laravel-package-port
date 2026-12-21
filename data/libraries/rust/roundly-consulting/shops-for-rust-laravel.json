@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/shops-for-rust-laravel",
     "name": "shops-for-rust-laravel",
     "description": "Shops for Laravel for Rust: catalog, variants, carts, exact gross/net pricing, coupons, checkout, orders, stock and store credit.",
+    "original": "roundly-consulting/shops-for-laravel",
     "status": "ported",
     "capabilities": [
         "payments",

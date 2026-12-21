@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-optimizely",
     "name": "github.com/jeffersongoncalves/laravel-go-optimizely",
     "description": "Optimizely REST API v2 client for Laravel for Go: projects, experiments and results, campaigns, audiences, events.",
+    "original": "jeffersongoncalves/laravel-optimizely",
     "status": "ported",
     "capabilities": [
         "api-clients",

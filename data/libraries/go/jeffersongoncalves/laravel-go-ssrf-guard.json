@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ssrf-guard",
     "name": "github.com/jeffersongoncalves/laravel-go-ssrf-guard",
     "description": "SSRF guard for Laravel for Go: fetch user-supplied URLs only to public addresses, checked on dial and on every redirect, with a size cap.",
+    "original": "jeffersongoncalves/laravel-ssrf-guard",
     "status": "ported",
     "capabilities": [
         "web-crawling"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-shopify",
     "name": "github.com/jeffersongoncalves/laravel-go-shopify",
     "description": "Shopify Admin API client (REST + GraphQL) for Laravel for Go: products, orders, customers, webhooks.",
+    "original": "jeffersongoncalves/laravel-shopify",
     "status": "ported",
     "capabilities": [
         "api-clients",

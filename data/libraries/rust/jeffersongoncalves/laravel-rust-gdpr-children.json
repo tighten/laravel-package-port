@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-children",
     "name": "laravel-rust-gdpr-children",
     "description": "GDPR children's consent (Art. 8) for Laravel for Rust: age assurance, consent age per member state, verified guardian links, profiling only for verified adults.",
+    "original": "jeffersongoncalves/laravel-gdpr-children",
     "status": "ported",
     "capabilities": [
         "user-administration"

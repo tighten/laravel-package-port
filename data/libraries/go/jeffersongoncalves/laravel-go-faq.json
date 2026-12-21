@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-faq",
     "name": "github.com/jeffersongoncalves/laravel-go-faq",
     "description": "Translatable FAQs for Laravel for Go: categories and questions with answers stored as locale JSON maps, active and ordered scopes and locale fallback.",
+    "original": "jeffersongoncalves/laravel-faq",
     "status": "ported",
     "capabilities": [
         "translatable-models"

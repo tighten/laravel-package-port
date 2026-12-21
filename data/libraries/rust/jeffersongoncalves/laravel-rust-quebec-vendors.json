@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors",
     "name": "laravel-rust-quebec-vendors",
     "description": "Quebec Law 25 vendor register for Laravel for Rust: service providers and third parties, s. 18.3 contract checklist, privacy impact assessment outside Quebec, risk-based reviews and offboarding.",
+    "original": "jeffersongoncalves/laravel-quebec-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

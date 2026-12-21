@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-cms",
     "name": "jeffersongoncalves-laravel-rust-cms",
     "description": "Backend CMS for Laravel for Rust: translatable pages and posts, categories, tags, threaded comments, revisions, SEO metadata, media collections, menus and a sitemap command.",
+    "original": "jeffersongoncalves/laravel-cms",
     "status": "ported",
     "capabilities": [
         "translatable-models",

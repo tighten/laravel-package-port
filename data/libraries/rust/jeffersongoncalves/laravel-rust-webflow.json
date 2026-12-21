@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-webflow",
     "name": "laravel-rust-webflow",
     "description": "Webflow Data API v2 client for Laravel for Rust: sites and publishing, CMS collections and items, forms and submissions.",
+    "original": "jeffersongoncalves/laravel-webflow",
     "status": "ported",
     "capabilities": [
         "api-clients"

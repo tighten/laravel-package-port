@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-github-stats",
     "name": "github.com/jeffersongoncalves/laravel-go-github-stats",
     "description": "Self-hosted GitHub stat cards for Laravel for Go: stats, languages, streak, trophies and metrics as SVG.",
+    "original": "jeffersongoncalves/laravel-github-stats",
     "status": "ported",
     "capabilities": [
         "api-clients"

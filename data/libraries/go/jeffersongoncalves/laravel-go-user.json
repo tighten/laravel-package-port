@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-user",
     "name": "github.com/jeffersongoncalves/laravel-go-user",
     "description": "A ready-made User model for Laravel for Go: the starter-kit users table, a users provider that keeps inactive users out, and a cached user count.",
+    "original": "jeffersongoncalves/laravel-user",
     "status": "ported",
     "capabilities": [
         "user-administration",

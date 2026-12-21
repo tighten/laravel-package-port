@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-clearbit",
     "name": "github.com/jeffersongoncalves/laravel-go-clearbit",
     "description": "Clearbit API client for Laravel for Go: person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector.",
+    "original": "jeffersongoncalves/laravel-clearbit",
     "status": "ported",
     "capabilities": [
         "api-clients"

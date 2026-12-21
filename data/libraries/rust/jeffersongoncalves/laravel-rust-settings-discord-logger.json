@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger",
     "name": "jeffersongoncalves-laravel-rust-settings-discord-logger",
     "description": "Manage laravel-rust-discord-logger's webhooks, level, mentions, deduplication and rate limits from the database instead of the environment.",
+    "original": "jeffersongoncalves/laravel-settings-discord-logger",
     "status": "ported",
     "capabilities": [
         "chat-notifications",

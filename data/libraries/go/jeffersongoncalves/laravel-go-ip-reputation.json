@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ip-reputation",
     "name": "github.com/jeffersongoncalves/laravel-go-ip-reputation",
     "description": "IP reputation for Laravel for Go: VirusTotal, AbuseIPDB, GreyNoise, OTX, Shodan, IPQualityScore and CrowdSec, cached and inside each free tier.",
+    "original": "jeffersongoncalves/laravel-ip-reputation",
     "status": "ported",
     "capabilities": [
         "bot-protection"

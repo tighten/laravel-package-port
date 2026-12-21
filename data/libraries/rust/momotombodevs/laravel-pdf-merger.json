@@ -4,6 +4,7 @@
     "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/pdf-merger",
     "name": "laravel-pdf-merger",
     "description": "Merge whole PDFs or selected pages from paths, bytes or storage disks in Laravel for Rust, a port of webklex/laravel-pdfmerger.",
+    "original": "webklex/laravel-pdfmerger",
     "status": "ported",
     "capabilities": [
         "pdf-generation"

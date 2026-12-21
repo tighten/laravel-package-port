@@ -365,6 +365,8 @@ class PortCatalog
                 'status' => isset($data['status']) ? PortStatus::from($data['status']) : null,
                 'general_purpose' => $data['general_purpose'] ?? null,
                 'data_file' => "data/{$relativePath}",
+                'official' => $data['official'] ?? null,
+                'original' => $data['original'] ?? null,
             ], array_map(
                 fn (array $relation): Relation => new Relation(
                     RelationType::from($relation['type']),
@@ -407,6 +409,8 @@ class PortCatalog
                     stats: $stats[$ref] ?? [],
                     dataFile: $entry['data_file'] ?? null,
                     inPackageFile: (bool) ($entry['in_package_file'] ?? false),
+                    official: (bool) ($entry['official'] ?? false),
+                    original: $entry['original'] ?? null,
                 );
             })
             ->sortKeys();
@@ -584,6 +588,14 @@ class PortCatalog
             foreach (['official', 'general_purpose'] as $field) {
                 if (! is_bool($data[$field] ?? false)) {
                     $fail("\"{$field}\" must be true or false.");
+                }
+            }
+
+            if (isset($data['original'])) {
+                if (! is_string($data['original']) || ! preg_match('#^[a-z0-9]([_.-]?[a-z0-9]+)*/[a-z0-9]([_.-]?[a-z0-9]+)*$#', $data['original'])) {
+                    $fail('"original" must be a lowercase Composer package name, such as acme/laravel-thing.');
+                } elseif ($this->packages()->contains(fn (Package $package): bool => $package->name === $data['original'])) {
+                    $fail("[{$data['original']}] has a file in data/packages/, so list this library as its port there, or add a port-of relation instead of \"original\".");
                 }
             }
 

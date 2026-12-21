@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ip-reputation",
     "name": "laravel-rust-ip-reputation",
     "description": "IP reputation for Laravel for Rust: VirusTotal, AbuseIPDB, GreyNoise, OTX, Shodan, IPQualityScore and CrowdSec with cached verdicts and free-tier quotas.",
+    "original": "jeffersongoncalves/laravel-ip-reputation",
     "status": "ported",
     "capabilities": [
         "bot-protection"

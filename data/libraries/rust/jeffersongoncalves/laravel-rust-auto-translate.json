@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-auto-translate",
     "name": "laravel-rust-auto-translate",
     "description": "Machine translation for Laravel for Rust through MyMemory: protected terms and code kept verbatim, long text by sentence, quota errors with retry time, cached results.",
+    "original": "jeffersongoncalves/laravel-auto-translate",
     "status": "ported",
     "capabilities": [
         "translations",

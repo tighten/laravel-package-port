@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere",
     "name": "github.com/jeffersongoncalves/laravel-go-keywords-everywhere",
     "description": "Keywords Everywhere API client for Laravel for Go: keyword volume, CPC, related keywords, traffic and backlinks.",
+    "original": "jeffersongoncalves/laravel-keywords-everywhere",
     "status": "ported",
     "capabilities": [
         "api-clients",

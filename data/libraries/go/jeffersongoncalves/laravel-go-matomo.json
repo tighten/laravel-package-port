@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-matomo",
     "name": "github.com/jeffersongoncalves/laravel-go-matomo",
     "description": "Matomo tracking code for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-matomo",
     "status": "ported",
     "capabilities": [
         "web-analytics"

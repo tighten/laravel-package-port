@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/posts-for-rust-laravel",
     "name": "posts-for-rust-laravel",
     "description": "A multilingual, SEO-ready blog engine for Laravel for Rust: per-locale posts, scheduled publishing, categories, tags, slugs, media, likes and reports.",
+    "original": "roundly-consulting/posts-for-laravel",
     "status": "ported",
     "capabilities": [
         "translatable-models",

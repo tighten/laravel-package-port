@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-breaches",
     "description": "GDPR personal data breaches (Arts. 33/34) for Laravel for Go: 72-hour authority notice, phased notices, data subjects.",
+    "original": "jeffersongoncalves/laravel-gdpr-breaches",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/requests-for-rust-laravel",
     "name": "requests-for-rust-laravel",
     "description": "Requests with approvals for Laravel for Rust: a guarded status lifecycle, approval rounds with rules, stages and workflow presets, reopening and expiry.",
+    "original": "roundly-consulting/requests-for-laravel",
     "status": "ported",
     "capabilities": [
         "enums-and-states"

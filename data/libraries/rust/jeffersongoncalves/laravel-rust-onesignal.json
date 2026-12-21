@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-onesignal",
     "name": "laravel-rust-onesignal",
     "description": "OneSignal API client for Laravel for Rust: push, email and SMS notifications, segments, users, templates and app info.",
+    "original": "jeffersongoncalves/laravel-onesignal",
     "status": "ported",
     "capabilities": [
         "push-notifications",

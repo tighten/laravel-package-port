@@ -4,6 +4,7 @@
     "url": "https://github.com/bkhim/laravel-geolocation-rust",
     "name": "bkhim-laravel-geolocation",
     "description": "IP geolocation for Laravel for Rust with fallback providers, caching, suspicious-login detection, device fingerprints, risk scoring and Axum middleware.",
+    "original": "bkhim/laravel-geolocation",
     "status": "ported",
     "capabilities": [
         "geolocation",

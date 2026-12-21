@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-cnpj",
     "name": "laravel-rust-cnpj",
     "description": "Brazilian CNPJ for Laravel for Rust: numeric and alphanumeric validation, formatting, Minha Receita lookup.",
+    "original": "jeffersongoncalves/laravel-cnpj",
     "status": "ported",
     "capabilities": [
         "validation"

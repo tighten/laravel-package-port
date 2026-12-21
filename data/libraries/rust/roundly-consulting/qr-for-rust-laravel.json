@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/qr-for-rust-laravel",
     "name": "qr-for-rust-laravel",
     "description": "QR codes for Laravel for Rust: a byte-exact ISO/IEC 18004 encoder, SVG rendering, typed payloads and payment QR (EPC/SEPA, PAY by square).",
+    "original": "roundly-consulting/qr-for-laravel",
     "status": "ported",
     "capabilities": [
         "qr-codes-and-barcodes",

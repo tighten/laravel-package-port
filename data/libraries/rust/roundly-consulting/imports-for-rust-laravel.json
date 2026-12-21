@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/imports-for-rust-laravel",
     "name": "imports-for-rust-laravel",
     "description": "CSV and XLSX imports for Laravel for Rust: templates, column mapping, a validated preview, background commits and undo.",
+    "original": "roundly-consulting/imports-for-laravel",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

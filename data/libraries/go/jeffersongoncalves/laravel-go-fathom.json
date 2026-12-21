@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-fathom",
     "name": "github.com/jeffersongoncalves/laravel-go-fathom",
     "description": "Fathom Analytics script for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-fathom",
     "status": "ported",
     "capabilities": [
         "web-analytics"

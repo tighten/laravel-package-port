@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-slugify",
     "name": "github.com/bowerbird-si/laravel-go-slugify",
     "description": "Multilingual URL slug generator with language rulesets for Laravel for Go (port of cocur/slugify).",
+    "original": "cocur/slugify",
     "status": "in-progress",
     "capabilities": [
         "slugs"

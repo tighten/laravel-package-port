@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-onesignal",
     "name": "github.com/jeffersongoncalves/laravel-go-onesignal",
     "description": "OneSignal API client for Laravel for Go: push, email and SMS notifications, segments, users, templates.",
+    "original": "jeffersongoncalves/laravel-onesignal",
     "status": "ported",
     "capabilities": [
         "api-clients",

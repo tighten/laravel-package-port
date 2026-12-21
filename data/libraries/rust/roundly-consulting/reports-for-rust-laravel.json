@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/reports-for-rust-laravel",
     "name": "reports-for-rust-laravel",
     "description": "Content reports for Laravel for Rust models with a guarded status lifecycle, duplicate prevention, threshold events, pruning and multi-moderator sign-off.",
+    "original": "roundly-consulting/reports-for-laravel",
     "status": "ported",
     "capabilities": [
         "enums-and-states"

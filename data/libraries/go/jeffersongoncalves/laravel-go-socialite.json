@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-socialite",
     "name": "github.com/jeffersongoncalves/laravel-go-socialite",
     "description": "Account linking and ready-made login routes on top of Laravel for Go's social login, with encrypted provider tokens and user registration.",
+    "original": "jeffersongoncalves/laravel-socialite",
     "status": "ported",
     "capabilities": [
         "social-login"

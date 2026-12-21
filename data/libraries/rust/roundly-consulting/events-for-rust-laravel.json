@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/events-for-rust-laravel",
     "name": "events-for-rust-laravel",
     "description": "Real-world events for Laravel for Rust: venues with near-me search, ticket types priced in Money, RSVPs with a race-free waitlist, QR check-in, invitations, iCalendar feeds and JSON-LD.",
+    "original": "roundly-consulting/events-for-laravel",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

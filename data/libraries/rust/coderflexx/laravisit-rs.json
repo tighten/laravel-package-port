@@ -4,6 +4,7 @@
     "url": "https://github.com/coderflexx/laravisit-rs",
     "name": "laravisit",
     "description": "Track page views and visitors on Laravel for Rust models, then rank them by popularity. A Rust port of coderflex/laravisit.",
+    "original": "coderflexx/laravisit",
     "status": "ported",
     "capabilities": [
         "web-analytics",

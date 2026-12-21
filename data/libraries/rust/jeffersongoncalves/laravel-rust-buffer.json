@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-buffer",
     "name": "laravel-rust-buffer",
     "description": "Buffer API client for Laravel for Rust: user, profiles and schedules, pending and sent updates, create, edit, share, delete and shuffle posts.",
+    "original": "jeffersongoncalves/laravel-buffer",
     "status": "ported",
     "capabilities": [
         "api-clients"

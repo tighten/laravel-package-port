@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-glide",
     "name": "github.com/bowerbird-si/laravel-go-glide",
     "description": "On-the-fly HTTP image manipulation server with signed URLs and caching for Laravel for Go (port of league/glide).",
+    "original": "league/glide",
     "status": "ported",
     "capabilities": [
         "image-processing"

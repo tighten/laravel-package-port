@@ -4,6 +4,7 @@
     "url": "https://github.com/edulazaro/larameili-rust",
     "name": "larameili",
     "description": "Larameili for Laravel for Rust: Eloquent-style models for Meilisearch, where the index is the primary store.",
+    "original": "edulazaro/larameili",
     "status": "ported",
     "capabilities": [
         "full-text-search"

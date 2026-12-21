@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-retention",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-retention",
     "description": "GDPR retention (Art. 5(1)(e)) for Laravel for Go: anonymize expired personal data daily, reapply after restores.",
+    "original": "jeffersongoncalves/laravel-gdpr-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

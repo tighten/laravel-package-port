@@ -4,6 +4,7 @@
     "url": "https://github.com/core45/laravel-rust-cookieconsent",
     "name": "laravel-rust-cookieconsent",
     "description": "Cookie consent for Laravel for Rust: orestbida/cookieconsent banner, server-side consent checks, consent log.",
+    "original": "core45/laravel-cookieconsent",
     "status": "ported",
     "capabilities": [
         "ui-components"

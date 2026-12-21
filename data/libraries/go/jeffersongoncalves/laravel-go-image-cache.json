@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-image-cache",
     "name": "github.com/jeffersongoncalves/laravel-go-image-cache",
     "description": "SSRF-safe fetch-and-persist cache for remote images in Laravel for Go: content-addressed blobs on a disk, image/* only, failures negative-cached.",
+    "original": "jeffersongoncalves/laravel-image-cache",
     "status": "ported",
     "capabilities": [
         "image-processing",

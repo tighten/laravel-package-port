@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-snov",
     "name": "github.com/jeffersongoncalves/laravel-go-snov",
     "description": "Snov.io API client for Laravel for Go: domain search, email finder and verifier, prospects, lists, campaigns.",
+    "original": "jeffersongoncalves/laravel-snov",
     "status": "ported",
     "capabilities": [
         "api-clients"

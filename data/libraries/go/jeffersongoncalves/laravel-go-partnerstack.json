@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-partnerstack",
     "name": "github.com/jeffersongoncalves/laravel-go-partnerstack",
     "description": "PartnerStack v2 API client for Laravel for Go: partnerships, customers, transactions, deals, rewards, leads, groups and webhooks.",
+    "original": "jeffersongoncalves/laravel-partnerstack",
     "status": "ported",
     "capabilities": [
         "api-clients"

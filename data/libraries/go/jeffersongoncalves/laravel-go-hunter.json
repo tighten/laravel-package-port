@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-hunter",
     "name": "github.com/jeffersongoncalves/laravel-go-hunter",
     "description": "Hunter.io API v2 client for Laravel for Go: domain search, email finder and verifier, leads and campaigns.",
+    "original": "jeffersongoncalves/laravel-hunter",
     "status": "ported",
     "capabilities": [
         "api-clients",

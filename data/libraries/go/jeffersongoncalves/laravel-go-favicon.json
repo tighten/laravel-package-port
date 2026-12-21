@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-favicon",
     "name": "github.com/jeffersongoncalves/laravel-go-favicon",
     "description": "Favicon set for Laravel for Go: favicon.ico and browserconfig.xml routes plus icon head tags from the Vite build.",
+    "original": "jeffersongoncalves/laravel-favicon",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags"

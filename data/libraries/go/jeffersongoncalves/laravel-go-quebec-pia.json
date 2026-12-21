@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-pia",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-pia",
     "description": "Quebec Law 25 privacy impact assessments for Laravel for Go: scored risks, outside-Quebec checks, approval.",
+    "original": "jeffersongoncalves/laravel-quebec-pia",
     "status": "ported",
     "capabilities": [
         "security-audits"

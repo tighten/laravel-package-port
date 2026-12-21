@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-crisp",
     "name": "jeffersongoncalves-laravel-rust-crisp",
     "description": "Crisp live chat widget for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-crisp",
     "status": "ported",
     "capabilities": [
         "ui-components"

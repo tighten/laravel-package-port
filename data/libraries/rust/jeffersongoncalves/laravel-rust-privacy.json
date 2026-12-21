@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-privacy",
     "name": "laravel-rust-privacy",
     "description": "Privacy engine for Laravel for Rust: personal data inventory, erasure, retention, hash-chained audit log, consent ledger and k-anonymity.",
+    "original": "jeffersongoncalves/laravel-privacy",
     "status": "ported",
     "capabilities": [
         "activity-log",

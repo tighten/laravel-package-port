@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-assessments",
     "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-assessments",
     "description": "Data protection assessments under US state privacy laws for Laravel for Go: risk scoring, approval, reviews.",
+    "original": "jeffersongoncalves/laravel-us-privacy-assessments",
     "status": "ported",
     "capabilities": [
         "security-audits"

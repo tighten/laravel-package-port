@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-vendors",
     "description": "CCPA/CPRA vendor register for Laravel for Go: service providers, contractors, third parties, contract terms, reviews.",
+    "original": "jeffersongoncalves/laravel-ccpa-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/kirchdev/laravel-rust-lexware-office",
     "name": "laravel-rust-lexware-office",
     "description": "Lexware Office (formerly lexoffice) API client for Laravel for Rust: typed resources, rate limiting, retries, and verified webhooks.",
+    "original": "kirchdev/laravel-lexware-office",
     "status": "ported",
     "capabilities": [
         "invoicing",

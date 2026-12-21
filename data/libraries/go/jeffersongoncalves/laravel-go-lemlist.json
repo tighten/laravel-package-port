@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lemlist",
     "name": "github.com/jeffersongoncalves/laravel-go-lemlist",
     "description": "lemlist API client for Laravel for Go: campaigns, stats, leads, unsubscribes, activities and webhooks.",
+    "original": "jeffersongoncalves/laravel-lemlist",
     "status": "ported",
     "capabilities": [
         "api-clients",

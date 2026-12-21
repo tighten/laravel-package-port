@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/certificates-for-rust-laravel",
     "name": "certificates-for-rust-laravel",
     "description": "Issue, track, monitor and renew TLS certificates (Kubernetes cert-manager, ACME, filesystem) for Laravel for Rust.",
+    "original": "roundly-consulting/certificates-for-laravel",
     "status": "ported",
     "capabilities": [
         "health-checks"

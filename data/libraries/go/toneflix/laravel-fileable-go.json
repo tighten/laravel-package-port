@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-fileable-go",
     "name": "github.com/toneflix/laravel-fileable-go",
     "description": "Laravel for Go port of toneflix/laravel-fileable.",
+    "original": "toneflix/laravel-fileable",
     "status": "ported",
     "capabilities": [
         "file-uploads",

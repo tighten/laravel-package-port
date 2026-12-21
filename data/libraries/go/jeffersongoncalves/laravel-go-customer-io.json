@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-customer-io",
     "name": "github.com/jeffersongoncalves/laravel-go-customer-io",
     "description": "Customer.io client for Laravel for Go: Track API (identify, events) and App API (campaigns, transactional email).",
+    "original": "jeffersongoncalves/laravel-customer-io",
     "status": "ported",
     "capabilities": [
         "newsletters",

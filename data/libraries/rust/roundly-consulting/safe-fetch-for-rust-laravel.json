@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/safe-fetch-for-rust-laravel",
     "name": "safe-fetch-for-rust-laravel",
     "description": "SSRF protection for Laravel for Rust's HTTP client: strict URL canonicalising, private and cloud-metadata address blocking, DNS pinning, re-vetted redirects and a validation rule.",
+    "original": "roundly-consulting/safe-fetch-for-laravel",
     "status": "ported",
     "capabilities": [
         "api-clients",

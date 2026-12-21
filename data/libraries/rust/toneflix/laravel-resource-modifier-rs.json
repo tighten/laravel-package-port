@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/laravel-resource-modifier-rs",
     "name": "laravel-resource-modifier",
     "description": "Laravel for Rust port of toneflix/laravel-resource-modifier.",
+    "original": "toneflix/laravel-resource-modifier",
     "status": "ported",
     "capabilities": [
         "rest-apis",

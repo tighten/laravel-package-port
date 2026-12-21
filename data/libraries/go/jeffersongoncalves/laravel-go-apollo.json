@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-apollo",
     "name": "github.com/jeffersongoncalves/laravel-go-apollo",
     "description": "Apollo.io API client for Laravel for Go: people and company search, person enrichment (single and bulk) and company enrichment.",
+    "original": "jeffersongoncalves/laravel-apollo",
     "status": "ported",
     "capabilities": [
         "api-clients"

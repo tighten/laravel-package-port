@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-admin",
     "name": "laravel-rust-admin",
     "description": "Ready-made Admin model for Laravel for Rust: admins table, admin session beside the user guard and cached count.",
+    "original": "jeffersongoncalves/laravel-admin",
     "status": "ported",
     "capabilities": [
         "authentication",

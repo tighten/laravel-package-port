@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-amplitude",
     "name": "jeffersongoncalves-laravel-rust-amplitude",
     "description": "Amplitude browser SDK for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-amplitude",
     "status": "ported",
     "capabilities": [
         "web-analytics"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-demio",
     "name": "github.com/jeffersongoncalves/laravel-go-demio",
     "description": "Demio API v1 client for Laravel for Go: webinar events and dates, registrations and participants.",
+    "original": "jeffersongoncalves/laravel-demio",
     "status": "ported",
     "capabilities": [
         "api-clients"

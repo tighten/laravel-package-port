@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-queue-worker",
     "name": "github.com/jeffersongoncalves/laravel-go-queue-worker",
     "description": "A queue hub for Laravel for Go: apps POST their jobs, the hub runs each app once per job with a clean environment and a timeout.",
+    "original": "jeffersongoncalves/laravel-queue-worker",
     "status": "ported",
     "capabilities": [
         "message-queues"

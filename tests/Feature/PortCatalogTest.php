@@ -252,7 +252,41 @@ test('it rejects invalid library files with a helpful message', function (array 
         ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b'],
         'Add at least one capability or relation',
     ],
+    'original that is tracked' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b', 'capabilities' => ['queues'], 'original' => 'acme/popular'],
+        '[acme/popular] has a file in data/packages/',
+    ],
+    'original that is not a composer name' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b', 'capabilities' => ['queues'], 'original' => 'Acme/Thing'],
+        'must be a lowercase Composer package name',
+    ],
 ]);
+
+test('a library with only its own file is listed once it clears every floor', function (array $library, bool $listed) {
+    $release = ['latest_release' => ['tag' => 'v0.1.0', 'published_at' => '2026-12-01T00:00:00Z']];
+    $library = new Library(...['ref' => 'rust:github.com/a/b', 'language' => 'rust', 'url' => 'https://github.com/a/b', 'name' => 'b', ...$library, 'stats' => [...$release, ...$library['stats'] ?? []]]);
+
+    expect($library->isListed())->toBe($listed);
+})->with([
+    'crate at the download floor' => [['stats' => ['downloads' => ['recent' => 10, 'total' => 10]]], false],
+    'crate above the download floor' => [['stats' => ['downloads' => ['recent' => 0, 'total' => 11]]], true],
+    'release only on github' => [[], true],
+    'official crate below the floor' => [['official' => true, 'stats' => ['downloads' => ['recent' => 2, 'total' => 2]]], true],
+    'verified crate below the floor' => [['verifications' => [['by' => 'mattstauffer', 'on' => '2026-12-01', 'notes' => null]], 'stats' => ['downloads' => ['recent' => 2, 'total' => 2]]], true],
+    'port of a package below 1,000 monthly downloads' => [['original' => 'acme/thing', 'stats' => ['original_monthly_downloads' => 999]], false],
+    'port of a package at 1,000 monthly downloads' => [['original' => 'acme/thing', 'stats' => ['original_monthly_downloads' => 1000]], true],
+    'port of a package not refreshed yet' => [['original' => 'acme/thing'], false],
+]);
+
+test('a library without a tagged release is hidden unless a package file lists it', function () {
+    expect((new Library(ref: 'go:github.com/a/b', language: 'go', url: 'https://github.com/a/b', name: 'b'))->isListed())->toBeFalse()
+        ->and((new Library(ref: 'go:github.com/a/b', language: 'go', url: 'https://github.com/a/b', name: 'b', inPackageFile: true))->isListed())->toBeTrue();
+});
+
+test('a library that ports an untracked php package is not native', function () {
+    expect((new Library(ref: 'go:github.com/a/b', language: 'go', url: 'https://github.com/a/b', name: 'b'))->isNative())->toBeTrue()
+        ->and((new Library(ref: 'go:github.com/a/b', language: 'go', url: 'https://github.com/a/b', name: 'b', original: 'acme/thing'))->isNative())->toBeFalse();
+});
 
 test('it rejects unknown capabilities and alternative relations in package files', function (array $package, string $message) {
     expect(fn () => catalogWithPackage('acme/new.json', ['name' => 'acme/new', 'description' => '', 'repository' => 'https://x.test', ...$package])->validate())

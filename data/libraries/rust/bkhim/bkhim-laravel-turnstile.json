@@ -4,6 +4,7 @@
     "url": "https://github.com/bkhim/laravel-turnstile-rust",
     "name": "bkhim-laravel-turnstile",
     "description": "Cloudflare Turnstile for Laravel for Rust: a validation rule, a siteverify client with hostname and action checks, and widget markup.",
+    "original": "bkhim/laravel-turnstile",
     "status": "ported",
     "capabilities": [
         "bot-protection",

@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-vat",
     "name": "github.com/bowerbird-si/laravel-go-vat",
     "description": "EU VAT number validation, VIES verification, VAT rates and country helpers for Laravel for Go (port of ibericode/vat).",
+    "original": "ibericode/vat",
     "status": "ported",
     "capabilities": [
         "invoicing",

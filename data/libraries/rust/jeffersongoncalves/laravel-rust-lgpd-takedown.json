@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown",
     "name": "laravel-rust-lgpd-takedown",
     "description": "Notice and takedown for children and adolescents (ECA Digital, Lei 15.211/2025) for Laravel for Rust: identified notices, immediate removal of grave content, authority reports, author appeal, evidence retention.",
+    "original": "jeffersongoncalves/laravel-lgpd-takedown",
     "status": "ported",
     "capabilities": [
         "user-administration"

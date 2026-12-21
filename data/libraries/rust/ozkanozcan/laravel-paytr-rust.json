@@ -4,6 +4,7 @@
     "url": "https://github.com/ozkanozcan/laravel-paytr-rust",
     "name": "laravel-paytr",
     "description": "PayTR iFrame API payments for Laravel for Rust: signed get-token, verified idempotent callbacks, refunds and status queries.",
+    "original": "furkanmeclis/laravel-paytr",
     "status": "ported",
     "capabilities": [
         "payments"

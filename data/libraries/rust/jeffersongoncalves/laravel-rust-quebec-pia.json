@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-pia",
     "name": "laravel-rust-quebec-pia",
     "description": "Quebec Law 25 privacy impact assessments (EFVP, ss. 3.3 and 17) for Laravel for Rust: project, outside-Quebec and research assessments, scored risks with residual levels, adequate protection, approval, periodic review and activities that need one.",
+    "original": "jeffersongoncalves/laravel-quebec-pia",
     "status": "ported",
     "capabilities": [
         "security-audits"

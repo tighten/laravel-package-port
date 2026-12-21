@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-google-search-console",
     "name": "laravel-rust-google-search-console",
     "description": "Google Search Console API client for Laravel for Rust: search analytics by query, page and country, URL inspection and sitemaps.",
+    "original": "jeffersongoncalves/laravel-google-search-console",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

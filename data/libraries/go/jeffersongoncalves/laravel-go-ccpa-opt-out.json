@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-opt-out",
     "description": "CCPA opt-outs for Laravel for Go: Do Not Sell or Share and Limit Sensitive ledger, Global Privacy Control, 12-month re-ask.",
+    "original": "jeffersongoncalves/laravel-ccpa-opt-out",
     "status": "ported",
     "capabilities": [
         "web-analytics"

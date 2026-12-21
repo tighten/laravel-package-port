@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-segment",
     "name": "laravel-rust-segment",
     "description": "Segment client for Laravel for Rust: track, identify, page, batch and Profile API traits/events.",
+    "original": "jeffersongoncalves/laravel-segment",
     "status": "ported",
     "capabilities": [
         "web-analytics"

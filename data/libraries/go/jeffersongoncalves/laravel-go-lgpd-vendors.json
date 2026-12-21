@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-vendors",
     "description": "LGPD vendor register for Laravel for Go: data processing agreements, international transfers, periodic reviews and offboarding, with what each vendor still owes.",
+    "original": "jeffersongoncalves/laravel-lgpd-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

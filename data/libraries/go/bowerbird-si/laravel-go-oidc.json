@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-oidc",
     "name": "github.com/bowerbird-si/laravel-go-oidc",
     "description": "Go port of kovah/laravel-socialite-oidc: OpenID Connect sign-in with discovery, PKCE and ID token verification for Laravel for Go.",
+    "original": "kovah/laravel-socialite-oidc",
     "status": "in-progress",
     "capabilities": [
         "social-login",

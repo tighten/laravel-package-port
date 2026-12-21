@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-feed-parser",
     "name": "github.com/bowerbird-si/laravel-go-feed-parser",
     "description": "Fault-tolerant RSS and Atom feed parsing with HTML sanitising and feed autodiscovery for Laravel for Go (port of simplepie/simplepie).",
+    "original": "simplepie/simplepie",
     "status": "ported",
     "capabilities": [
         "sitemaps-and-feeds"

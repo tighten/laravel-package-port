@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-apollo",
     "name": "laravel-rust-apollo",
     "description": "Apollo.io API client for Laravel for Rust: people and company search, person enrichment (single and bulk) and company enrichment.",
+    "original": "jeffersongoncalves/laravel-apollo",
     "status": "ported",
     "capabilities": [
         "api-clients"

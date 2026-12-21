@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/notifications-for-rust-laravel",
     "name": "notifications-for-rust-laravel",
     "description": "Typed notifications for Laravel for Rust: an inbox, mail de-duplication, quiet hours, digests, reminders and per-user preferences.",
+    "original": "roundly-consulting/notifications-for-laravel",
     "status": "ported",
     "capabilities": [
         "email",

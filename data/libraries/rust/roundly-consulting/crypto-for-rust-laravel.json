@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/crypto-for-rust-laravel",
     "name": "crypto-for-rust-laravel",
     "description": "Strict, PHP-compatible crypto building blocks for Laravel for Rust: codecs, HMAC, HKDF, AES-256-GCM, JWS/JWK, X.509, COSE/CBOR, TOTP.",
+    "original": "roundly-consulting/crypto-for-laravel",
     "status": "ported",
     "capabilities": [
         "two-factor-authentication",

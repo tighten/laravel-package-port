@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-gtag",
     "name": "jeffersongoncalves-laravel-rust-gtag",
     "description": "Google tag (gtag.js) for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-gtag",
     "status": "ported",
     "capabilities": [
         "web-analytics"

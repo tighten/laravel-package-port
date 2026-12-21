@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log",
     "name": "laravel-rust-ccpa-audit-log",
     "description": "CCPA audit trail for Laravel for Rust: who viewed, changed, deleted or anonymized personal information, column names only, append-only and hash-chained.",
+    "original": "jeffersongoncalves/laravel-ccpa-audit-log",
     "status": "ported",
     "capabilities": [
         "activity-log"

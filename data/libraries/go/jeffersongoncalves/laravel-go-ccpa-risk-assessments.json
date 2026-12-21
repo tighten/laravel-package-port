@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments",
     "description": "CCPA/CPRA risk assessments for Laravel for Go: scored LINDDUN risks, residual risk, approval, reviews, CPPA submission.",
+    "original": "jeffersongoncalves/laravel-ccpa-risk-assessments",
     "status": "ported",
     "capabilities": [
         "security-audits"

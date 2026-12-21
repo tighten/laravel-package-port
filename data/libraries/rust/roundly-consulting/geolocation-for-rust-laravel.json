@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/geolocation-for-rust-laravel",
     "name": "geolocation-for-rust-laravel",
     "description": "Geolocation for Laravel for Rust: IP, address and reverse lookups through a provider pipeline, a native MaxMind reader, distances and spherical geometry.",
+    "original": "roundly-consulting/geolocation-for-laravel",
     "status": "ported",
     "capabilities": [
         "geolocation"

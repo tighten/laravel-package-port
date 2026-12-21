@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-carve",
     "name": "github.com/jeffersongoncalves/laravel-go-carve",
     "description": "Carve markup for Laravel for Go: named render profiles, a validation rule, plain-text excerpts and template functions.",
+    "original": "jeffersongoncalves/laravel-carve",
     "status": "ported",
     "capabilities": [
         "templating"

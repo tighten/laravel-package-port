@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-woocommerce",
     "name": "github.com/jeffersongoncalves/laravel-go-woocommerce",
     "description": "WooCommerce REST API v3 client for Laravel for Go: products, orders, customers, coupons, webhooks and reports.",
+    "original": "jeffersongoncalves/laravel-woocommerce",
     "status": "ported",
     "capabilities": [
         "api-clients"

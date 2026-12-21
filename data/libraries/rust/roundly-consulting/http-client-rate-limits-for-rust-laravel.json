@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/http-client-rate-limits-for-rust-laravel",
     "name": "http-client-rate-limits-for-rust-laravel",
     "description": "Rate limits for outgoing requests made with Laravel for Rust's HTTP client: sliding windows, compound limits, server backoff and shared stores.",
+    "original": "roundly-consulting/http-client-rate-limits-for-laravel",
     "status": "ported",
     "capabilities": [
         "rate-limiting",

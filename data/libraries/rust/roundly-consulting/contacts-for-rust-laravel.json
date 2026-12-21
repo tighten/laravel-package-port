@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/contacts-for-rust-laravel",
     "name": "contacts-for-rust-laravel",
     "description": "Contacts for Laravel for Rust models: emails, phones, URLs and addresses with one primary per kind, verification codes, vCard export and relationships.",
+    "original": "roundly-consulting/contacts-for-laravel",
     "status": "ported",
     "capabilities": [
         "phone-numbers-and-addresses"

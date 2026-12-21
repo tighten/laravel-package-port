@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-requests",
     "name": "laravel-rust-quebec-requests",
     "description": "Quebec Law 25 privacy requests for Laravel for Rust: open, verify, fulfil access/portability exports and deletion, 30-day deadline (deemed refused), overdue checks.",
+    "original": "jeffersongoncalves/laravel-quebec-requests",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

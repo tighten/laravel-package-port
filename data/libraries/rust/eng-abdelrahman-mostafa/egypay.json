@@ -4,6 +4,7 @@
     "url": "https://github.com/Eng-Abdelrahman-Mostafa/egypay",
     "name": "egypay",
     "description": "Egyptian payment gateways (Paymob, Fawry, Kashier, Geidea, PaySky, OPay, Fawaterak, PayTabs and more) behind one interface for Laravel for Rust, with signed webhooks.",
+    "original": "eng-abdelrahman-mostafa/egypay",
     "status": "ported",
     "capabilities": [
         "payments"

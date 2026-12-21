@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-livestorm",
     "name": "github.com/jeffersongoncalves/laravel-go-livestorm",
     "description": "Livestorm API v1 client for Laravel for Go: events, sessions, registrations, people, recordings, webhooks.",
+    "original": "jeffersongoncalves/laravel-livestorm",
     "status": "ported",
     "capabilities": [
         "api-clients",

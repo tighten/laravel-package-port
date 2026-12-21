@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-children",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-children",
     "description": "GDPR children's consent (Art. 8) for Laravel for Go: age checks, member state consent ages, verified guardians.",
+    "original": "jeffersongoncalves/laravel-gdpr-children",
     "status": "ported",
     "capabilities": [
         "user-administration"

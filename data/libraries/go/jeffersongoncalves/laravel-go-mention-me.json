@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-mention-me",
     "name": "github.com/jeffersongoncalves/laravel-go-mention-me",
     "description": "Mention Me referral API client for Laravel for Go.",
+    "original": "jeffersongoncalves/laravel-mention-me",
     "status": "ported",
     "capabilities": [
         "api-clients"

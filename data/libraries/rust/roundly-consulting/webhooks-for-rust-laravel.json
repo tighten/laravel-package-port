@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/webhooks-for-rust-laravel",
     "name": "webhooks-for-rust-laravel",
     "description": "Signed inbound and outbound webhooks for Laravel for Rust with Standard Webhooks and RFC 9421 signatures, retries and SSRF-guarded delivery.",
+    "original": "roundly-consulting/webhooks-for-laravel",
     "status": "ported",
     "capabilities": [
         "webhooks"

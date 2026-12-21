@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/oxblade-spaceless",
     "name": "oxblade-spaceless",
     "description": "Rust port of hedronium/spaceless-blade: remove whitespace between HTML tags with the @spaceless directive for oxblade.",
+    "original": "hedronium/spaceless-blade",
     "status": "ported",
     "capabilities": [
         "templating"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics",
     "name": "github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics",
     "description": "Cloudflare Web Analytics beacon for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-cloudflare-web-analytics",
     "status": "ported",
     "capabilities": [
         "web-analytics"

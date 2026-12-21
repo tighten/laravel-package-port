@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-npm-readme",
     "name": "github.com/jeffersongoncalves/laravel-go-npm-readme",
     "description": "Render npm package READMEs to HTML in Laravel for Go, cached per package.",
+    "original": "jeffersongoncalves/laravel-npm-readme",
     "status": "ported",
     "capabilities": [
         "templating",

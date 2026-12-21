@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-requests",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-requests",
     "description": "Quebec Law 25 privacy requests for Laravel for Go: verify, export, delete, 30-day deadline, overdue list.",
+    "original": "jeffersongoncalves/laravel-quebec-requests",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

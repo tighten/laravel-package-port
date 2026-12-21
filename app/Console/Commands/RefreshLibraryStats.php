@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
 
 #[Signature('ports:refresh-library-stats')]
-#[Description('Pull release, star, framework version and parity details for Rust and Go libraries into data/library-stats.json')]
+#[Description('Pull release, star, download, framework version and parity details for Rust and Go libraries into data/library-stats.json')]
 class RefreshLibraryStats extends Command
 {
     /**
@@ -118,6 +118,7 @@ class RefreshLibraryStats extends Command
             'crate' => $crate,
             'latest_tag' => $library->language === 'go' ? (collect($this->goVersions($library->name))->last() ?? null) : null,
             'downloads' => $crate !== null ? $this->crateDownloads($crate) : null,
+            'original_monthly_downloads' => $library->original !== null ? $this->monthlyDownloads($library->original) : null,
             'parity' => $parity === null ? null : [...$parity, 'url' => 'https://github.com/'.implode('/', array_filter([$owner, $repo, 'blob', $branch, $path, 'parity.toml']))],
         ], fn (mixed $value): bool => $value !== null);
     }
@@ -204,6 +205,16 @@ class RefreshLibraryStats extends Command
             'recent' => (int) $response->json('crate.recent_downloads', 0),
             'total' => (int) $response->json('crate.downloads', 0),
         ];
+    }
+
+    /**
+     * Monthly Packagist downloads of the PHP package a library ports.
+     */
+    protected function monthlyDownloads(string $package): ?int
+    {
+        $response = Http::timeout(15)->get("https://packagist.org/packages/{$package}.json");
+
+        return $response->successful() ? (int) $response->json('package.downloads.monthly', 0) : null;
     }
 
     /**

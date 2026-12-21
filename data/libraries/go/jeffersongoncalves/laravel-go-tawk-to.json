@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-tawk-to",
     "name": "github.com/jeffersongoncalves/laravel-go-tawk-to",
     "description": "Tawk.to live chat for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-tawk-to",
     "status": "ported",
     "capabilities": [
         "ui-components"

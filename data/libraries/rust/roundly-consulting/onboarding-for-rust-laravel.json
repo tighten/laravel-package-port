@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/onboarding-for-rust-laravel",
     "name": "onboarding-for-rust-laravel",
     "description": "Define and track multiple onboarding flows for your Laravel for Rust application: ordered steps, progress, sections, dismissals, completion events and a redirecting middleware.",
+    "original": "roundly-consulting/onboarding-for-laravel",
     "status": "ported",
     "capabilities": [
         "user-administration"

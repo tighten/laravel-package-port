@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records",
     "name": "laravel-rust-lgpd-records",
     "description": "LGPD records of processing activities (art. 37) for Laravel for Rust: controller, DPO, activities joined with declared personal data, a ROPA command and a privacy policy page.",
+    "original": "jeffersongoncalves/laravel-lgpd-records",
     "status": "ported",
     "capabilities": [
         "security-audits"

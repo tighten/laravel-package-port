@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/package-toolkit-for-rust-laravel",
     "name": "package-toolkit-for-rust-laravel",
     "description": "Building blocks for Laravel for Rust packages: translations with en/sk files, the request locale, fail-loud config values and secrets.",
+    "original": "roundly-consulting/package-toolkit-for-laravel",
     "status": "ported",
     "capabilities": [
         "package-development",

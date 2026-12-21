@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-minors",
     "name": "laravel-rust-ccpa-minors",
     "description": "CCPA/CPRA minors for Laravel for Rust: age assurance, no sale or sharing under 16 without opt-in, parent opt-in under 13 via verified guardian links.",
+    "original": "jeffersongoncalves/laravel-ccpa-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

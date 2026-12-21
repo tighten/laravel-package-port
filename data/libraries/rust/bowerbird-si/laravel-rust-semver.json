@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-semver",
     "name": "laravel-rust-semver",
     "description": "Rust port of composer/semver: parse, compare, sort and constrain versions, with Laravel for Rust validation rules.",
+    "original": "composer/semver",
     "status": "in-progress",
     "capabilities": [
         "validation",

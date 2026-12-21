@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-dsar",
     "description": "LGPD data subject requests for Laravel for Go: verify, export, erase or answer by hand, with the 15-day deadline and an overdue list.",
+    "original": "jeffersongoncalves/laravel-lgpd-dsar",
     "status": "ported",
     "capabilities": [
         "excel-import-export"

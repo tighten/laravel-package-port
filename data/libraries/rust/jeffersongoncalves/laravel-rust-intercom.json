@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-intercom",
     "name": "laravel-rust-intercom",
     "description": "Intercom REST API client for Laravel for Rust: contacts, conversations, messages, companies, tags, articles, admins and events.",
+    "original": "jeffersongoncalves/laravel-intercom",
     "status": "ported",
     "capabilities": [
         "support-tickets",

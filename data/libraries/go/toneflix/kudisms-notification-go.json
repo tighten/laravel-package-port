@@ -4,6 +4,7 @@
     "url": "https://github.com/toneflix/kudisms-notification-go",
     "name": "github.com/toneflix/kudisms-notification-go",
     "description": "Laravel for Go port of toneflix/kudisms-notification.",
+    "original": "toneflix/kudisms-notification",
     "status": "ported",
     "capabilities": [
         "sms"

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-segment",
     "name": "github.com/jeffersongoncalves/laravel-go-segment",
     "description": "Segment client for Laravel for Go: Tracking API (track, identify, page, batch) and Profile API.",
+    "original": "jeffersongoncalves/laravel-segment",
     "status": "ported",
     "capabilities": [
         "web-analytics"

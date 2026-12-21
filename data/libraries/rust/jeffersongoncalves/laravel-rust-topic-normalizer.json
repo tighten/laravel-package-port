@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer",
     "name": "laravel-rust-topic-normalizer",
     "description": "Normalize free-form tags into unique GitHub-style topic slugs in Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-topic-normalizer",
     "status": "ported",
     "capabilities": [
         "tags",

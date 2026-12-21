@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-centrifugo",
     "name": "github.com/jeffersongoncalves/laravel-go-centrifugo",
     "description": "Centrifugo client for Laravel for Go: broadcast through the server API and sign HS256 connection/subscription JWTs.",
+    "original": "jeffersongoncalves/laravel-centrifugo",
     "status": "ported",
     "capabilities": [
         "websockets"

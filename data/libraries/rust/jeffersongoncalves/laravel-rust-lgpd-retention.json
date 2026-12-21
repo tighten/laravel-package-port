@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention",
     "name": "laravel-rust-lgpd-retention",
     "description": "LGPD retention (art. 15 and 16) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore.",
+    "original": "jeffersongoncalves/laravel-lgpd-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

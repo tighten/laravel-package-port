@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-crawler-detect",
     "name": "github.com/bowerbird-si/laravel-go-crawler-detect",
     "description": "Bot, crawler and spider detection from the User-Agent and related headers for Laravel for Go (port of jaybizzle/crawler-detect).",
+    "original": "jaybizzle/crawler-detect",
     "status": "in-progress",
     "capabilities": [
         "user-agent-detection",

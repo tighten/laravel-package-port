@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-locales",
     "name": "laravel-rust-locales",
     "description": "Available, installed and protected locales, locale aliases, and native and localized locale names for Laravel for Rust (port of laravel-lang/locales, locale-list and native-locale-names).",
+    "original": "laravel-lang/locales",
     "status": "ported",
     "capabilities": [
         "translations"

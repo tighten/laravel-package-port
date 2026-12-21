@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors",
     "name": "github.com/jeffersongoncalves/laravel-go-gdpr-vendors",
     "description": "GDPR vendor register for Laravel for Go: Art. 28 DPA checklist, transfers outside the EEA, reviews and offboarding.",
+    "original": "jeffersongoncalves/laravel-gdpr-vendors",
     "status": "ported",
     "capabilities": [
         "security-audits"

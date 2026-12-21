@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/oxblade-string",
     "name": "oxblade-string",
     "description": "Rust port of wpb/string-blade-compiler: render Blade templates from strings and model fields with oxblade.",
+    "original": "wpb/string-blade-compiler",
     "status": "in-progress",
     "capabilities": [
         "templating"

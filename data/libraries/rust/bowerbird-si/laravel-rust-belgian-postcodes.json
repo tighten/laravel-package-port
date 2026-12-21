@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-belgian-postcodes",
     "name": "laravel-rust-belgian-postcodes",
     "description": "Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities, provinces and regions with lookups both ways, for Laravel for Rust.",
+    "original": "optiosteam/belgian-region-zip",
     "status": "in-progress",
     "capabilities": [
         "phone-numbers-and-addresses"

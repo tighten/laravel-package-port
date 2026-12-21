@@ -4,6 +4,7 @@
     "url": "https://github.com/Linkxtr/laravel-biopage-go",
     "name": "github.com/Linkxtr/laravel-biopage-go",
     "description": "Branded link-in-bio pages with tracked short links, QR codes, retargeting pixels and funnel analytics for Laravel for Go.",
+    "original": "linkxtr/laravel-biopage",
     "status": "ported",
     "capabilities": [
         "redirects",

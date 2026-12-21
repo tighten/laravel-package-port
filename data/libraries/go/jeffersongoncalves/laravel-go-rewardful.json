@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-rewardful",
     "name": "github.com/jeffersongoncalves/laravel-go-rewardful",
     "description": "Rewardful API client for Laravel for Go: affiliates, affiliate links, referrals and commissions.",
+    "original": "jeffersongoncalves/laravel-rewardful",
     "status": "ported",
     "capabilities": [
         "api-clients",

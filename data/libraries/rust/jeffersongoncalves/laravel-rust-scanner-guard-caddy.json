@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-caddy",
     "name": "laravel-rust-scanner-guard-caddy",
     "description": "Caddy denylist sink for laravel-rust-scanner-guard: banned IPs in a client_ip matcher + abort snippet, reloaded on change.",
+    "original": "jeffersongoncalves/laravel-scanner-guard-caddy",
     "status": "ported",
     "capabilities": [
         "bot-protection"

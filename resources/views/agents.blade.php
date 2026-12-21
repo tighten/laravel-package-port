@@ -5,7 +5,7 @@
     ['GET', route('api.resolve', ['package' => 'spatie/laravel-permission', 'language' => 'go']), 'The Rust or Go equivalent of one PHP package, best option first.'],
     ['POST', route('api.composer-plan', ['language' => 'go']), 'Send a composer.json as the body; get a verdict and the closest package for each dependency.'],
     ['GET', route('api.packages.index'), 'Every tracked PHP package with its port status per language.'],
-    ['GET', route('api.libraries.index'), 'Every listed Rust and Go library. Add include_unlisted=1 for ones without a release yet.'],
+    ['GET', route('api.libraries.index'), 'Every listed Rust and Go library. Add include_unlisted=1 for ones still below the listing bar, such as no release yet.'],
     ['GET', route('api.capabilities.index'), 'Every capability, such as roles-and-permissions or pdf-generation.'],
 ])
 <x-layout

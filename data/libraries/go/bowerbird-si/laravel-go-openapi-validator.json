@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-openapi-validator",
     "name": "github.com/bowerbird-si/laravel-go-openapi-validator",
     "description": "HTTP request and response validation against OpenAPI 3.0 and 3.1 documents for Laravel for Go (port of league/openapi-psr7-validator).",
+    "original": "league/openapi-psr7-validator",
     "status": "ported",
     "capabilities": [
         "api-documentation",

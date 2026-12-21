@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/oxblade-mobile-detect",
     "name": "oxblade-mobile-detect",
     "description": "Rust port of riverskies/laravel-mobile-detect: device detection Blade directives such as @desktop, @mobile, @tablet and @handheld for oxblade and Laravel for Rust.",
+    "original": "riverskies/laravel-mobile-detect",
     "status": "in-progress",
     "capabilities": [
         "user-agent-detection",

@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-dataforseo",
     "name": "github.com/jeffersongoncalves/laravel-go-dataforseo",
     "description": "DataForSEO v3 API client for Laravel for Go: SERP, keyword data, backlinks, on-page audit and DataForSEO Labs.",
+    "original": "jeffersongoncalves/laravel-dataforseo",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

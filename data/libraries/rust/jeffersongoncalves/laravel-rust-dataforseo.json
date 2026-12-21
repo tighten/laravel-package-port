@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-dataforseo",
     "name": "laravel-rust-dataforseo",
     "description": "DataForSEO v3 API client (SERP, keywords, backlinks, on-page, Labs) for Laravel for Rust.",
+    "original": "jeffersongoncalves/laravel-dataforseo",
     "status": "ported",
     "capabilities": [
         "seo-meta-tags",

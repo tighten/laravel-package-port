@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-vobject",
     "name": "github.com/bowerbird-si/laravel-go-vobject",
     "description": "iCalendar and vCard parsing, validation, conversion and recurrence expansion for Laravel for Go (port of sabre/vobject).",
+    "original": "sabre/vobject",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars"

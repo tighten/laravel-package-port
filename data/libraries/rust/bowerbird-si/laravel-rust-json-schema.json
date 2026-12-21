@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-rust-json-schema",
     "name": "laravel-rust-json-schema",
     "description": "JSON Schema validation for drafts 3 to 2019-09 with $ref resolution for Laravel for Rust (port of justinrainbow/json-schema).",
+    "original": "justinrainbow/json-schema",
     "status": "in-progress",
     "capabilities": [
         "validation"

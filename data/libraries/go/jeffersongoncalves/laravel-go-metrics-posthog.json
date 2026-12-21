@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-metrics-posthog",
     "name": "github.com/jeffersongoncalves/laravel-go-metrics-posthog",
     "description": "PostHog web analytics through HogQL for Laravel for Go, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-posthog",
     "status": "ported",
     "capabilities": [
         "web-analytics",

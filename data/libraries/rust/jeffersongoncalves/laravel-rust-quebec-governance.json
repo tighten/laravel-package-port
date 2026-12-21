@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance",
     "name": "laravel-rust-quebec-governance",
     "description": "Quebec Law 25 governance for Laravel for Rust: person in charge, governance policies, processing activities joined with declared personal information, gaps, and a privacy policy in English and French.",
+    "original": "jeffersongoncalves/laravel-quebec-governance",
     "status": "ported",
     "capabilities": [
         "security-audits"

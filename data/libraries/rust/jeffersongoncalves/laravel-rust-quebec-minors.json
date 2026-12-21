@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-quebec-minors",
     "name": "laravel-rust-quebec-minors",
     "description": "Quebec Law 25 minors for Laravel for Rust: age assurance that expires, parental consent under 14 (ss. 4.1 and 14), verified guardian links, profiling off for minors (s. 8.1), adult-only middleware.",
+    "original": "jeffersongoncalves/laravel-quebec-minors",
     "status": "ported",
     "capabilities": [
         "user-administration"

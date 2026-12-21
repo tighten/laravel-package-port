@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy",
     "name": "github.com/jeffersongoncalves/laravel-go-us-privacy",
     "description": "US state privacy laws (CCPA/CPRA, VCDPA, CPA, 18 states) for Laravel for Go: rules, thresholds, request deadlines.",
+    "original": "jeffersongoncalves/laravel-us-privacy",
     "status": "ported",
     "capabilities": [
         "security-audits"

@@ -4,6 +4,7 @@
     "url": "https://github.com/bowerbird-si/laravel-go-rrule",
     "name": "github.com/bowerbird-si/laravel-go-rrule",
     "description": "RFC 5545 recurrence rules and recurrence sets with human-readable descriptions for Laravel for Go (port of rlanvin/php-rrule).",
+    "original": "rlanvin/php-rrule",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars"

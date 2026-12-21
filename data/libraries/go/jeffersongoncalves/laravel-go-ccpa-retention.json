@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-retention",
     "name": "github.com/jeffersongoncalves/laravel-go-ccpa-retention",
     "description": "CCPA retention for Laravel for Go: anonymize personal information when its retention period ends, daily and idempotent.",
+    "original": "jeffersongoncalves/laravel-ccpa-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

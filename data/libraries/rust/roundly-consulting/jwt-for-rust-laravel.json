@@ -4,6 +4,7 @@
     "url": "https://github.com/roundly-consulting/jwt-for-rust-laravel",
     "name": "jwt-for-rust-laravel",
     "description": "RS256 user tokens, HS256 service tokens, request guards, a jti denylist and a recording fake for Laravel for Rust, wire-compatible with jwt-for-laravel.",
+    "original": "roundly-consulting/jwt-for-laravel",
     "status": "ported",
     "capabilities": [
         "api-tokens",

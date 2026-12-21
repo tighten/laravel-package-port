@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-gtm",
     "name": "github.com/jeffersongoncalves/laravel-go-gtm",
     "description": "Google Tag Manager snippets for Laravel for Go, configured from the database.",
+    "original": "jeffersongoncalves/laravel-gtm",
     "status": "ported",
     "capabilities": [
         "web-analytics"

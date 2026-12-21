@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-queue-management",
     "name": "laravel-rust-queue-management",
     "description": "Inspect and manage Laravel for Rust queues from code: pending, failed and batched jobs; retry, forget, flush, delete.",
+    "original": "jeffersongoncalves/laravel-queue-management",
     "status": "ported",
     "capabilities": [
         "message-queues"

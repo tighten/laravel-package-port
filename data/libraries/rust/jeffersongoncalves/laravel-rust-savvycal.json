@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-savvycal",
     "name": "laravel-rust-savvycal",
     "description": "SavvyCal API client for Laravel for Rust: scheduling links, slots, events and webhooks.",
+    "original": "jeffersongoncalves/laravel-savvycal",
     "status": "ported",
     "capabilities": [
         "dates-and-calendars",

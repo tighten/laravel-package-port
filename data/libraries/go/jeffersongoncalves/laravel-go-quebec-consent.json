@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-consent",
     "name": "github.com/jeffersongoncalves/laravel-go-quebec-consent",
     "description": "Quebec Law 25 consent for Laravel for Go: cookie banner endpoint, append-only ledger, visitor claim on login.",
+    "original": "jeffersongoncalves/laravel-quebec-consent",
     "status": "ported",
     "capabilities": [
         "web-analytics"

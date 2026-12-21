@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out",
     "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out",
     "description": "Opt-out of sale, sharing, targeted ads and profiling for Laravel for Go, honoring Global Privacy Control.",
+    "original": "jeffersongoncalves/laravel-us-privacy-opt-out",
     "status": "ported",
     "capabilities": [
         "web-analytics"

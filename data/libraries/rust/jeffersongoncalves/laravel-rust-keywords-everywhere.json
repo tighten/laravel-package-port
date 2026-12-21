@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere",
     "name": "laravel-rust-keywords-everywhere",
     "description": "Keywords Everywhere API v1 client for Laravel for Rust: keyword data, related and PASF keywords, domain and URL keywords, traffic and backlinks, credits.",
+    "original": "jeffersongoncalves/laravel-keywords-everywhere",
     "status": "ported",
     "capabilities": [
         "api-clients"

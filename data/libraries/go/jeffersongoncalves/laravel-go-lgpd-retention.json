@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-retention",
     "name": "github.com/jeffersongoncalves/laravel-go-lgpd-retention",
     "description": "LGPD retention for Laravel for Go: anonymize personal data daily once its retention period ends, idempotent and reapplied after backup restores.",
+    "original": "jeffersongoncalves/laravel-lgpd-retention",
     "status": "ported",
     "capabilities": [
         "model-history"

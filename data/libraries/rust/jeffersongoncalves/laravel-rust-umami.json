@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-umami",
     "name": "jeffersongoncalves-laravel-rust-umami",
     "description": "Umami Analytics script for Laravel for Rust, configured from the database.",
+    "original": "jeffersongoncalves/laravel-umami",
     "status": "ported",
     "capabilities": [
         "web-analytics"

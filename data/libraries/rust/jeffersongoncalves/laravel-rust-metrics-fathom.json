@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom",
     "name": "jeffersongoncalves-laravel-rust-metrics-fathom",
     "description": "Fathom Analytics API client for Laravel for Rust, credentials stored in the database.",
+    "original": "jeffersongoncalves/laravel-metrics-fathom",
     "status": "ported",
     "capabilities": [
         "web-analytics",

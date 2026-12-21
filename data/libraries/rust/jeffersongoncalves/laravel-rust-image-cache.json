@@ -4,6 +4,7 @@
     "url": "https://github.com/jeffersongoncalves/laravel-rust-image-cache",
     "name": "laravel-rust-image-cache",
     "description": "SSRF-safe fetch-and-persist cache for remote images on a Laravel for Rust disk: images only, content-addressed blobs, negative cache, prune.",
+    "original": "jeffersongoncalves/laravel-image-cache",
     "status": "ported",
     "capabilities": [
         "image-processing",
