@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/halogenhq/halogen-permissions/tree/main/go",
+    "name": "github.com/halogenhq/halogen-permissions/go",
+    "description": "Roles and permissions plugin for the Halogen admin panel on Laravel for Go, with a roles page that grants the panel's abilities, built on Spatie's laravel-permission port.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}

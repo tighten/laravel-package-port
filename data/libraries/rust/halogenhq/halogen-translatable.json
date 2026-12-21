@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-translatable/tree/main/rust",
+    "name": "halogen-translatable",
+    "description": "Translatable fields, columns and a content language switcher for the Halogen admin panel on Laravel for Rust, built on Spatie's laravel-translatable port.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-translatable"
+        }
+    ]
+}

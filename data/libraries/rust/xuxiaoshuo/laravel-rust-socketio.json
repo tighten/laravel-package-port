@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/xuxiaoshuo/laravel-rust-socketio",
+    "name": "laravel-socketio",
+    "description": "A Socket.IO v4 server for Laravel for Rust with rooms, namespaces, acks, connection state recovery and a Redis Streams cluster adapter.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/reverb"
+        }
+    ]
+}

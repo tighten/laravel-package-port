@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-permissions/tree/main/rust",
+    "name": "halogen-permissions",
+    "description": "Roles and permissions plugin for the Halogen admin panel on Laravel for Rust, with a roles page that grants the panel's abilities, built on Spatie's laravel-permission port.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}
