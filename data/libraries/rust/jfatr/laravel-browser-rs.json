@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jfatr/laravel-browser-rs",
+    "name": "laravel-browser-rs",
+    "description": "Playwright browser tests for Laravel for Rust that drive a separate frontend, such as a Next.js app, against the test's own database transaction, fakes and clock.",
+    "status": "ported",
+    "capabilities": [
+        "browser-testing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/dusk"
+        }
+    ]
+}

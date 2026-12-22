@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/xavizera/laravel-cloud-domains/tree/main/go",
+    "name": "github.com/xavizera/laravel-cloud-domains/go",
+    "description": "Lets customers of a multi-tenant Laravel for Go app on Laravel Cloud connect their own domains, with DNS instructions, status tracking and tenant lookup by host.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy"
+    ]
+}

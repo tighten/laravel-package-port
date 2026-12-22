@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/xavizera/laravel-cloud-domains/tree/main/rust",
+    "name": "laravel-cloud-domains",
+    "description": "Lets customers of a multi-tenant Laravel for Rust app on Laravel Cloud connect their own domains, with DNS instructions, status tracking and tenant lookup by host.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy"
+    ]
+}

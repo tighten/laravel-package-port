@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hadikhanian/laravel-rust-persian",
+    "name": "laravel-rust-persian",
+    "description": "Jalali dates on Laravel for Rust's own date types, Persian digit and text normalization, and Toman and Rial money formatting.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "money-and-currency"
+    ]
+}
