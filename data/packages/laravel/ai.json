@@ -9,10 +9,16 @@
     ],
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/itsmirik/laravel-go-ai",
-            "url": "https://github.com/itsmirik/laravel-go-ai",
+            "status": "built-in",
+            "name": "laravel-go",
+            "url": "https://github.com/laravel/go-framework",
+            "notes": "The AI SDK ships with Laravel for Go as go.laravel.com/ai (since v0.5.0): agents, tools, structured output, streaming, embeddings, images, audio and classification. Docs: https://laravel.com/go/ai",
             "alternatives": [
+                {
+                    "name": "github.com/itsmirik/laravel-go-ai",
+                    "url": "https://github.com/itsmirik/laravel-go-ai",
+                    "relation": "port"
+                },
                 {
                     "name": "github.com/firebase/genkit/go",
                     "url": "https://github.com/genkit-ai/genkit",
@@ -34,10 +40,16 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-ai",
-            "url": "https://github.com/rivervo/laravel-ai",
+            "status": "built-in",
+            "name": "laravel-rust-ai",
+            "url": "https://github.com/laravel/rust-framework",
+            "notes": "The AI SDK ships with Laravel for Rust as the laravel-rust-ai crate (since 0.5.0): typed agents, tools, structured output, streaming, conversations, embeddings, images, audio and transcription, with fakes for tests. Docs: https://laravel.com/rust/ai",
             "alternatives": [
+                {
+                    "name": "laravel-ai",
+                    "url": "https://github.com/rivervo/laravel-ai",
+                    "relation": "port"
+                },
                 {
                     "name": "laravel-ai-rs",
                     "url": "https://github.com/carrot-on-the-horse/laravel-ai-rs",
