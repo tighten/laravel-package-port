@@ -1,0 +1,27 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "crenspire/laravel-whatsapp",
+    "description": "Laravel WhatsApp Business API package",
+    "repository": "https://github.com/crenspire/laravel-whatsapp",
+    "first_party": false,
+    "capabilities": [
+        "chat-notifications",
+        "api-clients"
+    ],
+    "ports": {
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/crenspire/laravel-go-whatsapp",
+            "url": "https://github.com/crenspire/laravel-go-whatsapp",
+            "official": true,
+            "notes": "Not published on the Go module proxy yet. Crenspire's official Go port: templates, media, interactive messages, webhooks, message log, notifications and a test fake."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "crenspire-whatsapp",
+            "url": "https://github.com/crenspire/laravel-rust-whatsapp",
+            "official": true,
+            "notes": "Not published on crates.io yet. Crenspire's official Rust port: templates, media, interactive messages, webhooks, message log, notifications and a test fake."
+        }
+    }
+}

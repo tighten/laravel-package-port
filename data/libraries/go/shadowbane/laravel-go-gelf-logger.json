@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/shadowbane/laravel-go-gelf-logger",
+    "name": "github.com/shadowbane/laravel-go-gelf-logger",
+    "description": "Ship Laravel for Go logs to Graylog, VictoriaLogs or any GELF 1.1 server over UDP or TCP.",
+    "status": "ported",
+    "capabilities": [
+        "log-viewer",
+        "application-monitoring"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-css-parser",
+    "name": "laravel-rust-css-parser",
+    "description": "Rust port of sabberworm/php-css-parser: CSS parser, AST, mutation and OutputFormat renderer for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ]
+}

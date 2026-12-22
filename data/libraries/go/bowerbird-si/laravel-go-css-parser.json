@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-css-parser",
+    "name": "github.com/bowerbird-si/laravel-go-css-parser",
+    "description": "Go port of sabberworm/php-css-parser: CSS parser, document AST, mutation and OutputFormat renderer for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ]
+}

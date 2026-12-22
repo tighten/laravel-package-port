@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "yorcreative/laravel-scrubber",
+    "description": "A laravel package that scrubs sensitive information for you.",
+    "repository": "https://github.com/YorCreative/Laravel-Scrubber",
+    "first_party": false,
+    "capabilities": [
+        "log-viewer"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "scrubber-laravel",
+            "url": "https://github.com/YorCreative/Rust-Scrubber",
+            "official": true,
+            "notes": "YorCreative's official Rust port: the scrubber crate for text, JSON and tracing/log output, a CLI filter, and scrubber-laravel for Laravel for Rust log channels."
+        }
+    }
+}
