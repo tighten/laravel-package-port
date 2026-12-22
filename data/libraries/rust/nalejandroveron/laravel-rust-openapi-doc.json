@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/nalejandroveron/laravel-rust-openapi-doc",
+    "name": "laravel-rust-openapi-doc",
+    "description": "OpenAPI 3.1 documents for Laravel for Rust from routes and validation rules, with a CLI export and Scalar or Swagger UI docs.",
+    "status": "ported",
+    "capabilities": [
+        "api-documentation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "dedoc/scramble"
+        }
+    ]
+}
