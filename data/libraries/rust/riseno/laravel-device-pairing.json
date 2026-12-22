@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-device-pairing",
+    "name": "laravel-device-pairing",
+    "description": "Pairs a device to an account or organization by QR code or short code for Laravel for Rust, giving it its own scoped token.",
+    "status": "ported",
+    "capabilities": [
+        "api-tokens",
+        "qr-codes-and-barcodes"
+    ]
+}

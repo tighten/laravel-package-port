@@ -1,8 +1,8 @@
 {
     "$schema": "../../../schema/library.schema.json",
     "language": "go",
-    "url": "https://github.com/axvilab/wiretap/tree/master/go/wiretap-laravel",
-    "name": "github.com/axvilab/wiretap/go/wiretap-laravel",
+    "url": "https://github.com/axvilab/wiretap-laravel-go",
+    "name": "github.com/axvilab/wiretap-laravel-go",
     "description": "Sends a Laravel for Go app's requests, queries, jobs, logs and errors to a self-hosted Wiretap inspector.",
     "status": "ported",
     "capabilities": [
@@ -17,7 +17,7 @@
         },
         {
             "type": "wire-compatible-with",
-            "target": "rust:github.com/axvilab/wiretap/rust/wiretap-laravel",
+            "target": "rust:github.com/axvilab/wiretap-laravel-rs",
             "notes": "Both adapters report to the same Wiretap server, so a request through Rust and Go apps shows as one trace"
         }
     ]

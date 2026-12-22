@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/crenspire/laravel-rust-msg91",
+    "name": "crenspire-msg91",
+    "description": "MSG91 OTPs, DLT-approved SMS, WhatsApp messages and email for Laravel for Rust, with notification channels and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "sms",
+        "one-time-passwords"
+    ]
+}
