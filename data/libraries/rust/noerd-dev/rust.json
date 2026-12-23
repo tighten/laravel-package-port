@@ -1,9 +1,9 @@
 {
     "$schema": "../../../schema/library.schema.json",
     "language": "rust",
-    "url": "https://github.com/noerd-dev/rust",
+    "url": "https://github.com/noerd-dev/noerd-rust",
     "name": "noerd",
-    "description": "Noerd for Laravel for Rust: the screen runtime, tenants and the YAML-driven lists and details behind the noerd Vue frontend.",
+    "description": "Noerd for Laravel for Rust: multi-tenant business apps and admin panels from YAML, with Inertia and React lists, forms and a REST API.",
     "status": "ported",
     "capabilities": [
         "admin-panels",

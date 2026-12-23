@@ -7,5 +7,17 @@
     "capabilities": [
         "geolocation"
     ],
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel for Go port yet. laravel-postgis-go has typed geometry fields, spatial filters, ordering by distance and GeoJSON, but only on PostgreSQL with PostGIS, without the package's MySQL and MariaDB support.",
+            "alternatives": [
+                {
+                    "name": "github.com/muimsd/laravel-postgis-go",
+                    "url": "https://github.com/muimsd/laravel-postgis-go",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
 }

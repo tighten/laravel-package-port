@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hadikhanian/laravel-rust-sms",
+    "name": "laravel-rust-sms",
+    "description": "SMS, voice OTP and messenger delivery for Laravel for Rust over Iranian gateways, with message length checks and one-time password verification.",
+    "status": "ported",
+    "capabilities": [
+        "sms",
+        "one-time-passwords"
+    ]
+}
