@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-chat",
+    "name": "laravel-chat",
+    "description": "Conversations for Laravel for Rust: threads with members, retry-safe messages, replies, files, reactions, read cursors and catch-up by sequence, with live hints over Reverb.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-organization",
+            "notes": "Optional, behind the organization feature"
+        }
+    ]
+}
