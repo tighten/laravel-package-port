@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sonalidudhia/image-twins",
+    "name": "image-twins",
+    "description": "Duplicate and near-duplicate image detection with stored fingerprints, a validation rule and an index command for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "image-processing",
+        "file-uploads"
+    ]
+}

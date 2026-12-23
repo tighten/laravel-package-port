@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/petecoop/mantle",
+    "name": "github.com/petecoop/mantle",
+    "description": "Runs a Laravel for Go app's web server, Pusher-protocol WebSockets, queue worker and scheduler in one process.",
+    "status": "ported",
+    "capabilities": [
+        "websockets",
+        "message-queues",
+        "deployment"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/reverb"
+        }
+    ]
+}

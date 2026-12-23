@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amirbrooks/laravel-rust-au",
+    "name": "laravel-rust-au",
+    "description": "Australian ABN, ACN, BSB, GST, state and postcode checks and form rules for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "phone-numbers-and-addresses"
+    ]
+}
