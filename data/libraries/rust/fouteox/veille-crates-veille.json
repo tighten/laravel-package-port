@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/fouteox/veille/tree/main/crates/veille",
+    "name": "veille",
+    "description": "Sends a Laravel for Rust app's requests, jobs, commands, scheduled tasks, queries and errors to Veille, a self-hosted monitoring server.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring",
+        "error-tracking"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/nightwatch"
+        }
+    ]
+}

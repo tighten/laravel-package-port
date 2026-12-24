@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/EhmetSys/laravel-makemigration",
+    "name": "laravel-makemigration",
+    "description": "Command-line tool that writes Laravel for Rust migrations for the tables and columns your #[model] structs have but your migrations lack.",
+    "status": "ported",
+    "capabilities": [
+        "database-reverse-engineering"
+    ]
+}

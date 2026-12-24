@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "musonza/chat",
+    "description": "Chat Package for Laravel",
+    "repository": "https://github.com/musonza/chat",
+    "first_party": false,
+    "capabilities": [
+        "websockets"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "musonza-chat",
+            "url": "https://github.com/musonza/chat-rust",
+            "official": true,
+            "notes": "Redesigned for Rust by the package's author; early access 0.1 release."
+        }
+    }
+}
