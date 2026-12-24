@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/matchalatte-laravel-rust",
+    "name": "matchalatte-laravel",
+    "description": "Coffee shop backend engine for Laravel for Rust that ties catalogue, kitchen, stock, purchasing, outlets, loyalty, orders and day close into one Cafe service.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/nanasmadu-laravel-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sarvamel/salakbali-laravel-rust"
+        }
+    ]
+}

@@ -28,6 +28,12 @@
                     "name": "github.com/adrum/laravel-go-passport-oidc",
                     "url": "https://github.com/adrum/laravel-go-passport-oidc",
                     "relation": "plugin"
+                },
+                {
+                    "name": "github.com/lavluda/passport",
+                    "url": "https://github.com/lavluda/passport",
+                    "relation": "similar",
+                    "wire_compatible": "Passport's RS256 access tokens, oauth_access_tokens and oauth_clients tables"
                 }
             ]
         },

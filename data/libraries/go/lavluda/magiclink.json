@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/lavluda/magiclink",
+    "name": "github.com/lavluda/magiclink",
+    "description": "Expiring, visit-limited, signed magic links for Laravel for Go that share the magic_links table, link format and signatures of cesargb/laravel-magiclink.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

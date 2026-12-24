@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/lavluda/sdkhttp",
+    "name": "github.com/lavluda/sdkhttp",
+    "description": "An http.Client for third-party SDKs that sends their requests through the Laravel for Go HTTP client, so they are traced, logged and fakeable in tests.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "testing"
+    ]
+}

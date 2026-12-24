@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-database-truncation",
+    "name": "laravel-database-truncation",
+    "description": "Test databases whose writes really commit for Laravel for Rust: a fresh database per test, or Laravel's DatabaseTruncation that empties tables before each test.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ]
+}

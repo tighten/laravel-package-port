@@ -13,7 +13,14 @@
             "name": "musonza-chat",
             "url": "https://github.com/musonza/chat-rust",
             "official": true,
-            "notes": "Redesigned for Rust by the package's author; early access 0.1 release."
+            "notes": "Redesigned for Rust by the package's author; early access 0.1 release.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-chat",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-chat",
+                    "relation": "similar"
+                }
+            ]
         }
     }
 }
