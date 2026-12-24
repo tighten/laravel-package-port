@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-azure-storage",
+    "name": "laravel-azure-storage",
+    "description": "Azure Blob Storage disk for Laravel for Rust with streaming uploads, SAS temporary URLs, managed identity and an in-memory fake.",
+    "status": "ported",
+    "capabilities": [
+        "file-storage"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "azure-oss/storage-blob-laravel"
+        }
+    ]
+}

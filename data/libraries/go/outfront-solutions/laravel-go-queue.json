@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Outfront-Solutions/laravel-go-queue",
+    "name": "github.com/Outfront-Solutions/laravel-go-queue",
+    "description": "Outfront Cloud queue driver for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/pk-courier",
+    "name": "pk-courier",
+    "description": "Unofficial TCS, Leopards, PostEx and Trax courier client for booking and tracking shipments, with a Laravel for Rust integration.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

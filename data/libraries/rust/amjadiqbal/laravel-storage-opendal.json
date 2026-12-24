@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-storage-opendal",
+    "name": "laravel-storage-opendal",
+    "description": "Custom storage disks for Laravel for Rust through a driver trait, with every Apache OpenDAL service available as a disk.",
+    "status": "ported",
+    "capabilities": [
+        "file-storage"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-soft-deletes",
+    "name": "laravel-soft-deletes",
+    "description": "Soft deletes for Laravel for Rust models: trashed, restore, force delete, trashed query filters, events and pruning.",
+    "status": "ported",
+    "capabilities": [
+        "model-history"
+    ]
+}

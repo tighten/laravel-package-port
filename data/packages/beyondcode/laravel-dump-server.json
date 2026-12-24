@@ -7,5 +7,12 @@
     "capabilities": [
         "debugging"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-dump-server",
+            "url": "https://github.com/amjadiqbal/laravel-dump-server",
+            "notes": "dump!/dd! sent to a dump server with terminal, HTML, JSON lines and live browser output. Early v0.x release."
+        }
+    }
 }

@@ -7,5 +7,12 @@
     "capabilities": [
         "data-objects"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-collection-macros",
+            "url": "https://github.com/amjadiqbal/laravel-collection-macros",
+            "notes": "About 80 of the macros as extension traits on Vec, slices, iterators and maps, since Laravel Rust has no Collection type. Early v0.x release."
+        }
+    }
 }

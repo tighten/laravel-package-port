@@ -7,5 +7,12 @@
     "capabilities": [
         "model-history"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cascade-soft-deletes",
+            "url": "https://github.com/amjadiqbal/laravel-cascade-soft-deletes",
+            "notes": "Cascading soft delete, restore and force delete for Laravel Rust models, with pivots, morphs and restrict. Early v0.x release."
+        }
+    }
 }

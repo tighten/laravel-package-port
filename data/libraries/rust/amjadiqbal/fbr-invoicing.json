@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/fbr-invoicing",
+    "name": "fbr-invoicing",
+    "description": "Unofficial FBR (Pakistan) Digital Invoicing and POS client with a Laravel for Rust service provider and queued submission jobs.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}

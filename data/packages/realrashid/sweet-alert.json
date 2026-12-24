@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "realrashid/sweet-alert",
+    "description": "A beautiful, responsive, customizable, accessible (WAI-ARIA) replacement for JavaScript popup boxes for Laravel - rebuilt with a fluent, Laravel-native API.",
+    "repository": "https://github.com/realrashid/sweet-alert",
+    "first_party": false,
+    "capabilities": [
+        "flash-messages",
+        "ui-components"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sweetalert",
+            "url": "https://github.com/amjadiqbal/laravel-sweetalert",
+            "notes": "SweetAlert2 popups, toasts and confirm dialogs with flash support, plus the original SweetAlert as a second mode. Early v0.x release."
+        }
+    }
+}

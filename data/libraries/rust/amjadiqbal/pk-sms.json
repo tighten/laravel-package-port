@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/pk-sms",
+    "name": "pk-sms",
+    "description": "Pakistan SMS and OTP gateways with failover and global fallbacks, plus a Laravel for Rust service provider and notification channel.",
+    "status": "ported",
+    "capabilities": [
+        "sms",
+        "one-time-passwords"
+    ]
+}

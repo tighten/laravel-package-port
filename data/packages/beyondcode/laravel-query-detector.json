@@ -8,6 +8,12 @@
         "debugging"
     ],
     "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-query-detector",
+            "url": "https://github.com/amjadiqbal/laravel-query-detector",
+            "notes": "N+1, duplicate and slow query detection with query budgets, fix hints and strict mode for CI. Early v0.x release."
+        },
         "go": {
             "status": "ported",
             "name": "github.com/orhan17/laravel-query-detector-go",

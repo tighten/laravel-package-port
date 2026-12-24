@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/invokable/laravel-rust-copilot",
+    "name": "laravel-rust-copilot",
+    "description": "GitHub Copilot as a text generation provider for the Laravel for Rust AI API, built on the official Copilot SDK.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "laravel/ai"
+        }
+    ]
+}

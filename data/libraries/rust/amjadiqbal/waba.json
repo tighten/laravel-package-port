@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/waba",
+    "name": "waba",
+    "description": "WhatsApp Business Cloud API client with messages, templates, signed webhooks, campaigns and a Laravel for Rust integration.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "webhooks"
+    ]
+}

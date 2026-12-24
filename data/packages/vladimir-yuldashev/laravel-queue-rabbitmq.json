@@ -15,8 +15,10 @@
             "notes": "RabbitMQ queue driver that follows v15 of the PHP package, so Rust workers and PHP apps can share queues, delay queues and message headers."
         },
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-go-queue-rabbitmq is an independent RabbitMQ queue driver for Laravel for Go (v0.3 development snapshot), not a port of this package.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-rabbitmq-go",
+            "url": "https://github.com/orhan17/laravel-rabbitmq-go",
+            "notes": "Durable jobs, delay queues shared with the PHP package, exchanges, quorum queues and dead letters. Early v0.x release.",
             "alternatives": [
                 {
                     "name": "github.com/abdulsalamalkhatib96/laravel-go-queue-rabbitmq",

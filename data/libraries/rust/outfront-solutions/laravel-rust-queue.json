@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Outfront-Solutions/laravel-rust-queue",
+    "name": "outfront-laravel-queue",
+    "description": "Outfront Cloud queue driver for Laravel for Rust; released on GitHub but not published on crates.io yet.",
+    "status": "in-progress",
+    "capabilities": [
+        "message-queues"
+    ]
+}
