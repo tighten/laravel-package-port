@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-rota",
+    "name": "laravel-rota",
+    "description": "Rotas for Laravel for Rust: who has it when from a repeating cycle of days, with handovers, proposed and accepted swaps, history and events.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-organization",
+            "notes": "Optional, behind the organization feature"
+        }
+    ]
+}

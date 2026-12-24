@@ -14,7 +14,14 @@
             "name": "github.com/spatie/laravel-medialibrary-go",
             "url": "https://github.com/spatie/laravel-medialibrary-go",
             "official": true,
-            "notes": "Spatie's official Go port."
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/nicolasvlachos/nvl-media",
+                    "url": "https://github.com/nicolasvlachos/nvl-media",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

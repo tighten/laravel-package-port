@@ -18,6 +18,11 @@
                 {
                     "name": "github.com/redzuandikasasmito/laragox/activitylog",
                     "url": "https://github.com/redzuandikasasmito/laragox/tree/main/activitylog"
+                },
+                {
+                    "name": "github.com/nicolasvlachos/nvl-activity-go",
+                    "url": "https://github.com/nicolasvlachos/nvl-activity-go",
+                    "relation": "similar"
                 }
             ]
         },
