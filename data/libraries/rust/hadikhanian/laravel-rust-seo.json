@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hadikhanian/laravel-rust-seo",
+    "name": "laravel-rust-seo",
+    "description": "SEO meta tags, Open Graph, Twitter/X Cards, JSON-LD, robots.txt, XML sitemaps and AI discovery files for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "sitemaps-and-feeds"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "artesaos/seotools"
+        }
+    ]
+}

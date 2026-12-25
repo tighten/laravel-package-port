@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/tevkert/backroom",
+    "name": "backroom",
+    "description": "Admin panel for Laravel for Rust that serves one resource definition as a web UI, JSON API, MCP server and CLI for people and AI agents.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "mcp-servers"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

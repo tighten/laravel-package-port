@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kisrocker/go-nglaravel",
+    "name": "git.rocker.services/rocker/go-nglaravel",
+    "description": "Serves an Angular app from Laravel for Go on the same domain as the API.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps"
+    ]
+}

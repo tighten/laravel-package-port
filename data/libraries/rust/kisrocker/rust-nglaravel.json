@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kisrocker/rust-nglaravel",
+    "name": "nglaravel",
+    "description": "Serves an Angular app from Laravel for Rust on the same domain as the API.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps"
+    ]
+}

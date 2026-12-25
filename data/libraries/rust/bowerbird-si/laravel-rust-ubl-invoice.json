@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-ubl-invoice",
+    "name": "laravel-rust-ubl-invoice",
+    "description": "Builds and reads UBL 2.1, EN 16931 and Peppol invoices, credit notes and debit notes for Laravel for Rust (ports num-num/ubl-invoice).",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}
