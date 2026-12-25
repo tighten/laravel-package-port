@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/MohamedAbdel-wahed/laravel-astrolab/tree/main/adapters/laravel-rust",
+    "name": "laravel-astrolab",
+    "description": "Analytics engine for Laravel for Rust that turns app events and server logs into reports, funnels and dashboard metrics.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "application-monitoring"
+    ],
+    "relations": [
+        {
+            "type": "wire-compatible-with",
+            "target": "go:github.com/mohamedabdel-wahed/laravel-astrolab/adapters/go",
+            "notes": "Same Astrolab core and report spec, so reports return the same numbers from PHP, Rust and Go."
+        }
+    ]
+}
