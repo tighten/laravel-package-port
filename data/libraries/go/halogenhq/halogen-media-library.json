@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/halogenhq/halogen-media-library/tree/main/go",
+    "name": "github.com/halogenhq/halogen-media-library/go",
+    "description": "Media field, columns and thumbnails for the Halogen admin panel on Laravel for Go, to upload, reorder, rename, crop and delete files on records, built on Spatie's laravel-medialibrary port.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-medialibrary"
+        }
+    ]
+}

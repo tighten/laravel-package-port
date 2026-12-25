@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-backup/tree/main/rust",
+    "name": "halogen-backup",
+    "description": "Backups page for the Halogen admin panel on Laravel for Rust, with a health card per backup disk, a list of archives to download or delete and a Back up now button, built on Spatie's laravel-backup port.",
+    "status": "ported",
+    "capabilities": [
+        "backups",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-backup"
+        }
+    ]
+}

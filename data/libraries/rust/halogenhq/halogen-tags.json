@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-tags/tree/main/rust",
+    "name": "halogen-tags",
+    "description": "Tags field, column, filter and management page for the Halogen admin panel on Laravel for Rust, built on Spatie's laravel-tags port.",
+    "status": "ported",
+    "capabilities": [
+        "tags",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-tags"
+        }
+    ]
+}

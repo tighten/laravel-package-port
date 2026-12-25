@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-media-library/tree/main/rust",
+    "name": "halogen-media-library",
+    "description": "Media field, columns and thumbnails for the Halogen admin panel on Laravel for Rust, to upload, reorder, rename, crop and delete files on records, built on Spatie's laravel-medialibrary port.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-medialibrary"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/rustavel-cms/shortcodes-for-laravel-rust",
+    "name": "shortcodes-for-laravel-rust",
+    "description": "Shortcodes such as [gallery id=\"3\"] in CMS content for Laravel for Rust, rendered by your own handlers through a service provider and a MiniJinja filter.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

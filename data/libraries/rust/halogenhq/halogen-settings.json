@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/halogenhq/halogen-settings/tree/main/rust",
+    "name": "halogen-settings",
+    "description": "Typed application settings for the Halogen admin panel on Laravel for Rust, edited on a panel page with encrypted secrets and safe concurrent saves.",
+    "status": "ported",
+    "capabilities": [
+        "app-settings",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/halogenhq/halogen"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-settings"
+        }
+    ]
+}

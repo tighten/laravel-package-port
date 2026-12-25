@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-dom-crawler",
+    "name": "github.com/bowerbird-si/laravel-go-dom-crawler",
+    "description": "Go port of symfony/dom-crawler for Laravel for Go: HTML and XML DOM navigation, CSS selectors, links, images and forms.",
+    "status": "in-progress",
+    "capabilities": [
+        "web-crawling"
+    ]
+}
