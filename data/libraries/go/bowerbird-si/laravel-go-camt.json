@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-camt",
+    "name": "github.com/bowerbird-si/laravel-go-camt",
+    "description": "ISO 20022 CAMT (camt.052, camt.053, camt.054) bank statement parsing for Laravel for Go (reimplements genkgo/camt).",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

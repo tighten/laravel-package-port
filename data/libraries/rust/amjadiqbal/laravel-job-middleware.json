@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-job-middleware",
+    "name": "laravel-job-middleware",
+    "description": "Laravel's queue job middleware for Laravel for Rust: WithoutOverlapping, RateLimited, ThrottlesExceptions, Skip, FailOnException and a funnel.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "rate-limiting"
+    ]
+}

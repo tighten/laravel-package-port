@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "square1/laravel-idempotency",
+    "description": "Add idempotency to Laravel-based APIs, preventing duplicate request processing.",
+    "repository": "https://github.com/square1-io/laravel-idempotency",
+    "first_party": false,
+    "capabilities": [
+        "rest-apis"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-idempotency-go",
+            "url": "https://github.com/orhan17/laravel-idempotency-go"
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No port yet."
+        }
+    }
+}

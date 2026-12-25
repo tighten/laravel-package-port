@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-sso",
+    "name": "laravel-sso",
+    "description": "Per-tenant single sign-on for Laravel for Rust over OpenID Connect and SAML 2.0, with identity providers added at runtime.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

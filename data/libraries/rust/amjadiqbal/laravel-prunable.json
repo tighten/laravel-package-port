@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/amjadiqbal/laravel-prunable",
+    "name": "laravel-prunable",
+    "description": "Laravel's Prunable and MassPrunable models and the model:prune command for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "model-history"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-audit-chain",
+    "name": "laravel-audit-chain",
+    "description": "Tamper-evident, hash-chained audit log per organization for Laravel for Rust, with verification, anchoring and shipping to sinks.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log"
+    ]
+}

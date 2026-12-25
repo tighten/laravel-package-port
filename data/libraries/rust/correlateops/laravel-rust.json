@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/correlateops/laravel-rust",
+    "name": "correlateops-laravel-rust",
+    "description": "Monitors exceptions, slow requests, queries, jobs and outgoing calls in a Laravel for Rust app, with alert rules and incidents in its own dashboard.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring",
+        "error-tracking"
+    ]
+}

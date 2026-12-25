@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-database-notifications",
+    "name": "laravel-database-notifications",
+    "description": "The database notification channel for Laravel for Rust: a notifications table with read and unread, mark as read, pruning and an Inertia prop.",
+    "status": "ported",
+    "capabilities": [
+        "push-notifications"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/gratiflow/flint-go-assets",
+    "name": "github.com/gratiflow/flint-go-assets",
+    "description": "Prebuilt embedded React and Vue client bundles for the Flint admin panel on Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/gratiflow/flint-go"
+        }
+    ]
+}

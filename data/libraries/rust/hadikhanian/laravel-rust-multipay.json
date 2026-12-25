@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hadikhanian/laravel-rust-multipay",
+    "name": "laravel-rust-multipay",
+    "description": "Multi-gateway online and offline payments for Laravel for Rust, with Iranian payment gateways and international providers.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

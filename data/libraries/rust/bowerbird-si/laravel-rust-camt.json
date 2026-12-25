@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-camt",
+    "name": "laravel-rust-camt",
+    "description": "ISO 20022 CAMT (camt.052, camt.053, camt.054) bank statement parsing for Laravel for Rust (reimplements genkgo/camt).",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

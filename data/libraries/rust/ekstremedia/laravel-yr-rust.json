@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ekstremedia/laravel-yr-rust",
+    "name": "laravel-yr",
+    "description": "MET Norway (Yr) weather forecasts, nowcasts and warnings for Laravel for Rust, cached and rate limited by MET's rules.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-clients"
+    ]
+}

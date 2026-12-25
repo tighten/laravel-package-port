@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sussurrante/whisper-laravel-rust",
+    "name": "sussurrante-whisper-laravel-rust",
+    "description": "Local Whisper speech-to-text for the AI SDK of Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration",
+        "audio-and-video"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "laravel/ai"
+        }
+    ]
+}
