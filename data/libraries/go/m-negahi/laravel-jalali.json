@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/m-negahi/laravel-jalali",
+    "name": "github.com/m-negahi/laravel-jalali",
+    "description": "Jalali (Shamsi, Persian calendar) dates for Laravel for Go: model fields, validation rules, queries, views, formatting and Gregorian conversion.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "validation"
+    ]
+}

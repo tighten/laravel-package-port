@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/TechnoBase-krd/laravel-rust-system-status",
+    "name": "laravel-rust-system-status",
+    "description": "Self-hosted status page, uptime monitor and incident tracker inside a Laravel for Rust application, with alerts on Telegram, Slack, Discord, mail or webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "health-checks",
+        "application-monitoring"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-ubl-invoice",
+    "name": "github.com/bowerbird-si/laravel-go-ubl-invoice",
+    "description": "Builds and reads UBL 2.1, EN 16931 and Peppol invoices, credit notes and debit notes for Laravel for Go (ports num-num/ubl-invoice; alpha).",
+    "status": "in-progress",
+    "capabilities": [
+        "invoicing"
+    ]
+}

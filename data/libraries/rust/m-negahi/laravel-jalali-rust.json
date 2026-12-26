@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/m-negahi/laravel-jalali/tree/main/rust",
+    "name": "laravel-jalali",
+    "description": "Jalali (Shamsi, Persian calendar) dates for Laravel for Rust: model fields, JSON, forms, validation rules, views and formatting.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "validation"
+    ]
+}

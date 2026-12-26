@@ -14,6 +14,13 @@
             "url": "https://github.com/NETipar/szamlazzhu-rust",
             "official": true,
             "notes": "Official Rust port of the Szamlazz.hu invoicing API integration."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/netipar/szamlazzhu-go",
+            "url": "https://github.com/NETipar/szamlazzhu-go",
+            "official": true,
+            "notes": "Not published on the Go module proxy yet. Official Go port of the Szamlazz.hu invoicing API integration."
         }
     }
 }

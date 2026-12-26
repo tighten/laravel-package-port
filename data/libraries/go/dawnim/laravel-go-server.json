@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/dawnim/laravel-go-server",
+    "name": "github.com/dawnim/laravel-go-server",
+    "description": "Admin backend extension for Laravel for Go with token login, authorized menus, roles with data scopes, user IDs and IP geolocation.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "roles-and-permissions"
+    ]
+}
