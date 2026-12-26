@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/stephenr85/laravel-go-marquee",
+    "name": "github.com/stephenr85/laravel-go-marquee",
+    "description": "Site-mode switch for Laravel for Go apps (live, coming soon, maintenance, preview, down), flipped at runtime with one command.",
+    "status": "ported",
+    "capabilities": [
+        "feature-flags"
+    ]
+}

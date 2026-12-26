@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-jit",
+    "name": "laravel-jit",
+    "description": "Git hosting access management and just-in-time access grants for Laravel for Rust, with GitHub, GitLab and Bitbucket providers, approvals and an audit trail.",
+    "status": "ported",
+    "capabilities": [
+        "roles-and-permissions",
+        "api-clients"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/BleonaHalimi/testimony/tree/main/crates/laravel-testimony",
+    "name": "laravel-testimony",
+    "description": "Records the requests and responses a Laravel for Rust app's tests make, builds an API docs page from them, and fails CI when the docs drift from the API.",
+    "status": "ported",
+    "capabilities": [
+        "api-documentation",
+        "testing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "knuckleswtf/scribe"
+        }
+    ]
+}
