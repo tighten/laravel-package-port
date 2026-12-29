@@ -31,8 +31,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-openapi (a Scramble port) generates OpenAPI 3.1 docs with a browsable /docs/api page, but not from swagger-php annotations or with Swagger UI.",
+            "status": "ported",
+            "name": "laravel-rust-swagger",
+            "url": "https://github.com/mohrad/laravel-rust-swagger",
+            "notes": "Code-first OpenAPI 3.1 and self-hosted Swagger UI integration for laravel-rust (no external CDN).",
             "alternatives": [
                 {
                     "name": "laravel-openapi",
