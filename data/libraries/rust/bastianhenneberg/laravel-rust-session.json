@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bastianhenneberg/laravel-rust-session",
+    "name": "laravel-rust-session",
+    "description": "Database session driver for Laravel for Rust that merges changes from overlapping requests, so flashed messages and sign-outs aren't lost.",
+    "status": "ported",
+    "capabilities": [
+        "flash-messages"
+    ]
+}

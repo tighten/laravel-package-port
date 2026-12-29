@@ -1,0 +1,27 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "outafrica/laravel-country-utils",
+    "description": "Countries, phone numbers and money amounts for Laravel PHP, Rust and Go, from one shared list",
+    "repository": "https://github.com/outafrica/laravel-country-utils",
+    "first_party": false,
+    "capabilities": [
+        "phone-numbers-and-addresses",
+        "money-and-currency"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-country-utils",
+            "url": "https://github.com/outafrica/laravel-country-utils/tree/main/rust",
+            "official": true,
+            "notes": "Same country list, phone and money helpers as the PHP package; a plain crate with no service provider, facades or countries table."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/outafrica/laravel-country-utils/go",
+            "url": "https://github.com/outafrica/laravel-country-utils/tree/main/go",
+            "official": true,
+            "notes": "Same country list, phone and money helpers as the PHP package; a plain module with no service provider, facades or countries table."
+        }
+    }
+}
