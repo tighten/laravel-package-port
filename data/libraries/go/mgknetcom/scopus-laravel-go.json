@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mgknetcom/scopus-laravel-go",
+    "name": "github.com/mgknetcom/scopus-laravel-go",
+    "description": "Scopus (Elsevier) author metrics, publication discovery and authorship suggestions for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

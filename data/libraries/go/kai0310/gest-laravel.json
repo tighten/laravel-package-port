@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kai0310/gest/tree/main/laravel",
+    "name": "github.com/kai0310/gest/laravel",
+    "description": "Pest-style tests for Laravel for Go apps: HTTP requests, acting as a user, factories and database assertions.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "pestphp/pest-plugin-laravel"
+        }
+    ]
+}

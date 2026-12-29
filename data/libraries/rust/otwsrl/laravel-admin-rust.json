@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/OTWSRL/laravel-admin-rust",
+    "name": "otwdesign-laravel-admin",
+    "description": "WordPress-style admin panel for Laravel for Rust with users, roles, a dashboard and screens other packages can extend.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "user-administration"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "spatie/laravel-permission"
+        }
+    ]
+}

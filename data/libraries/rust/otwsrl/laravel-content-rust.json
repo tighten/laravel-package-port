@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/OTWSRL/laravel-content-rust",
+    "name": "otwdesign-laravel-content",
+    "description": "Posts and pages for the OTW Admin panel on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/otwsrl/laravel-admin-rust"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/OTWSRL/laravel-mailer-rust",
+    "name": "otwdesign-laravel-mailer",
+    "description": "Email settings and sending for the OTW Admin panel on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/otwsrl/laravel-admin-rust"
+        }
+    ]
+}

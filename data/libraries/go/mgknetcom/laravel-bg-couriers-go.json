@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mgknetcom/laravel-bg-couriers-go",
+    "name": "github.com/mgknetcom/laravel-bg-couriers-go",
+    "description": "One API for Bulgarian couriers in Laravel for Go: offices, lockers, quotes, shipments, labels and tracking.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

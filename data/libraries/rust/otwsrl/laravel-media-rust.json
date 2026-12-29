@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/OTWSRL/laravel-media-rust",
+    "name": "otwdesign-laravel-media",
+    "description": "Media library, uploads and an editor picker for the OTW Admin panel on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "file-storage"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/otwsrl/laravel-admin-rust"
+        }
+    ]
+}

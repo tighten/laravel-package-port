@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/OTWSRL/laravel-otp-rust",
+    "name": "otwdesign-laravel-otp",
+    "description": "Two-step sign-in with one-time codes for the OTW Admin panel on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "two-factor-authentication",
+        "one-time-passwords"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/otwsrl/laravel-admin-rust"
+        }
+    ]
+}

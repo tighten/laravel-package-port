@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mgknetcom/laravel-cloudflare-cache-go",
+    "name": "github.com/mgknetcom/laravel-cloudflare-cache-go",
+    "description": "Purges the Cloudflare cache from Laravel for Go, queued and debounced, with a Cache-Tag middleware and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "response-caching"
+    ]
+}

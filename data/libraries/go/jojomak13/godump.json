@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jojomak13/godump",
+    "name": "github.com/jojomak13/godump",
+    "description": "Symfony VarDumper-style dumps for Laravel for Go, rendered in the terminal or the browser.",
+    "status": "ported",
+    "capabilities": [
+        "debugging"
+    ]
+}
