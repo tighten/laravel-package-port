@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/halogenhq/halogen-feature-flags/tree/main/go",
+    "name": "github.com/halogenhq/halogen-feature-flags/go",
+    "description": "Feature flags page for the Halogen admin panel on Laravel for Go, showing whom each flag is on for and turning it on or off per user, team or app.",
+    "status": "ported",
+    "capabilities": [
+        "feature-flags",
+        "admin-panels"
+    ]
+}

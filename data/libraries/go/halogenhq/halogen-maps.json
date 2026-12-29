@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/halogenhq/halogen-maps/tree/main/go",
+    "name": "github.com/halogenhq/halogen-maps/go",
+    "description": "Map field, entry, column and filter for the Halogen admin panel on Laravel for Go, picking and showing coordinates on OpenStreetMap tiles.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation",
+        "admin-panels"
+    ]
+}
