@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-ciphersweet",
+    "description": "Use ciphersweet in your Laravel project",
+    "repository": "https://github.com/spatie/laravel-ciphersweet",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "waxjack",
+            "url": "https://github.com/UpdevUK/waxjack",
+            "wire_compatible": "Same encrypted columns and blind_indexes table",
+            "notes": "Beta, with no outside review of the cryptography yet. Encrypted model columns, blind indexes, validation rules, and commands to encrypt a table and replace a key. `docs/from-php.md` lists what differs from 1.10.0."
+        }
+    }
+}
