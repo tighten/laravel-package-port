@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-filesystem-cos",
+    "description": "A Cos storage filesystem for Laravel.",
+    "repository": "https://github.com/overtrue/laravel-filesystem-cos",
+    "first_party": false,
+    "capabilities": [
+        "file-storage"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-filesystem-cos",
+            "url": "https://github.com/overtrue/laravel-rust-filesystem-cos",
+            "official": true,
+            "notes": "Official Rust port with a `cos` disk and temporary upload and download URLs."
+        }
+    }
+}

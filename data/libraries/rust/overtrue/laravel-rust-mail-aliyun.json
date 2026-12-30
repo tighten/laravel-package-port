@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-mail-aliyun",
+    "name": "overtrue-laravel-mail-aliyun",
+    "description": "Alibaba Cloud DirectMail mail transport for Laravel for Rust, ported from overtrue/laravel-mail-aliyun.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

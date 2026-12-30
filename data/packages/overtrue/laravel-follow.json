@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-follow",
+    "description": "User follow unfollow system for Laravel.",
+    "repository": "https://github.com/overtrue/laravel-follow",
+    "first_party": false,
+    "capabilities": [
+        "tags"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-follow",
+            "url": "https://github.com/overtrue/laravel-rust-follow",
+            "official": true,
+            "notes": "Official Rust port with follow approval requests, mutual follows and paginated followers, on SQLite."
+        }
+    }
+}

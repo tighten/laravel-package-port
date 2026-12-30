@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-xml",
+    "name": "github.com/bowerbird-si/laravel-go-xml",
+    "description": "Reads and writes XML with Clark names and typed mappings, with namespaced responses for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "rest-apis",
+        "data-objects"
+    ]
+}

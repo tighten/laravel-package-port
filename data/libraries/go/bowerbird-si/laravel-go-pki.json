@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-pki",
+    "name": "github.com/bowerbird-si/laravel-go-pki",
+    "description": "ASN.1 DER, PEM, X.509 certificates, CSRs and key handling for Laravel for Go, ported from spomky-labs/pki-framework.",
+    "status": "in-progress",
+    "capabilities": [
+        "authentication"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-ip-lib",
+    "name": "laravel-rust-ip-lib",
+    "description": "IPv4 and IPv6 addresses and ranges with allowlist validation for Laravel for Rust, ported from mlocati/ip-lib.",
+    "status": "in-progress",
+    "capabilities": [
+        "validation"
+    ]
+}

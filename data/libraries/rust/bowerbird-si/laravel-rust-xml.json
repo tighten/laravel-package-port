@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-xml",
+    "name": "laravel-rust-xml",
+    "description": "Reads and writes XML with Clark names and typed mappings, with namespaced responses for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "rest-apis",
+        "data-objects"
+    ]
+}

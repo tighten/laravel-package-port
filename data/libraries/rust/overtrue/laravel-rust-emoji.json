@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-emoji",
+    "name": "overtrue-laravel-emoji",
+    "description": "Emoji shortcodes, Unicode and escaped HTML rendering for Laravel for Rust, ported from overtrue/laravel-emoji.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

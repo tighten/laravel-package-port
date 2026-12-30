@@ -24,6 +24,11 @@
                 {
                     "name": "github.com/martinshaw/laravel-go-tenancy",
                     "url": "https://github.com/martinshaw/laravel-go-tenancy"
+                },
+                {
+                    "name": "github.com/nexus-scholar/tenancy",
+                    "url": "https://github.com/nexus-scholar/tenancy",
+                    "relation": "similar"
                 }
             ]
         },

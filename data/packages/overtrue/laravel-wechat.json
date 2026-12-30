@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-wechat",
+    "description": "微信 SDK for Laravel",
+    "repository": "https://github.com/overtrue/laravel-wechat",
+    "first_party": false,
+    "capabilities": [
+        "api-clients",
+        "social-login"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-wechat",
+            "url": "https://github.com/overtrue/laravel-rust-wechat",
+            "official": true,
+            "notes": "Official Rust port. 0.1 covers Official Account customer-service and template messages and Mini Program login and subscribe messages; no callbacks, web OAuth, payments, Work WeChat or Open Platform yet."
+        }
+    }
+}

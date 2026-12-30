@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-email-reply-parser",
+    "name": "github.com/bowerbird-si/laravel-go-email-reply-parser",
+    "description": "Extracts the visible reply from a plain text email, ported from willdurand/email-reply-parser, for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "email"
+    ]
+}

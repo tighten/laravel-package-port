@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-favorite",
+    "description": "User favorite features for Laravel Application.",
+    "repository": "https://github.com/overtrue/laravel-favorite",
+    "first_party": false,
+    "capabilities": [
+        "tags"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-favorite",
+            "url": "https://github.com/overtrue/laravel-rust-favorite",
+            "official": true,
+            "notes": "Official Rust port with polymorphic favorites, batch favorite status and events, on SQLite."
+        }
+    }
+}

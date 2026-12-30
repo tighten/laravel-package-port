@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-like",
+    "description": "👍 User-like features for Laravel Application.",
+    "repository": "https://github.com/overtrue/laravel-like",
+    "first_party": false,
+    "capabilities": [
+        "tags"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-like",
+            "url": "https://github.com/overtrue/laravel-rust-like",
+            "official": true,
+            "notes": "Official Rust port with polymorphic likes, counts and batch like status, on SQLite."
+        }
+    }
+}

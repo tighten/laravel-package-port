@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-email-reply-parser",
+    "name": "laravel-rust-email-reply-parser",
+    "description": "Extracts the visible reply from a plain text email, ported from willdurand/email-reply-parser, for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "email"
+    ]
+}

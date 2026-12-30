@@ -18,12 +18,19 @@
                     "url": "https://github.com/emersion/go-imap",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-imap",
+                    "url": "https://github.com/bowerbird-si/laravel-go-imap",
+                    "relation": "port"
                 }
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `async-imap` is a general-purpose library, not a Laravel package. An async IMAP client that runs on the same Tokio runtime.",
+            "status": "in-progress",
+            "name": "laravel-rust-imap",
+            "url": "https://github.com/bowerbird-si/laravel-rust-imap",
+            "notes": "Alpha 0.1.0: IMAP folders, search query builder, IDLE, MIME parsing, attachments and named accounts.",
             "alternatives": [
                 {
                     "name": "async-imap",

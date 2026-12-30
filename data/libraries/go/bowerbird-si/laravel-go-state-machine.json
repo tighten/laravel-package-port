@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-state-machine",
+    "name": "github.com/bowerbird-si/laravel-go-state-machine",
+    "description": "Weighted workflows and single-state transitions for Laravel for Go, ported from symfony/workflow.",
+    "status": "in-progress",
+    "capabilities": [
+        "enums-and-states"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-model-states"
+        }
+    ]
+}

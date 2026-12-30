@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-versionable",
+    "description": "Make Laravel model versionable.",
+    "repository": "https://github.com/overtrue/laravel-versionable",
+    "first_party": false,
+    "capabilities": [
+        "model-history"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-versionable",
+            "url": "https://github.com/overtrue/laravel-rust-versionable",
+            "official": true,
+            "notes": "Official Rust port with field allow and deny lists, diffs, reverts and keeping the last N versions, on SQLite."
+        }
+    }
+}

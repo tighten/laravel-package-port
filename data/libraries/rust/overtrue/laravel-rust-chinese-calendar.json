@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-chinese-calendar",
+    "name": "overtrue-laravel-chinese-calendar",
+    "description": "Chinese lunar and Gregorian calendar conversion, solar terms and zodiac for Laravel for Rust, ported from overtrue/chinese-calendar.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

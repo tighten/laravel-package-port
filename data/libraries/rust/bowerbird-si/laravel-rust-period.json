@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-period",
+    "name": "laravel-rust-period",
+    "description": "Calendar intervals, booking conflicts and text timelines for Laravel for Rust, ported from league/period.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

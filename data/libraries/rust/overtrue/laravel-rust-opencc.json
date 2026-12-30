@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-opencc",
+    "name": "overtrue-laravel-opencc",
+    "description": "Simplified and Traditional Chinese conversion with all 16 OpenCC strategies for Laravel for Rust, ported from overtrue/php-opencc.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "overtrue/laravel-pinyin"
+        }
+    ]
+}

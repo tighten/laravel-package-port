@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-html-to-text",
+    "name": "laravel-rust-html-to-text",
+    "description": "Converts HTML email to plain text with links and tables, ported from soundasleep/html2text, with a Laravel for Rust mail adapter.",
+    "status": "in-progress",
+    "capabilities": [
+        "email"
+    ]
+}

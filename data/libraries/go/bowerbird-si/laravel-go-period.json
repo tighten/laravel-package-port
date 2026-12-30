@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-period",
+    "name": "github.com/bowerbird-si/laravel-go-period",
+    "description": "Calendar intervals, booking conflicts and text timelines for Laravel for Go, ported from league/period.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

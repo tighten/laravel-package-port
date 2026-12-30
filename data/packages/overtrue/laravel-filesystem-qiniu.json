@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-filesystem-qiniu",
+    "description": "A Qiniu storage filesystem for Laravel.",
+    "repository": "https://github.com/overtrue/laravel-filesystem-qiniu",
+    "first_party": false,
+    "capabilities": [
+        "file-storage"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-filesystem-qiniu",
+            "url": "https://github.com/overtrue/laravel-rust-filesystem-qiniu",
+            "official": true,
+            "notes": "Official Rust port with a `qiniu` disk, upload tokens and private download URLs."
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-easy-sms",
+    "name": "overtrue-laravel-easy-sms",
+    "description": "Multi-gateway SMS with templates, failover and a queued notification channel for Laravel for Rust, ported from overtrue/easy-sms.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

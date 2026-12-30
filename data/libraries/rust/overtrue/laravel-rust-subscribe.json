@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/overtrue/laravel-rust-subscribe",
+    "name": "overtrue-laravel-subscribe",
+    "description": "Polymorphic subscriptions with subscriber counts, batch subscription status and events for Laravel for Rust, ported from overtrue/laravel-subscribe.",
+    "status": "ported",
+    "capabilities": [
+        "tags"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "overtrue/laravel-follow"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-state-machine",
+    "name": "laravel-rust-state-machine",
+    "description": "Weighted workflows and single-state transitions for Laravel for Rust, ported from symfony/workflow.",
+    "status": "in-progress",
+    "capabilities": [
+        "enums-and-states"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-model-states"
+        }
+    ]
+}

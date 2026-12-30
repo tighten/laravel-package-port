@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-pki",
+    "name": "laravel-rust-pki",
+    "description": "ASN.1 DER, PEM, X.509 certificates, CSRs and key handling for Laravel for Rust, ported from spomky-labs/pki-framework.",
+    "status": "in-progress",
+    "capabilities": [
+        "authentication"
+    ]
+}

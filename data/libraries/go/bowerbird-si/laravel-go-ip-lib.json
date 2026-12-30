@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-ip-lib",
+    "name": "github.com/bowerbird-si/laravel-go-ip-lib",
+    "description": "IPv4 and IPv6 addresses and ranges with allowlist validation for Laravel for Go, ported from mlocati/ip-lib.",
+    "status": "in-progress",
+    "capabilities": [
+        "validation"
+    ]
+}
