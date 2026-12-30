@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/99designs/gqlgen` is a general-purpose library, not a Laravel package. Its server is a standard `http.Handler`, so it mounts with `route.Handle`; wiring up auth and policies is up to you. `github.com/paulmanoni/laravel-go-graph` is a code-first GraphQL package for Laravel for Go with typed queries and mutations, per-field auth, gate and guard checks, error codes and a graph:schema command, but no multiple schemas, pagination types, unions, interfaces, uploads or eager-loading select fields.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-graphql-server",
+            "url": "https://github.com/bowerbird-si/laravel-go-graphql-server",
+            "notes": "Alpha release (v0.1.0). Its parity.toml covers 369 of 398 abilities of rebing/graphql-laravel 10.3.0; subscriptions execute once without a streaming transport, and PHP container injection and rule-prefix inference have no equivalent.",
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
@@ -32,8 +34,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `async-graphql` is a general-purpose library, not a Laravel package. Handlers accept Axum extractors, so `async-graphql-axum` works in a regular handler; wiring up auth and policies is up to you.",
+            "status": "in-progress",
+            "name": "laravel-rust-graphql-server",
+            "url": "https://github.com/bowerbird-si/laravel-rust-graphql-server",
+            "notes": "Alpha release (0.1.0). Its parity.toml covers 369 of 398 abilities of rebing/graphql-laravel 10.3.0; subscriptions execute once without a streaming transport, and PHP container injection and rule-prefix inference have no equivalent.",
             "alternatives": [
                 {
                     "name": "async-graphql",

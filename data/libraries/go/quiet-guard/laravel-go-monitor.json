@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Quiet-Guard/laravel-go-monitor",
+    "name": "github.com/Quiet-Guard/laravel-go-monitor",
+    "description": "Laravel for Go package that reports errors, logs and heartbeats to Quiet Guard or a self-hosted Quiet Guard server.",
+    "status": "ported",
+    "capabilities": [
+        "error-tracking",
+        "application-monitoring"
+    ]
+}

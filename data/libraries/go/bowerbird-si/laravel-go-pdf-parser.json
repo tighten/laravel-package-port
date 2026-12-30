@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-pdf-parser",
+    "name": "github.com/bowerbird-si/laravel-go-pdf-parser",
+    "description": "Go implementation of smalot/pdfparser: PDF parsing, text extraction, font decoding and metadata reading, with a Laravel for Go adapter for uploads.",
+    "status": "in-progress",
+    "capabilities": [
+        "pdf-generation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/pdf-to-text"
+        }
+    ]
+}

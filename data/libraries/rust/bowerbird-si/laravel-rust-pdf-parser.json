@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-pdf-parser",
+    "name": "laravel-rust-pdf-parser",
+    "description": "Rust implementation of smalot/pdfparser: PDF parsing, text extraction, font decoding and metadata reading for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "pdf-generation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/pdf-to-text"
+        }
+    ]
+}

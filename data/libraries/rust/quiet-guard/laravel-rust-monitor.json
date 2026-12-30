@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Quiet-Guard/laravel-rust-monitor",
+    "name": "quiet-guard-laravel",
+    "description": "Laravel for Rust service provider that reports exceptions, log lines and heartbeats to Quiet Guard.",
+    "status": "ported",
+    "capabilities": [
+        "error-tracking",
+        "application-monitoring"
+    ]
+}

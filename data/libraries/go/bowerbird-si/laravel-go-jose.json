@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-jose",
+    "name": "github.com/bowerbird-si/laravel-go-jose",
+    "description": "Go port of web-token/jwt-library: JWS and JWE messages, JSON Web Key sets and JWT claim checks, with a Laravel for Go adapter for configured key sets.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-tokens",
+        "authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "tymon/jwt-auth"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/hatem-faysal/go-laravel-structure",
+    "name": "github.com/hatem-faysal/go-laravel-structure",
+    "description": "CLI that moves a Laravel for Go app into the Laravel PHP folder layout and adds make:model, make:controller, make:request, make:middleware and migrate:rollback.",
+    "status": "ported",
+    "capabilities": [
+        "application-architecture",
+        "console-commands"
+    ]
+}

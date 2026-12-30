@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-mjml",
+    "name": "github.com/bowerbird-si/laravel-go-mjml",
+    "description": "MJML email compiler with CSS inlining, minification and formatting, plus an adapter for Laravel for Go mail.",
+    "status": "in-progress",
+    "capabilities": [
+        "email",
+        "templating"
+    ]
+}
