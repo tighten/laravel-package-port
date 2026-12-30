@@ -4,7 +4,7 @@
     "url": "https://github.com/BRF-Tech/cognate-laravel/tree/main/crates/cognate",
     "name": "cognate",
     "description": "Bridge that lets a Laravel for Rust app call Composer packages running in a Laravel PHP app, for migrating one unit at a time.",
-    "status": "in-progress",
+    "status": "ported",
     "capabilities": [
         "application-architecture",
         "code-upgrades"

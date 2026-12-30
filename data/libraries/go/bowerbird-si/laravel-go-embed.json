@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-embed",
+    "name": "github.com/bowerbird-si/laravel-go-embed",
+    "description": "Go port of embed/embed: link previews and page metadata from OpenGraph, Twitter Cards, oEmbed and JSON-LD, with a Laravel for Go adapter.",
+    "status": "in-progress",
+    "capabilities": [
+        "web-crawling",
+        "seo-meta-tags"
+    ]
+}

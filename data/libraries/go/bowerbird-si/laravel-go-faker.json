@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-faker",
+    "name": "github.com/bowerbird-si/laravel-go-faker",
+    "description": "Go port of fakerphp/faker: seeded fake-data generator with locales and Laravel for Go factory helpers.",
+    "status": "in-progress",
+    "capabilities": [
+        "testing"
+    ]
+}

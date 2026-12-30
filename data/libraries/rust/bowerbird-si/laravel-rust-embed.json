@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-embed",
+    "name": "laravel-rust-embed",
+    "description": "Rust port of embed/embed: link previews and page metadata from OpenGraph, Twitter Cards, oEmbed and JSON-LD, with a Laravel for Rust service provider.",
+    "status": "in-progress",
+    "capabilities": [
+        "web-crawling",
+        "seo-meta-tags"
+    ]
+}

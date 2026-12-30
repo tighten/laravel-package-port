@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/BRF-Tech/cognate-laravel/tree/main/go",
+    "name": "github.com/brf-tech/cognate-laravel/go",
+    "description": "Bridge and connector that let a Laravel for Go app call Composer packages in a Laravel PHP app and share its routes and logged-in user, for migrating one route at a time.",
+    "status": "ported",
+    "capabilities": [
+        "application-architecture",
+        "code-upgrades"
+    ]
+}
