@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-zugferd",
+    "name": "laravel-rust-zugferd",
+    "description": "Builds, reads and validates ZUGFeRD and Factur-X invoices in Cross Industry Invoice XML for Laravel for Rust (ports horstoeko/zugferd; alpha).",
+    "status": "in-progress",
+    "capabilities": [
+        "invoicing"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-word",
+    "name": "laravel-rust-word",
+    "description": "Rust implementation of phpoffice/phpword for Laravel for Rust: create Word documents, fill DOCX templates, and read and convert DOCX, ODT, RTF, HTML and Word 97 files (alpha).",
+    "status": "in-progress",
+    "capabilities": [
+        "pdf-generation"
+    ]
+}

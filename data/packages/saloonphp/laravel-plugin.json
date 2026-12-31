@@ -29,6 +29,12 @@
                     "url": "https://github.com/hsanJaballi/laravel-rust-saloon"
                 },
                 {
+                    "name": "laravel-rust-saloon",
+                    "url": "https://github.com/deinte/laravel-rust-saloon",
+                    "relation": "similar",
+                    "notes": "Ports Saloon v3's connectors, requests, auth, OAuth2, retries, pagination, caching, rate limits and mocking on the built-in HTTP client and cache; leaves out the Laravel plugin's SDK generator and Artisan commands."
+                },
+                {
                     "name": "reqwest-middleware",
                     "url": "https://github.com/TrueLayer/reqwest-middleware",
                     "relation": "similar",

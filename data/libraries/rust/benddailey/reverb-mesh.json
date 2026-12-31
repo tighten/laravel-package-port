@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/benddailey/rust-reverb-mesh",
+    "name": "reverb-mesh",
+    "description": "A drop-in reverb:start for Laravel for Rust that scales the Reverb WebSocket server across several servers peer to peer, without Redis or another broker.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "laravel/reverb"
+        }
+    ]
+}

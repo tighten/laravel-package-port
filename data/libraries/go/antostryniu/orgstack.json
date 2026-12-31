@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/antostryniu/orgstack",
+    "name": "github.com/antostryniu/orgstack",
+    "description": "Organizations, memberships, invites, teams and custom roles, plus subscription plans, quotas and grants, for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy",
+        "roles-and-permissions",
+        "subscription-billing"
+    ]
+}

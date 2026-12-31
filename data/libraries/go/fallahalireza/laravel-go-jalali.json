@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/fallahalireza/laravel-go-jalali",
+    "name": "github.com/fallahalireza/laravel-go-jalali",
+    "description": "Jalali (Solar Hijri) dates for Laravel for Go: conversion, arithmetic, formatting and parsing, with a service, template functions and validation rules.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "validation"
+    ]
+}

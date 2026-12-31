@@ -41,6 +41,12 @@
                     "name": "laravel-rust-twilio",
                     "url": "https://github.com/bowerbird-si/laravel-rust-twilio",
                     "relation": "port"
+                },
+                {
+                    "name": "laravel-rust-twilio-sdk",
+                    "url": "https://github.com/mostafaismaileltawel/laravel-rust-twilio-sdk",
+                    "relation": "similar",
+                    "notes": "A full Twilio REST, TwiML and webhook SDK for Laravel for Rust that includes a Twilio notification channel."
                 }
             ]
         }

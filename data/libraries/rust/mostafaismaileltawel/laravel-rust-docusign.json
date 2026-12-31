@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/mostafaismaileltawel/laravel-rust-docusign",
+    "name": "laravel-docusign",
+    "description": "DocuSign eSignature REST API v2.1 client for Laravel for Rust, with OAuth (JWT grant and PKCE) and verified Connect webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

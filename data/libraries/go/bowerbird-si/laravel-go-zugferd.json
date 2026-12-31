@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-zugferd",
+    "name": "github.com/bowerbird-si/laravel-go-zugferd",
+    "description": "Builds, reads and validates ZUGFeRD and Factur-X invoices in Cross Industry Invoice XML for Laravel for Go (ports horstoeko/zugferd; alpha).",
+    "status": "in-progress",
+    "capabilities": [
+        "invoicing"
+    ]
+}
