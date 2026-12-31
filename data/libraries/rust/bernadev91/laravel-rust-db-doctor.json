@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bernadev91/laravel-rust-db-doctor",
+    "name": "laravel-rust-db-doctor",
+    "description": "A db:doctor command that checks an existing database for data and tables that break in Laravel for Rust before you move an app from Laravel PHP.",
+    "status": "ported",
+    "capabilities": [
+        "code-upgrades",
+        "console-commands"
+    ]
+}

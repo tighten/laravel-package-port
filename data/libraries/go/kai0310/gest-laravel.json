@@ -3,7 +3,7 @@
     "language": "go",
     "url": "https://github.com/kai0310/gest/tree/main/laravel",
     "name": "github.com/kai0310/gest/laravel",
-    "description": "Pest-style tests for Laravel for Go apps: HTTP requests, acting as a user, factories and database assertions.",
+    "description": "Pest-style tests for Laravel for Go applications: HTTP requests, ActingAs, factories, database assertions and a laravel test command.",
     "status": "ported",
     "capabilities": [
         "testing"

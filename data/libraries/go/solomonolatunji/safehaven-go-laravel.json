@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/solomonolatunji/safehaven-go/tree/main/laravel",
+    "name": "github.com/solomonolatunji/safehaven-go/laravel",
+    "description": "Laravel for Go package for the SafeHaven MFB banking API: a configured client in the container and a signed webhook route.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "api-clients",
+        "webhooks"
+    ]
+}

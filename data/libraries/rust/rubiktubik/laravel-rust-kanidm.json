@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/rubiktubik/laravel-rust-kanidm",
+    "name": "laravel-rust-kanidm",
+    "description": "Sign in to Laravel for Rust applications with Kanidm over OAuth2 and OpenID Connect with PKCE, returning a verified identity.",
+    "status": "ported",
+    "capabilities": [
+        "social-login",
+        "authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/socialite"
+        }
+    ]
+}
