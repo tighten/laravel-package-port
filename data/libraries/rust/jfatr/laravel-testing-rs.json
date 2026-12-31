@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jfatr/laravel-testing-rs",
+    "name": "laravel-testing-rs",
+    "description": "A Cargo test runner for Laravel for Rust that runs the same scenarios against PHP and Rust apps and translates Pest suites to Rust tests.",
+    "status": "ported",
+    "capabilities": [
+        "testing",
+        "code-upgrades"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jfatr/laravel-browser-rs"
+        }
+    ]
+}

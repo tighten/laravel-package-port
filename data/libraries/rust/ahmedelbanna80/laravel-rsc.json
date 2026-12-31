@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/AhmedElBanna80/laravel-rsc",
+    "name": "inertia-rsc",
+    "description": "React Server Components written in Rust with JSX syntax, rendered inside the Inertia pages of a Laravel for Rust app.",
+    "status": "in-progress",
+    "capabilities": [
+        "javascript-integration",
+        "single-page-apps"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "inertiajs/inertia-laravel"
+        }
+    ]
+}
