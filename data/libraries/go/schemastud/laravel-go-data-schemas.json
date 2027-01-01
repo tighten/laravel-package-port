@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/schemastud/laravel-go-data-schemas",
+    "name": "github.com/schemastud/laravel-go-data-schemas",
+    "description": "Validates Laravel for Go request bodies against JSON Schemas, answering failures as the framework's 422 and binding the body into a Go type, with schema generation commands and Rules()/schema parity tests.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "rest-apis"
+    ]
+}

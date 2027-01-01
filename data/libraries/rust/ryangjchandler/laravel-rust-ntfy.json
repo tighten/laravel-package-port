@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ryangjchandler/laravel-rust-ntfy",
+    "name": "laravel-rust-ntfy",
+    "description": "An ntfy notification channel for Laravel for Rust that sends notifications to phones and desktops through ntfy.sh or a self-hosted server.",
+    "status": "ported",
+    "capabilities": [
+        "push-notifications"
+    ]
+}
