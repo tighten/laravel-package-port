@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/solomonolatunji/safehaven-rust",
+    "name": "safehaven",
+    "description": "SafeHaven MFB banking API client with a Laravel for Rust service provider (the laravel feature) that puts a configured client in the container.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "api-clients",
+        "webhooks"
+    ]
+}
