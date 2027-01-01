@@ -9,8 +9,9 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/cafali-com/laravel-multitenancy-go",
+            "url": "https://github.com/cafali-com/laravel-multitenancy-go"
         },
         "rust": {
             "status": "ported",
