@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/vesforge/webhooks/tree/main/laravel",
+    "name": "github.com/vesforge/webhooks/laravel",
+    "description": "Inbound webhook signature verification and SSRF-hardened outbound webhook delivery for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-client"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-server"
+        }
+    ]
+}

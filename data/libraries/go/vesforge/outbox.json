@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/vesforge/outbox/tree/main/laravel",
+    "name": "github.com/vesforge/outbox/laravel",
+    "description": "Transactional outbox and inbox plus idempotency middleware for HTTP requests in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "rest-apis"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "square1/laravel-idempotency"
+        }
+    ]
+}

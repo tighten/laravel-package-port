@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/vesforge/resilience/tree/main/laravel",
+    "name": "github.com/vesforge/resilience/laravel",
+    "description": "Circuit breakers, bulkheads, adaptive retries and throttling for HTTP clients and routes in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "circuit-breakers",
+        "rate-limiting"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "harris21/laravel-fuse"
+        }
+    ]
+}

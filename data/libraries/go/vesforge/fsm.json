@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/vesforge/fsm/tree/main/laravel",
+    "name": "github.com/vesforge/fsm/laravel",
+    "description": "Typed finite state machines with optimistic locking, a transition audit log and Mermaid/DOT diagrams for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states",
+        "model-history"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-model-states"
+        }
+    ]
+}
