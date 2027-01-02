@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "takielias/tablar",
+    "description": "Tablar: A Laravel Dashboard Preset Featuring Dark Mode and Dynamic Menu Generation for Effortless Navigation and Fast Development.",
+    "repository": "https://github.com/takielias/tablar",
+    "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/takielias/tablar-go",
+            "url": "https://github.com/takielias/tablar-go",
+            "official": true,
+            "notes": "Official port by the Tablar author: eleven Tabler layouts, a menu defined in Go with permissions, sign-in and registration pages and dark mode, with no Node build. Right-to-left layouts are planned for v0.2.0."
+        }
+    }
+}
