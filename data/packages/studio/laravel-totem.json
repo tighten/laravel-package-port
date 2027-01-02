@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "studio/laravel-totem",
+    "description": "A Laravel package to manage your cron jobs through a beautiful dashboard",
+    "repository": "https://github.com/always-open/laravel-totem",
+    "first_party": false,
+    "capabilities": [
+        "application-monitoring"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "fobwatch",
+            "url": "https://github.com/UpdevUK/fobwatch",
+            "relation": "similar",
+            "notes": "Beta. Covers about 85%: creating, changing and pausing scheduled commands on web pages, with frequencies, cron expressions and time zones, overlap and single-server control, run history with output, clean-up, one-off runs, import and export, events, and email, SMS and Slack messages. Not covered: maintenance mode, broadcasting, a table prefix or separate connection, and Totem's export files. SMS goes through Telnyx instead of Vonage. `docs/from-totem.md` lists what differs from 13.6."
+        }
+    }
+}
