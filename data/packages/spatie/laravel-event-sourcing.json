@@ -10,7 +10,7 @@
     "ports": {
         "rust": {
             "status": "needs-port",
-            "notes": "No direct port yet. Lamport does event sourcing with dynamic consistency boundaries instead of aggregates, and has no release yet. Sourcery has aggregates and projectors but no reactors or snapshots.",
+            "notes": "No direct port yet. Lamport does event sourcing with dynamic consistency boundaries instead of aggregates, and has no release yet. Sourcery has aggregates, projectors, reactors and snapshots, and is not a port of this package.",
             "alternatives": [
                 {
                     "name": "laravel-lamport",
