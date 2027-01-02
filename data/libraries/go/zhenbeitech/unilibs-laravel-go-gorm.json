@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/zhenbeitech/unilibs-laravel-go/tree/main/gorm",
+    "name": "github.com/zhenbeitech/unilibs-laravel-go/gorm",
+    "description": "Runs GORM on the connection pool and transactions of Laravel for Go, for PostgreSQL, MySQL, MariaDB and SQLite.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ]
+}

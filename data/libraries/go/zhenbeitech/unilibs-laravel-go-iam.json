@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/zhenbeitech/unilibs-laravel-go/tree/main/iam",
+    "name": "github.com/zhenbeitech/unilibs-laravel-go/iam",
+    "description": "Stateless bearer and JWT authentication guards, tier and permission middleware and shared policies for Laravel for Go, backed by unilibs-go/iam.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "roles-and-permissions"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "tymon/jwt-auth"
+        }
+    ]
+}

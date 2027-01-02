@@ -67,6 +67,11 @@
                     "name": "laravel-rust-passport-oidc",
                     "url": "https://github.com/adrum/laravel-rust-passport-oidc",
                     "relation": "plugin"
+                },
+                {
+                    "name": "laravel-rust-oauth-provider",
+                    "url": "https://github.com/nalejandroveron/laravel-rust-oauth-provider",
+                    "relation": "similar"
                 }
             ]
         }

@@ -72,6 +72,11 @@
                     "relation": "similar",
                     "general_purpose": true,
                     "wire_compatible": "Same JSON-RPC responses as a PHP Laravel MCP server, byte for byte, and can defer unported tools to it"
+                },
+                {
+                    "name": "laravel-rust-mcp-server",
+                    "url": "https://github.com/nalejandroveron/laravel-rust-mcp-server",
+                    "relation": "similar"
                 }
             ]
         }

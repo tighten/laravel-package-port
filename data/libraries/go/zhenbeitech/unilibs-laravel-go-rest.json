@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/zhenbeitech/unilibs-laravel-go/tree/main/rest",
+    "name": "github.com/zhenbeitech/unilibs-laravel-go/rest",
+    "description": "RFC 9457 problem+json errors, trace IDs, strict query binding, JSON response helpers and OpenAPI metadata for REST APIs in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis",
+        "api-documentation"
+    ]
+}
