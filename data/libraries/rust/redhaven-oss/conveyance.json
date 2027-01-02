@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/redhaven-oss/conveyance",
+    "name": "redhaven-conveyance",
+    "description": "Checkpointed data syncs into the models of Laravel for Rust, from CSV, Excel, Parquet, S3, SFTP, a REST API or another database, with rejected records kept in a quarantine.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export"
+    ]
+}
